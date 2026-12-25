@@ -2,6 +2,7 @@
 
 ## Fait
 - 2026-12-25 : règles du projet enregistrées dans CLAUDE.md. Aucune conception commencée.
+- 2026-12-25 : exigence visuelle du commanditaire ajoutée à CLAUDE.md.
 
 ## Prouvé
 - Rien encore.

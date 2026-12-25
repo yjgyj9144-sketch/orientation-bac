@@ -37,6 +37,14 @@ Compléments officiels permis ; en cas de contradiction, garder les deux version
 1. Décrire en 5 lignes le site évident : interdit. 2. Une phrase de tension, propre au Maroc et au PDF. 3. Au moins 15 idées, dont la moitié hors web et école. 4. Trois idées incompatibles. 5. Un essai fonctionnel de chacune, vraies données. 6. Garder celle qui passe : substitution, mémoire (10 s), retrait, usage répété. 7. La tenir partout : erreurs, attentes, écrans vides, partage, impression.
 Concept, nom, forme, visuel et technologies sont libres.
 
+## Exigence visuelle (ajout du commanditaire, 2026-12-25)
+Interfaces de très haute qualité, simples à utiliser par l'élève, qui reflètent le contexte de chaque domaine. Son exemple, donné comme simple idée à dépasser : un médecin pour la santé. Le travail sera jugé par des développeurs de très haut niveau.
+- L'image informe : elle montre le travail réel et la diversité des métiers d'un domaine, pas un seul métier prestigieux ni un cliché.
+- Contexte marocain crédible ; femmes et hommes ; aucune voie moins bien illustrée qu'une autre.
+- Droits vérifiés. Une illustration n'est jamais présentée comme une personne ou un lieu réel.
+- Images légères ; l'écran reste compréhensible sans elles ; texte alternatif en arabe et en français.
+- Avant de montrer un écran : le critiquer par écrit, corriger, puis seulement le présenter.
+
 ## Équipes d'agents (demandées par le commanditaire)
 - Création : conçoit, vérifie les données, construit, écrit dans les deux langues.
 - Jury : élèves contrastés, famille arabophone, spécialiste de l'orientation, créatif, ingénieur, contrôleur des données, relecteur marocain de l'arabe. Utilise réellement le site, sans les justifications ; ne modifie rien ; chaque défaut = écran, geste, résultat, conséquence pour l'élève ; répond à « Qu'est-ce qui, ici, existe déjà ailleurs ? ». Jurés remplacés après une correction importante.
