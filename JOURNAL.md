@@ -29,11 +29,11 @@
 - Tawjihnet (non officiel) et Wikimedia (images, utiles après le PDF) ne sont pas demandés pour l'instant. Pour toute image Wikimedia : vérifier la licence et citer l'auteur si elle l'exige.
 - Un extrait de recherche web est une piste, jamais une donnée vérifiée.
 - 2026-12-25 : contrôle renforcé des données critiques (deux lectures séparées de chacune, puis relecture humaine avant livraison), car un échantillon de 40 peut laisser passer une date fausse. Détail dans CLAUDE.md.
+- 2026-12-25 : règle de source choisie par le commanditaire. Les règles du site viennent des notes officielles de l'année ; le guide sert de liste des formations. Détail dans CLAUDE.md.
 
 ## Points ouverts
 - Sources officielles illisibles depuis la session : demander au commanditaire de télécharger et de joindre les pages ou PDF officiels nécessaires, une fois le PDF principal lu.
-- Règle de source proposée, en attente de l'accord du commanditaire : le guide sert de liste de ce qui existe ; conditions, villes, places et dates viennent toujours de la note officielle la plus récente, avec son année affichée.
 - Les notes 2027 ne sont pas encore parues. Les dates 2026 servent seulement à prévoir.
 
 ## Prochaine action exacte
-- Avec l'accord sur la règle de source : comparer les pages 50 à 116, faire la seconde lecture des données critiques, vérifier toutes les adresses web du guide (147 repérées, 3 fautes prouvées aux pages 43, 46 et 48), remplir le registre des 118 pages, contrôler 40 informations au hasard, puis remettre le rapport de Découverte.
+- Comparer les pages 23, 30, 41, 42, 47, 50 à 55 et 57 à 116, faire la seconde lecture des données critiques, vérifier toutes les adresses web du guide (147 repérées, 3 fautes prouvées aux pages 43, 46 et 48), remplir le registre des 118 pages, contrôler 40 informations au hasard, puis remettre le rapport de Découverte.

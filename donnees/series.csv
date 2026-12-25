@@ -1,0 +1,37 @@
+﻿Code;Nom français;Nom arabe;Famille
+SM-A;Sciences mathématiques A;العلوم الرياضية (أ);Sciences mathématiques
+SM-B;Sciences mathématiques B;العلوم الرياضية (ب);Sciences mathématiques
+SP;Sciences physiques;العلوم الفيزيائية;Sciences expérimentales
+SVT;Sciences de la vie et de la Terre;علوم الحياة والأرض;Sciences expérimentales
+SAGR;Sciences agronomiques;العلوم الزراعية;Sciences expérimentales
+STE;Sciences et technologies électriques;العلوم والتكنولوجيات الكهربائية;Sciences et technologies
+STM;Sciences et technologies mécaniques;العلوم والتكنولوجيات الميكانيكية;Sciences et technologies
+ARTS;Arts appliqués;الفنون التطبيقية;Arts appliqués
+ECO;Sciences économiques;العلوم الاقتصادية;Sciences économiques et gestion
+SGC;Sciences de gestion comptable;علوم التدبير المحاسباتي;Sciences économiques et gestion
+LET;Lettres;الآداب;Lettres et sciences humaines
+SH;Sciences humaines;العلوم الإنسانية;Lettres et sciences humaines
+ORIG;Enseignement originel;التعليم الأصيل;Enseignement originel
+PRO-AERO;Construction aéronautique;صناعة الطائرات;Bac professionnel
+PRO-FABM;Fabrication mécanique;التصنيع الميكانيكي;Bac professionnel
+PRO-MAIN;Maintenance industrielle;الصيانة الصناعية;Bac professionnel
+PRO-ELEC;Électrotechnique et équipements communicants;الإلكتروتكنيك وأجهزة التواصل;Bac professionnel
+PRO-MIR;Maintenance informatique et réseaux;الصيانة المعلوماتية والشبكات;Bac professionnel
+PRO-SEN;Systèmes électroniques et numériques;النظم الإلكترونية والرقمية;Bac professionnel
+PRO-AUTO;Maintenance des véhicules, option voitures;صيانة المركبات المتحركة، خيار السيارات;Bac professionnel
+PRO-STRM;Structures métalliques;صناعة البنيات المعدنية;Bac professionnel
+PRO-DESB;Dessin du bâtiment;رسم البناء;Bac professionnel
+PRO-CHAN;Chantiers du bâtiment;أوراش البناء;Bac professionnel
+PRO-ENR;Énergies renouvelables, option énergie solaire;الطاقات المتجددة، خيار نظم الطاقة الشمسية;Bac professionnel
+PRO-FROID;Froid et climatisation;التبريد وتكييف الهواء;Bac professionnel
+PRO-LOG;Logistique;اللوجستيك;Bac professionnel
+PRO-COM;Commerce;التجارة;Bac professionnel
+PRO-COMPTA;Comptabilité;المحاسبة;Bac professionnel
+PRO-GEST;Gestion et administration;التسيير والإدارة;Bac professionnel
+PRO-HOT;Accueil hôtelier;الاستقبال الفندقي;Bac professionnel
+PRO-CUIS;Arts culinaires;فنون الطبخ;Bac professionnel
+PRO-REST;Service de restauration;خدمات الإطعام;Bac professionnel
+PRO-AGRI;Conduite d'exploitation agricole;تسيير ضيعة فلاحية;Bac professionnel
+PRO-MODE;Création de mode;تصميم الأزياء;Bac professionnel
+PRO;Toutes les séries professionnelles;جميع مسالك البكالوريا المهنية;Groupe
+TOUTES;Toutes les séries;جميع الشعب;Groupe
