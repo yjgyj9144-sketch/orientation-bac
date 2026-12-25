@@ -13,6 +13,7 @@
 - Ne pas envoyer le PDF source dans ce dépôt public sans vérifier le droit de le diffuser.
 - Tawjihnet (non officiel) et Wikimedia (images, utiles après le PDF) ne sont pas demandés pour l'instant. Pour toute image Wikimedia : vérifier la licence et citer l'auteur si elle l'exige.
 - Un extrait de recherche web est une piste, jamais une donnée vérifiée.
+- 2026-12-25 : contrôle renforcé des données critiques (deux lectures séparées de chacune, puis relecture humaine avant livraison), car un échantillon de 40 peut laisser passer une date fausse. Détail dans CLAUDE.md.
 
 ## Points ouverts
 - Sources officielles illisibles depuis la session : demander au commanditaire de télécharger et de joindre les pages ou PDF officiels nécessaires, une fois le PDF principal lu.
