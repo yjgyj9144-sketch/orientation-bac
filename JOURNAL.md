@@ -15,6 +15,7 @@
 
 - 2026-12-26 : étape 3. Contenu complet (pièces, places, coefficients, spécialités, privé), dossier avec pièces à préparer, dates du bac 2027 non confirmées, mise à jour annuelle en une commande. 685 faits, 82 sources, 36 contrôles. Rapport : CONSTRUCTION.md.
 - 2026-12-26 : étape 4. Dix élèves et un jury joués par l'auteur, sans agents ; 13 défauts corrigés. 714 faits, 83 sources, 53 contrôles. Rapport : EPREUVE.md. Fiche d'essai : ESSAI-ELEVES.md.
+- 2026-12-26 : étape 5. Classeur de relecture humaine, démonstration de 3 minutes, liste avant mise en ligne, trois défauts corrigés (cases des pièces, bac étranger, doute refusé). 56 contrôles. Rapport : LIVRAISON.md.
 
 ## Premiers constats sur la source (vus à l'œil sauf mention contraire)
 - p. 4 et 117 : le guide dit lui-même qu'il reprend les notes et annonces de la saison précédente et demande de suivre celles de la saison en cours. La plupart des pages citent une source 2025/2026 ; p. 84 et 90 : 2024/2025 ; p. 108-116 : 2024/2025.
@@ -56,6 +57,9 @@
 - 2026-12-26 : `places-2026.csv` devient `places.csv` ; les années sont dans `reglages.csv`.
 - 2026-12-26 : le contrôle GitHub donne le site à télécharger et ne publie rien. GitHub Pages n'est pas activé.
 
+- 2026-12-26 : le statut « Incertaine » est permis même pour une note officielle, pour qu'une personne qui doute puisse l'écrire. Une donnée plus prudente n'est jamais refusée.
+- 2026-12-26 : la vidéo et le classeur sont fabriqués par des programmes et ne sont pas gardés dans le dépôt (`livraison/`).
+
 ## Points ouverts
 - Sites officiels illisibles depuis la session. Les notes viennent de copies sur un site privé : à relire sur le site officiel avant toute publication.
 - Les notes 2027 ne sont pas parues. Les dates 2026 servent seulement à prévoir.
@@ -65,5 +69,6 @@
 - Relecture humaine par une autre personne : pas encore faite.
 
 ## Prochaine action exacte
-- ARRÊT de l'étape 4. Attendre l'accord du commanditaire pour l'étape 5, Livraison : site, données, méthode de mise à jour, bilan du jury, démonstration de 3 minutes. Aucune mise en ligne sans son autorisation.
-- En parallèle, s'il le peut : cinq vrais élèves (ESSAI-ELEVES.md), une relecture de l'arabe, une relecture des dates.
+- ARRÊT de l'étape 5, avant toute mise en ligne. Attendre la décision du commanditaire. Avis donné : attendre la relecture humaine des feuilles 1, 2 et 3 de RELECTURE.xlsx.
+- Quand le classeur revient rempli : corriger chaque « non » et chaque « doute » dans `donnees/`, relancer la commande, puis écrire la date dans « relecture humaine ».
+- Si l'accord de mise en ligne est donné par écrit : suivre MISE-EN-LIGNE.md, partie 3.
