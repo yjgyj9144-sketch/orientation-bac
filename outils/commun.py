@@ -65,6 +65,10 @@ def reglages():
     return an, proch, jour
 
 
+def sites_https():
+    return [h for l in lire('reglages.csv') if l['Réglage'] == 'sites en https' for h in l['Valeur'].split(', ') if h]
+
+
 def dire_et_sortir(e):
     print('ERREUR   :', e)
     sys.exit(1)

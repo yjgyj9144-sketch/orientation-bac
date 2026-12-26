@@ -425,6 +425,7 @@ esba;âge maximum;25;;2025;avis-2025-esba;1;1;Année précédente;25;39;Identiqu
 esba;clôture;2025-05-31;;2025;avis-2025-esba;1;1;Année précédente;;39;Absent du guide;Œil et machine;
 esba;règle;Diplôme non reconnu dans la fonction publique;;2025;avis-2025-esba;1;1;Année précédente;;39;Absent du guide;Œil et machine;
 esba;clôture;2026-05-31;"Même date sur deux sites privés ; un troisième dit le 30 mai";2026;croise-esba;;2;Incertaine;;;Absent du guide;Extraits de recherche web;"Second site : https://orientation-chabab.com/baccalaureat/concours-esba-casablanca-2026 ; troisième : tawjih.pro"
+esba;épreuves;Culture générale (en arabe ou en français), dessin, couleurs et formes, puis entretien avec un dossier artistique;En septembre, dans l'avis de 2025;2025;avis-2025-esba;1;1;Année précédente;;39;Absent du guide;Œil, deux fois;Ajouté à l'étape 4
 ensad;durée;2 ans;Diplôme des métiers d'art et de design;2026;note-2026-ensad;2;1;Année précédente;;;Non comparé;Œil et machine;
 ensad;séries;SM-A, SM-B, ARTS, ECO, SGC, LET, SH, STE, STM, SP, SVT;Coefficients dans coefficients.csv;2026;note-2026-ensad;5;1;Année précédente;;;Non comparé;Œil, deux fois;
 ensad;année du bac;Année du concours ou année précédente;;2026;note-2026-ensad;2;1;Année précédente;Année du concours ou année précédente;40;Identique;Œil et machine;
@@ -483,6 +484,11 @@ cpge;adresse de candidature;massarservice.men.gov.ma/moutamadris;;2026;note-2026
 cpge;règle;Mention assez bien exigée, sauf séries SM, STE et STM;;2026;note-2026-cpge;2;1;Année précédente;Mention assez bien exigée, sauf séries SM, STE et STM;46;Identique;Œil et machine;
 cpge;séries;SM-A, SM-B, SP, SVT, SAGR, STE, STM, ECO, SGC;Selon la filière : voir cpge-oriental.csv;2026;note-2026-cpge-annexes;8;1;Année précédente;SM-A, SM-B, SP, SVT, SAGR, STE, STM, ECO, SGC;46;Identique;Œil et machine;
 cpge;règle;Liste additionnelle et complémentaire : inscription à une période fixée;En 2026 : du 10 au 16 juillet;2026;note-2026-cpge;3;1;Année précédente;;46;Absent du guide;Œil, deux fois;Ajouté à l'étape 4
+cpge;sélection;Sur dossier : moyennes des deux années du bac, puis notes du bac dans les matières qui comptent;Aucune épreuve prévue dans la note ni dans le guide du candidat;2026;note-2026-cpge-guide;7, 23;1;Année précédente;;46;Absent du guide;Œil, deux fois;Ajouté à l'étape 4
+cpge;nombre de choix;3;Trois filières au plus, à classer avec leurs centres;2026;note-2026-cpge-guide;23;1;Année précédente;;46;Absent du guide;Œil, deux fois;Ajouté à l'étape 4
+cpge;règle;Les SVT ne comptent pas dans la note de sélection;La ligne « sciences de la vie et de la Terre » est vide pour toutes les filières;2026;note-2026-cpge-guide;23;1;Année précédente;;46;Absent du guide;Œil, deux fois;Ajouté à l'étape 4
+cpge;règle;Les matières qui pèsent le plus, avec leur coefficient;MPSI : maths 4, physique-chimie 3. PCSI : physique-chimie 4, maths 3. TSI : maths 3, physique-chimie 2, sciences de l'ingénieur 2. ECS : maths 4, français 2, deuxième langue 2. ECT : maths 2,5, français 1,5;2026;note-2026-cpge-guide;23;1;Année précédente;;46;Absent du guide;Œil, deux fois;Ajouté à l'étape 4
+cpge;règle;Dès les résultats du bac, vérifier ses notes dans son espace de candidature;Une réclamation avec justificatif est possible sur la même plateforme;2026;note-2026-cpge-guide;8, 9, 12;1;Année précédente;;46;Absent du guide;Œil, deux fois;Ajouté à l'étape 4
 bts;durée;2 ans;;2026;guide-2026;48;3;Incertaine;2 ans;48;Guide seul;Œil et machine;
 bts;âge maximum;23;À la fin de septembre 2026;2026;note-2026-bts;1;1;Année précédente;;;Non comparé;Œil et machine;
 bts;ouverture;2026-06-19;;2026;note-2026-bts;1;1;Année précédente;;48;Absent du guide;Œil et machine;
@@ -497,7 +503,7 @@ bts;règle;En liste d'attente, se présenter au centre le jour fixé : un absent
 bts;résultats;2026-07-20;Liste principale;2026;note-2026-bts;4;1;Année précédente;;48;Absent du guide;Œil, deux fois;
 bts;inscription fin;2026-07-27;Un absent perd son droit;2026;note-2026-bts;4;1;Année précédente;;48;Absent du guide;Œil, deux fois;
 bts;liste d'attente fin;2026-09-29;Listes du 28 juillet, des 7 et 15 septembre, puis présence du 24 au 29 septembre;2026;note-2026-bts;4;1;Année précédente;;48;Absent du guide;Œil et machine;
-bts;sélection;Moyenne générale du bac;Sur dossier, sans épreuve;2026;note-2026-bts;2;1;Année précédente;;48;Absent du guide;Œil et machine;
+bts;sélection;Moyenne générale du bac;Sur dossier. Épreuve écrite ou orale possible en plus pour 7 spécialités;2026;note-2026-bts;2, 7, 10, 16, 19;1;Année précédente;;48;Absent du guide;Œil et machine;
 licence-education;durée;3 ans;;2026;note-2026-licence-education;2;1;Année précédente;3 ans;56;Identique;Œil et machine;
 licence-education;séries;SM-A, SM-B, SP, SVT, SAGR, STE, STM, ECO, SGC, LET, SH, ORIG, PRO, PRO-COM, PRO-COMPTA, PRO-LOG, PRO-GEST, PRO-FABM, PRO-MAIN, PRO-STRM, PRO-ELEC, PRO-MIR, PRO-SEN, PRO-ENR, PRO-AERO, PRO-AUTO, PRO-FROID, PRO-DESB, PRO-CHAN;Selon la spécialité. Coefficients dans coefficients.csv;2026;note-2026-licence-education;10, 11;1;Année précédente;;;Non comparé;Œil et machine;
 licence-education;âge maximum;21;Au 31 décembre 2026;2026;note-2026-licence-education;3;1;Année précédente;21 ans à la date de présélection;56;Erreur du guide;Œil et machine;

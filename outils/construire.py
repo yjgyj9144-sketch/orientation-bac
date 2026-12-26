@@ -5,7 +5,7 @@ Usage : python3 outils/construire.py"""
 import base64, gzip, json, re, subprocess, sys
 from datetime import date
 from pathlib import Path
-from commun import FichierAbime, dire_et_sortir, lire, reglages
+from commun import FichierAbime, dire_et_sortir, lire, reglages, sites_https
 R = Path(__file__).resolve().parent.parent
 SRC = R / 'site' / 'src'
 TEXTES = ('année du bac', 'sélection', "villes de l'Oriental", 'règle', 'qui peut déposer', 'épreuves')
@@ -92,7 +92,7 @@ def donnees():
         print('ERREUR   : textes sans version arabe dans traductions.csv :', *sorted(manque), sep='\n  '); sys.exit(1)
     nb = len(faits) + sum(len(lire(f)) for f in ('pieces.csv', 'places.csv', 'coefficients.csv', 'bts-oriental.csv', 'cpge-oriental.csv', 'licence-education-places.csv', 'ofppt-oriental.csv', 'ispits-oriental.csv'))
     return {'F': D, 'aide': aide, 'S': {k: [s['Nom français'], s['Nom arabe'], s['Famille']] for k, s in series.items() if k in tous},
-            'DOM': familles, 'jour': str(date.today()), 'vu': recherche, 'AN': an, 'nf': nb, 'B': bac[an], 'B7': bac[proch],
+            'DOM': familles, 'jour': str(date.today()), 'vu': recherche, 'ht': sites_https(), 'AN': an, 'nf': nb, 'B': bac[an], 'B7': bac[proch],
             'I': isp, 'BT': bts, 'CP': cpge, 'LE': lic, 'OF': of, 'PV': prive, 'src': src, 'X': textes, 'PR': PROVINCES}
 
 def objets():
