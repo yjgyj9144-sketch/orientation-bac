@@ -22,6 +22,9 @@
 - **Tenue académique, seuil 9** : chaque affirmation renvoie à une référence numérotée, avec la page ; la méthode et les limites sont écrites ; aucun décor, aucune mise en scène, aucun vocabulaire de jeu. Preuve : test automatique des références et lecture de chaque page.
 - Le critère « Émotion » se lit maintenant ainsi : l'élève voit le temps qui manque, dans une figure exacte et sans dramatisation.
 
+## Où on en est
+Notes du 2026-12-26 et leurs preuves : `EPREUVE.md`, partie 5. Sept critères sont sous leur seuil : ils attendent surtout de vrais élèves et une relecture humaine.
+
 ## Interdits
 - Promettre une admission, ou calculer des « chances ».
 - Montrer une date de 2026 comme une date à venir.

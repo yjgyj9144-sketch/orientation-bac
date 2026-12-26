@@ -4,11 +4,12 @@ Travail en cours pour aider les bacheliers marocains à choisir leur voie. **Ce 
 
 - `site/index.html` : le site, en un seul fichier, à ouvrir dans un navigateur. Il n'est pas en ligne.
 - `MISE-A-JOUR.md` : comment changer les données chaque année, sans programmer.
-- `DECOUVERTE.md`, `VISION.md`, `CONSTRUCTION.md` : rapports des étapes 1, 2 et 3.
+- `DECOUVERTE.md`, `VISION.md`, `CONSTRUCTION.md`, `EPREUVE.md` : rapports des étapes 1 à 4.
+- `ESSAI-ELEVES.md` : comment faire essayer le site par de vrais élèves.
 - `JOURNAL.md` : avancement et décisions. `EXCELLENCE.md` : critères de réussite.
 - `donnees/` : données en CSV (séparateur `;`, à ouvrir avec un tableur), avec la source, la page, l'année et le statut des faits.
 - `site/src/` : textes, style et programme du site. Ne pas modifier `site/index.html` à la main.
-- `outils/mettre-a-jour.py` : une seule commande pour contrôler les données (`verifier.py`), refaire le site (`construire.py`) et l'essayer (`essayer.js`, 36 contrôles).
+- `outils/mettre-a-jour.py` : une seule commande pour contrôler les données (`verifier.py`), refaire le site (`construire.py`) et l'essayer (`essayer.js`, 53 contrôles).
 - `.github/workflows/controler.yml` : le même contrôle, lancé par GitHub à chaque modification. Il donne le site à télécharger et ne met rien en ligne.
 - `essais/` : quatre idées essayées puis abandonnées.
 

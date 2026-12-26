@@ -14,6 +14,7 @@
 - 2026-12-26 : étape 2. Site complet en arabe et en français (`site/index.html`), 660 faits, 28 contrôles automatiques. Rapport : VISION.md.
 
 - 2026-12-26 : étape 3. Contenu complet (pièces, places, coefficients, spécialités, privé), dossier avec pièces à préparer, dates du bac 2027 non confirmées, mise à jour annuelle en une commande. 685 faits, 82 sources, 36 contrôles. Rapport : CONSTRUCTION.md.
+- 2026-12-26 : étape 4. Dix élèves et un jury joués par l'auteur, sans agents ; 13 défauts corrigés. 714 faits, 83 sources, 53 contrôles. Rapport : EPREUVE.md. Fiche d'essai : ESSAI-ELEVES.md.
 
 ## Premiers constats sur la source (vus à l'œil sauf mention contraire)
 - p. 4 et 117 : le guide dit lui-même qu'il reprend les notes et annonces de la saison précédente et demande de suivre celles de la saison en cours. La plupart des pages citent une source 2025/2026 ; p. 84 et 90 : 2024/2025 ; p. 108-116 : 2024/2025.
@@ -34,6 +35,8 @@
 - 2026-12-26 : outils/verifier.py ne trouve aucune erreur ; 18 fautes volontaires sur 18 détectées.
 - 2026-12-26 : 18 fautes volontaires dans le site sur 18 détectées, dont 2 seulement après correction des essais. Mise à jour 2027 simulée dans une copie, avec des dates inventées jamais recopiées ici ; cinq erreurs de saisie sur cinq refusées.
 - 2026-12-26 : seconde lecture sur les notes des 252 coefficients et des 31 lycées de BTS, aucun écart.
+- 2026-12-26 : 214 dates officielles relues une troisième fois, aucune erreur. 38 fautes volontaires sur 38 vues. Mises à jour de printemps et d'automne simulées : elles passent, après correction de trois essais qui refusaient à tort des dates justes.
+- 2026-12-26 : un tri qui ne règle pas les égalités change d'ordre selon le navigateur (vu dans Firefox). Six tris corrigés, un contrôle ajouté.
 
 ## Décisions
 - 2026-12-25 : sauvegarde sur un dépôt GitHub public, accepté par le commanditaire. Son nom et sa fonction sont retirés des fichiers. Cet accord concerne les fichiers de travail, pas la mise en ligne du site.
@@ -57,9 +60,10 @@
 - Sites officiels illisibles depuis la session. Les notes viennent de copies sur un site privé : à relire sur le site officiel avant toute publication.
 - Les notes 2027 ne sont pas parues. Les dates 2026 servent seulement à prévoir.
 - IFPS et ITSGC : fenêtre habituelle en décembre, aucun avis de décembre 2026 trouvé (recherches du 2026-12-26). Un site privé écrit la même chose pour l'IFPS au 8 décembre 2026. À revérifier souvent.
-- 13 formations sans aucune date de clôture ; 30 sans liste de pièces ; bourse Minhaty contradictoire.
+- 13 formations sans aucune date de clôture ; 28 sans liste de pièces ; bourse Minhaty contradictoire.
 - Dates du bac 2026 connues par des extraits de presse, celles de 2027 par un site privé. Arrêté n° 047.26 à lire.
 - Relecture humaine par une autre personne : pas encore faite.
 
 ## Prochaine action exacte
-- ARRÊT de l'étape 3. Attendre l'accord du commanditaire. Ensuite, étape 4 : épreuve avec un jury et dix élèves, sans agents sauf demande contraire ; corriger la cause de chaque défaut.
+- ARRÊT de l'étape 4. Attendre l'accord du commanditaire pour l'étape 5, Livraison : site, données, méthode de mise à jour, bilan du jury, démonstration de 3 minutes. Aucune mise en ligne sans son autorisation.
+- En parallèle, s'il le peut : cinq vrais élèves (ESSAI-ELEVES.md), une relecture de l'arabe, une relecture des dates.

@@ -37,7 +37,9 @@ Pour la personne qui s'occupe des données. Il faut un tableur et un compte GitH
 
 L'exemple montre la forme. Ce n'est pas une vraie date.
 
-**4. Dans `reglages.csv`, écrire la date du jour** à « dernière recherche ». Elle s'affiche en bas de chaque page. La changer aussi quand la recherche n'a rien donné.
+**4. Dans `reglages.csv`, écrire la date du jour** à « dernière recherche ». Elle s'affiche en bas de chaque page. La changer aussi quand la recherche n'a rien donné : après 45 jours sans changement, le site prévient l'élève qu'il est peut-être dépassé, et après le 1er octobre de l'année préparée il ne donne plus aucun conseil daté.
+
+Une adresse de dépôt lue dans une note officielle devient un lien ; les autres restent du texte « non confirmé ». Si l'adresse nouvelle commence par `https`, l'ajouter à « sites en https » dans `reglages.csv`. Essayer le lien sur un téléphone.
 
 Si la note contient un texte nouveau, écrire aussi sa version arabe dans `traductions.csv`. Sinon la construction s'arrête et donne la phrase qui manque.
 
@@ -57,7 +59,7 @@ Ce contrôle **ne met rien en ligne**. La mise en ligne reste une décision à p
 python3 outils/mettre-a-jour.py
 ```
 
-Si un essai échoue, l'ancien site est remis en place.
+Si un essai échoue, l'ancien site est remis en place. Le contrôle sur GitHub essaie aussi le site dans Firefox et dans WebKit, le moteur de Safari.
 
 **Avec le tableur** : ouvrir en UTF-8, avec le point-virgule comme séparateur, et enregistrer sous « CSV UTF-8 ». Si l'arabe devient illisible, ne pas enregistrer. Les dates écrites `09/07/2027` sont acceptées. Ne pas renommer les colonnes.
 
@@ -66,14 +68,14 @@ Seulement quand la saison est finie et qu'au moins 15 clôtures officielles de l
 - « année des notes » : 2027 ;
 - « année préparée » : 2028.
 
-Ajouter les quatre lignes de 2028 dans `calendrier-bac.csv`. Le titre, le chronogramme, les comptes et le dossier changent seuls. Si les notes de l'année manquent, le contrôle refuse le changement.
+Ajouter les quatre lignes de 2028 dans `calendrier-bac.csv`. Si elles ne sont pas encore publiées, ne rien inventer : le site écrit lui-même qu'elles manquent. Le titre, le chronogramme, les comptes et le dossier changent seuls. Si les notes de l'année manquent, le contrôle refuse le changement.
 
 ## À quoi sert chaque fichier de `donnees/`
 | Fichier | Contenu |
 |---|---|
 | `faits.csv` | Dates, conditions, séries, règles, coûts : le plus important |
 | `sources.csv` | Les documents, avec numéro, date et adresse |
-| `reglages.csv` | Les deux années et le jour de la dernière recherche |
+| `reglages.csv` | Les deux années, le jour de la dernière recherche, les sites en `https` |
 | `calendrier-bac.csv` | Examens et résultats du bac |
 | `pieces.csv` | Pièces à fournir |
 | `places.csv`, `licence-education-places.csv` | Places par ville et par filière |
