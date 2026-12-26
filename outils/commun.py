@@ -3,6 +3,7 @@
 Accepte ce que fait un tableur : dates jj/mm/aaaa, séparateur « , » ou tabulation, lignes vides, colonnes vides en trop.
 Ne devine jamais une donnée : si le fichier est abîmé, le dit et s'arrête."""
 import csv, io, re, sys
+from datetime import date
 from pathlib import Path
 
 D = Path(__file__).resolve().parent.parent / 'donnees'
@@ -63,6 +64,14 @@ def reglages():
     if not re.fullmatch(r'20\d\d', an) or proch != str(int(an) + 1) or not re.fullmatch(r'\d{4}-\d\d-\d\d', jour):
         raise FichierAbime("reglages.csv : l'année préparée doit suivre l'année des notes, et la dernière recherche être une date")
     return an, proch, jour
+
+
+def relecture():
+    """Jour de la relecture par une personne ; vide tant qu'elle n'est pas faite."""
+    v = next((l['Valeur'] for l in lire('reglages.csv') if l['Réglage'] == 'relecture humaine'), '')
+    if v and (not re.fullmatch(r'\d{4}-\d\d-\d\d', v) or v > str(date.today())):
+        raise FichierAbime('reglages.csv : « relecture humaine » doit être la date du jour où une personne a tout relu, ou rester vide')
+    return v
 
 
 def sites_https():

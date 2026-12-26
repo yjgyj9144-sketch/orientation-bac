@@ -33,7 +33,7 @@ Pour la personne qui s'occupe des données. Il faut un tableur et un compte GitH
 | Source | note-2027-encg |
 | Page de la source | 5 |
 | Preuve | 1 : note officielle ; 2 : site privé ou presse ; 3 : guide |
-| Statut | « Confirmée » pour la note de l'année ; « Année précédente » pour une note plus ancienne ; « Incertaine » pour une preuve 2 ou 3 |
+| Statut | « Confirmée » pour la note de l'année ; « Année précédente » pour une note plus ancienne ; « Incertaine » pour une preuve 2 ou 3, ou dès qu'une personne doute : le site affiche alors « non confirmé » |
 
 L'exemple montre la forme. Ce n'est pas une vraie date.
 
@@ -48,7 +48,7 @@ Si la note contient un texte nouveau, écrire aussi sa version arabe dans `tradu
 **Sans rien installer, par GitHub**
 1. Ouvrir le fichier dans `donnees/`, cliquer sur le crayon, corriger, enregistrer. Pour un fichier préparé au tableur : bouton « Add file », puis « Upload files ».
 2. Ouvrir l'onglet « Actions ». Le contrôle démarre seul et dure quelques minutes.
-3. Vert : ouvrir la ligne et télécharger `site`, en bas de page. Il contient `index.html`, le site complet.
+3. Vert : ouvrir la ligne et télécharger `site`, en bas de page. Il contient `index.html`, le site complet. À côté, `relecture` contient le classeur `RELECTURE.xlsx`, refait avec les nouvelles données.
 4. Rouge : ouvrir la ligne et lire la phrase qui commence par `ERREUR` ou `ÉCHEC`. Elle donne le fichier et la ligne à corriger.
 
 Ce contrôle **ne met rien en ligne**. La mise en ligne reste une décision à part.
@@ -75,7 +75,7 @@ Ajouter les quatre lignes de 2028 dans `calendrier-bac.csv`. Si elles ne sont pa
 |---|---|
 | `faits.csv` | Dates, conditions, séries, règles, coûts : le plus important |
 | `sources.csv` | Les documents, avec numéro, date et adresse |
-| `reglages.csv` | Les deux années, le jour de la dernière recherche, les sites en `https` |
+| `reglages.csv` | Les deux années, le jour de la dernière recherche, le jour de la relecture par une personne, les sites en `https` |
 | `calendrier-bac.csv` | Examens et résultats du bac |
 | `pieces.csv` | Pièces à fournir |
 | `places.csv`, `licence-education-places.csv` | Places par ville et par filière |
@@ -88,4 +88,7 @@ Ajouter les quatre lignes de 2028 dans `calendrier-bac.csv`. Si elles ne sont pa
 ## Avant de donner le nouveau site à quelqu'un
 1. Ouvrir la fiche de chaque formation modifiée, en français **et** en arabe.
 2. Comparer chaque date avec la note, une dernière fois.
-3. Faire relire les dates par une autre personne. Une erreur d'un jour peut coûter une année à un élève.
+3. Faire relire les dates par une autre personne, avec `RELECTURE.xlsx`. Une erreur d'un jour peut coûter une année à un élève.
+4. Quand les feuilles 1, 2 et 3 sont relues en entier, écrire la date à « relecture humaine » dans `reglages.csv` : la page « Sources » le dira. L'effacer dès qu'une date change.
+
+Avant de mettre le site en ligne : `MISE-EN-LIGNE.md`.

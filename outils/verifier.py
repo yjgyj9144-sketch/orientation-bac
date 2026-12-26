@@ -7,7 +7,7 @@ Ne prouve pas que les données sont justes : cela demande de relire la note.
 """
 import datetime, re, sys
 from collections import Counter, defaultdict
-from commun import D, FichierAbime, dire_et_sortir, lignes, reglages
+from commun import D, FichierAbime, dire_et_sortir, lignes, reglages, relecture
 
 erreurs, avis = [], []
 
@@ -46,7 +46,7 @@ ORDRE = [('ouverture', 'clôture'), ('clôture', 'présélection'), ('clôture',
          ('présélection', 'écrit'), ('écrit', 'résultats'), ('oral début', 'oral fin'), ('oral fin', 'résultats'),
          ('confirmation début', 'confirmation fin'), ('inscription début', 'inscription fin'),
          ('inscription début', "liste d'attente fin")]
-STATUTS = {'1': {'Confirmée', 'Année précédente', 'Absente'}, '2': {'Incertaine', 'Absente'}, '3': {'Incertaine', 'Absente'}}
+STATUTS = {'1': {'Confirmée', 'Année précédente', 'Incertaine', 'Absente'}, '2': {'Incertaine', 'Absente'}, '3': {'Incertaine', 'Absente'}}
 
 faits = lire('faits.csv')
 parcours = defaultdict(dict)
@@ -193,7 +193,7 @@ for f in formations:
         erreurs.append(f'faits.csv : aucune ligne « séries » pour {f}')
 
 try:
-    AN, PROCH, RECHERCHE = reglages()
+    AN, PROCH, RECHERCHE = reglages(); relecture()
 except FichierAbime as e:
     dire_et_sortir(e)
 officielles = {l['Formation'] for _, l in lire('faits.csv') if l['Champ'] == 'clôture' and l['Valeur'].startswith(AN + '-') and l['Preuve'] == '1'}
