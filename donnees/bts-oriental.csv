@@ -1,0 +1,32 @@
+﻿N°;Spécialité;Nom arabe;Séries admises en 2026;Lycée pour un élève de l'Oriental;Ville;Zone d'accès;Épreuve possible en plus du dossier;Part des bacs techniques et professionnels (%);Part des autres bacs (%);Année;Source;Page de la source;Centre selon le guide (pages 48 et 49);Remarque
+1;Maintenance automobile;صيانة السيارات;SM-A, SM-B, SP, STE, STM, PRO-MAIN, PRO-FABM, PRO-ELEC, PRO-AUTO;Moulay Ismail;Meknès;Tout le Maroc;Non;75;25;2026;note-2026-bts;6;Même centre;
+2;Arts et industries graphiques;فنون وصناعات الطباعة;SM-A, SM-B, SP, SVT, STE, STM, ARTS, PRO-MODE;Laymoune;Rabat;Cinq régions;Non;50;50;2026;note-2026-bts;17;Même centre;
+3;Audiovisuel;السمعي البصري;TOUTES;Laymoune;Rabat;Tout le Maroc;Non;50;50;2026;note-2026-bts;6;Même centre;
+4;Moules et outillages;القالبية;SM-A, SM-B, SP, STM, PRO-FABM, PRO-AERO, PRO-STRM;Al Khawarizmi;Casablanca;Tout le Maroc;Non;75;25;2026;note-2026-bts;6;Même centre;
+5;Plastiques et composites;المواد اللدنية والمركبة;SM-A, SM-B, SP, STM, PRO-FABM, PRO-AERO, PRO-STRM;Al Khawarizmi;Casablanca;Tout le Maroc;Non;75;25;2026;note-2026-bts;6;Même centre;
+6;Maintenance industrielle;الصيانة الصناعية;SM-A, SM-B, SP, STE, STM, PRO-MAIN, PRO-ELEC;Ibn Sina;Kénitra;Cinq régions;Non;50;50;2026;note-2026-bts;10;Même centre;
+7;Génie énergétique;الهندسة الطاقية;SM-A, SM-B, SP, STE, STM, PRO-FROID, PRO-ENR;Lycée technique;Errachidia;Tout le Maroc;Non;50;50;2026;note-2026-bts;6;Même centre;
+8;Innovation de produits industriels;ابتكار المنتوج الصناعي;SM-A, SM-B, SP, STE, STM, PRO-MAIN, PRO-FABM, PRO-AERO, PRO-STRM;Mehdi Ben Barka;Oujda;Oriental et Drâa-Tafilalet;Non;50;50;2026;note-2026-bts;8;Même centre;
+9;Génie mécanique et productique;الهندسة الميكانيكية والإنتاجياتية;SM-A, SM-B, SP, STE, STM, PRO-FABM, PRO-AERO, PRO-STRM;Moulay Ismail;Meknès;Trois régions;Non;50;50;2026;note-2026-bts;8;Même centre;
+10;Génie civil, option bâtiment;الهندسة المدنية خيار البناء;SM-A, SM-B, SP, SVT, SAGR, STE, STM, PRO-DESB, PRO-CHAN;Laymoune;Rabat;Quatre régions;Non;50;50;2026;note-2026-bts;9;Même centre;
+11;Électromécanique et systèmes automatisés;الكهروحيليات والنظم الآلية;SM-A, SM-B, SP, STE, STM, PRO-ELEC;Al Maghreb Al Arabi;Oujda;Oriental et Drâa-Tafilalet;Non;50;50;2026;note-2026-bts;9;Même centre;
+12;Électrotechnique;تقنيات الكهرباء;SM-A, SM-B, SP, STE, PRO-MAIN, PRO-ELEC, PRO-SEN;Mehdi Ben Barka;Oujda;Trois régions;Non;50;50;2026;note-2026-bts;11;Même centre;
+13;Électronique et informatique industrielle;الالكترونيك والمعلوميات الصناعية;SM-A, SM-B, SP, STE, PRO-SEN, PRO-ELEC, PRO-MAIN;Lycée technique;Fès;Trois régions;Non;50;50;2026;note-2026-bts;11;Même centre;
+14;Développement web;تطوير الويب الشامل;SM-A, SM-B, SP, SVT, SAGR, STE, STM, PRO-MIR;Lycée technique;Errachidia;Oriental et Drâa-Tafilalet;Non;50;50;2026;note-2026-bts;12;Même centre;
+15;Systèmes et réseaux informatiques;الأنظمة والشبكات المعلومياتية;SM-A, SM-B, SP, SVT, SAGR, STE, STM, PRO-MIR;Al Maghreb Al Arabi;Oujda;Oriental et Drâa-Tafilalet;Non;50;50;2026;note-2026-bts;12;Même centre;
+16;Développement d'applications informatiques;تطوير التطبيقات المعلومياتية;SM-A, SM-B, SP, SVT, SAGR, STE, STM, PRO-MIR;Al Maghreb Al Arabi;Oujda;Oriental;Non;50;50;2026;note-2026-bts;13;Même centre;
+17;Gestion administrative;التسيير الإداري;SM-A, SM-B, SP, SVT, ECO, SGC, LET, SH, PRO-AGRI, PRO-COM, PRO-COMPTA, PRO-GEST, PRO-LOG;Laymoune;Rabat;Cinq régions;Non;50;50;2026;note-2026-bts;14;Même centre;
+18;Technico-commercial;تقنو-تجاري;SM-A, SM-B, SP, SVT, STE, STM, ECO, SGC, PRO-SEN, PRO-ELEC;Lycée technique;Fès;Trois régions;Non;50;50;2026;note-2026-bts;14;Même centre;
+19;Gestion des PME;تدبير المقاولات الصغرى والمتوسطة;SM-A, SM-B, SP, SVT, SAGR, ECO, SGC, PRO-AGRI, PRO-COM, PRO-COMPTA, PRO-GEST, PRO-LOG;Mehdi Ben Barka;Oujda;Oriental;Non;50;50;2026;note-2026-bts;15;Même centre;
+20;Management touristique;التدبير السياحي;SM-A, SM-B, SP, SVT, ECO, SGC, LET, SH, PRO-CUIS, PRO-REST, PRO-HOT, PRO-AGRI, PRO-COM, PRO-COMPTA, PRO-GEST, PRO-LOG;Zoulikha Naciri;Berkane;Oriental;Non;50;50;2026;note-2026-bts;16;Zoulikha Naciri, Saïdia;
+21;Management commercial;التدبير التجاري;SM-A, SM-B, SP, SVT, SAGR, ECO, SGC, PRO-COM, PRO-COMPTA, PRO-LOG;Moulay Youssef;Tanger;Deux régions;Non;50;50;2026;note-2026-bts;17;Même centre;
+22;Comptabilité et gestion;المحاسبة والتسيير;SM-A, SM-B, SP, SVT, SAGR, ECO, SGC, PRO-COM, PRO-COMPTA, PRO-LOG;Al Maghreb Al Arabi;Oujda;Oriental;Non;50;50;2026;note-2026-bts;18;Même centre;
+23;Management en restauration;تسيير المطعمة;SM-A, SM-B, SP, SVT, SAGR, ECO, SGC, LET, SH, PRO-CUIS, PRO-REST, PRO-HOT, PRO-AGRI, PRO-COM, PRO-COMPTA, PRO-GEST, PRO-LOG;Zoulikha Naciri;Berkane;Oriental;Oui;50;50;2026;note-2026-bts;19;Zoulikha Naciri, Saïdia;
+24;Arts culinaires, arts de la table et services;فن الطبخ، فن المائدة والخدمات;SM-A, SM-B, SP, SVT, SAGR, ECO, SGC, LET, SH, PRO-CUIS, PRO-REST, PRO-HOT, PRO-AGRI, PRO-COM, PRO-COMPTA, PRO-GEST, PRO-LOG;Zoulikha Naciri;Berkane;Oriental et Drâa-Tafilalet;Oui;50;50;2026;note-2026-bts;19;Zoulikha Naciri, Saïdia;
+25;Développement en intelligence artificielle;تطوير في الذكاء الاصطناعي;SM-A, SM-B, SP, SVT, STE, STM;Mohammed V;Béni Mellal;Quatre régions;Non;50;50;2026;note-2026-bts;10;Même centre;
+26;Banque et assurance;البنك والتأمين;SM-A, SM-B, SP, SVT, ECO, SGC, PRO-COM, PRO-COMPTA;Al Khawarizmi technique;Chefchaouen;Six régions;Non;50;50;2026;note-2026-bts;14;Anoual, Casablanca;
+27;Énergies renouvelables et efficacité énergétique;الطاقات المتجددة والنجاعة الطاقية;SM-A, SM-B, SP, STE, STM;"Mohammed VI d'excellence ; Mohammed V";"Ben Guérir ; Béni Mellal";Tout le Maroc;Oui;75;25;2026;note-2026-bts;10;Mohammed VI, Ben Guérir;
+28;Traitement de l'eau;أساليب معالجة المياه;SM-A, SM-B, SP, SVT, SAGR, STE, STM;Mohammed VI d'excellence;Ben Guérir;Tout le Maroc;Oui;25;75;2026;note-2026-bts;7;Mohammed VI, Ben Guérir;
+29;Marketing digital et e-commerce;التسويق الرقمي والتجارة الالكترونية;SM-A, SM-B, SP, SVT, STE, STM, ECO, SGC, PRO-SEN, PRO-ELEC;Ibn Al Awam;Casablanca;Tout le Maroc;Oui;50;50;2026;note-2026-bts;7;Même centre;
+30;Management du sport;التدبير الرياضي;SM-A, SM-B, SP, SVT, STE, STM, ECO, SGC, PRO-SEN, PRO-ELEC;"Ibn Al Awam ; Mohammed VI d'excellence";"Casablanca ; Rabat";Tout le Maroc;Oui;50;50;2026;note-2026-bts;16;Ibn Al Awam, Casablanca;SVT : option sport seulement
+31;Maintenance électromécanique et hydromécanique;الصيانة الكهروميكانيكية والهيدروميكانيكية;SM-A, SM-B, SP, STE, STM;Mohammed VI d'excellence;Ben Guérir;Tout le Maroc;Oui;75;25;2026;note-2026-bts;7;Absente du guide;
