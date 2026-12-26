@@ -129,7 +129,7 @@ const T = {
   titre: ['En 2026, {0} candidatures sur {1} fermaient avant les résultats du rattrapage.', 'في 2026، أُغلق الترشيح في {0} من أصل {1} قبل ظهور نتائج الدورة الاستدراكية.'],
   chapo: ["Ces dates sont passées. Elles servent à préparer {0} : les notes de {0} ne sont pas encore dans ces données.", 'هذه التواريخ انتهت، والغرض منها الاستعداد لسنة {0}: مذكرات {0} لم تُدرج بعد في هذه المعطيات.'],
   vieux: ["Données arrêtées au {0}. Des notes ont pu paraître depuis : vérifier chaque date sur le site officiel.", 'المعطيات متوقفة عند {0}. ربما صدرت مذكرات بعد ذلك: يجب التحقق من كل تاريخ في الموقع الرسمي.'], perime: ["Ce site préparait l'année {1}, qui est passée. Les données n'ont pas été mises à jour depuis le {0} : ne pas s'en servir pour candidater.", 'أُعد هذا الموقع لسنة {1} التي انتهت. لم تُحيَّن المعطيات منذ {0}: لا يجب الاعتماد عليها للترشيح.'],
-  bac7: ['Baccalauréat {0}', 'بكالوريا {0}'], bac7s: ['dates lues sur un site privé', 'تواريخ مقروءة في موقع خاص'], bac7o: ['document officiel', 'الوثيقة الرسمية'],
+  bac70: ['Baccalauréat {0} : dates pas encore dans ces données.', 'بكالوريا {0}: لم تُدرج التواريخ بعد في هذه المعطيات.'], bac7: ['Baccalauréat {0}', 'بكالوريا {0}'], bac7s: ['dates lues sur un site privé', 'تواريخ مقروءة في موقع خاص'], bac7o: ['document officiel', 'الوثيقة الرسمية'],
   maint: ['À vérifier maintenant', 'يجب التحقق الآن'], maintS: ["D'après leurs dernières dates connues, ces dépôts tombent en cette période. Ils peuvent être ouverts, ou déjà fermés.", 'حسب آخر التواريخ المعروفة، يقع هذا الترشيح في هذه الفترة. قد يكون مفتوحا أو مغلقا.'], maintD: ['dernier dépôt connu : {0}', 'آخر ترشيح معروف: {0}'],
   reelT: ['Dépôts de {0} déjà publiés', 'ترشيحات {0} المعلن عنها'], reelS: ["Dates lues dans les notes de l'année. Les autres formations gardent leur repère de 2026.", 'تواريخ مقروءة في مذكرات السنة. باقي التكوينات تحتفظ بمرجع 2026.'], clos: ['dépôt clos', 'انتهى الترشيح'], chapoN: ["Compte fait sur les notes et avis officiels lus en 2026. Pour {0}, {1}.", 'أُنجز الحساب انطلاقا من المذكرات والإعلانات الرسمية المقروءة لسنة 2026. بالنسبة إلى {0}: {1}.'], dejaDate: ['une date déjà publiée', 'dates déjà publiées', 'تاريخ واحد معلن', 'تاريخان معلنان', 'تواريخ معلنة', 'تاريخا معلنا'],
   // filtres
@@ -228,6 +228,8 @@ const compte = (n, fr, ar) => k() ? (n === 1 ? ar[0] : n === 2 ? ar[1] : (n % 10
 const t2 = (c, n) => compte(n, T[c][0], T[c][1]);
 const formations = n => k() && !n ? 'لا يوجد تكوين' : compte(n, ['une formation', 'formations', 'e'], ['تكوين واحد', 'تكوينان', 'تكوينات', 'تكوينا']);
 const maj = s => s.charAt(0).toUpperCase() + s.slice(1);
+/* deux dates égales : 0, sinon l'ordre de la liste change d'un navigateur à l'autre */
+const ord = (a, b) => a < b ? -1 : a > b ? 1 : 0;
 const jour = iso => { const [, m, j] = iso.split('-').map(Number); return (k() ? j : j === 1 ? '1er' : j) + (k() ? ' ' : '\u00a0') + MOIS[m - 1][k()]; };
 const periode = (a, b) => a === b ? jour(a) : a.slice(0, 7) === b.slice(0, 7) ? (k() ? `من ${+a.slice(8)} إلى ${+b.slice(8)} ` : `${+a.slice(8)}–${+b.slice(8)}\u00a0`) + MOIS[+a.slice(5, 7) - 1][k()] : jour(a) + ' – ' + jour(b);
 const jourAn = iso => jour(iso) + ' ' + iso.slice(0, 4);
@@ -261,7 +263,7 @@ const ouvertes = () => TOUTES.filter(i => !ferme(i));
 const fermees = () => TOUTES.filter(i => ferme(i) && (S.dom === '' || F[i].dom === +S.dom) && cherche(i));
 const raison = i => { const c = ferme(i), v = c === 'serie' ? fait(i, 'séries') : c === 'anc' ? fait(i, 'année du bac') : null; return (c === 'serie' ? t('rSerie', esc(D.S[S.serie][k()])) : c === 'anc' ? t('rAnc', esc(minus(x(v[0])))) : t('rBac')) + (v ? statut(v) : ''); };
 const visibles = () => ouvertes().filter(i => (S.dom === '' || F[i].dom === +S.dom) && cherche(i));
-const parCloture = l => l.filter(i => date(i, 'clôture')).sort((a, b) => date(a, 'clôture') < date(b, 'clôture') ? -1 : 1);
+const parCloture = l => l.filter(i => date(i, 'clôture')).sort((a, b) => ord(date(a, 'clôture'), date(b, 'clôture')));
 const retenues = () => S.r.filter(i => F[i]);
 const DATEES = parCloture(TOUTES), AVANT = l => l.filter(i => sur(i) && date(i, 'clôture') < R2[0]);
 /* jours d'épreuve : « 25 et 26 juillet » ou « Du 16 au 18 juillet » dans la précision allonge l'épreuve */
@@ -328,7 +330,7 @@ const mode = i => { const l = [...(F[i].f['sélection'] || []), ...(F[i].f['épr
 const rien = (i, c) => { const v = c === 'écrit' && (F[i].f['sélection'] || []).find(v => /sans épreuve|Aucune épreuve/.test(v[0] + v[1])); return `<span class="abs">${v ? t('sansEp') + statut(v) : t('pasDate')}</span>`; };
 const bref = i => { const d = fait(i, 'durée'), m = mode(i), c = date(i, 'clôture'); return [d && (/^\d+ ans?$/.test(d[0]) ? ans(parseInt(d[0])) : esc(x(d[0]))) + statut(d), m, c ? t('cloC', jour(c)) + (sur(i) ? '' : ` <em>${t('nonConf')}</em>`) : t('cloN')].filter(Boolean).join(' · '); };
 const rang = (i, s) => `<li>${coche(i)}${dessin(F[i].o)}<a href="#f-${i}"><b>${titre(i)}</b>${sigle(i) ? ` <span>${compl(i)}</span>` : ''}${s ? `<small>${s}</small>` : ''}${notes(i, 1)}</a></li>`;
-const domaines = V => D.DOM.map((d, n) => { const l = V.filter(i => F[i].dom === n).sort((a, b) => (date(a, 'clôture') || '9') < (date(b, 'clôture') || '9') ? -1 : 1); return l.length ? `<section class="sansdate domaine"><h3>${esc(d[k()])} (${l.length})</h3><ul>${l.map(i => rang(i, bref(i))).join('')}</ul></section>` : ''; }).join('');
+const domaines = V => D.DOM.map((d, n) => { const l = V.filter(i => F[i].dom === n).sort((a, b) => ord(date(a, 'clôture') || '9', date(b, 'clôture') || '9')); return l.length ? `<section class="sansdate domaine"><h3>${esc(d[k()])} (${l.length})</h3><ul>${l.map(i => rang(i, bref(i))).join('')}</ul></section>` : ''; }).join('');
 function figure(l) {
   const E = echelle(l), dit = i => { const o = date(i, 'ouverture'), c = date(i, 'clôture'), e = date(i, 'écrit'), r = date(i, 'résultats'); return [o && t('lDep') + dp() + t('du', jour(o), jour(c)), !o && t('colFin') + dp() + jour(c), e && t('lEcr') + dp() + jour(e), r && t('lRes') + dp() + jour(r)].filter(Boolean).join('. '); };
   if (S.vue === 'table') return `<div class="cadre" tabindex="0" role="region" aria-label="${t('tableau')}"><table class="donnees"><thead><tr><th scope="col">${t('colF')}</th>${['ouverture', 'clôture', 'écrit', 'résultats'].map(c => `<th scope="col">${CH[c][k()]}</th>`).join('')}</tr></thead><tbody>${l.map(i => `<tr><th scope="row"><a href="#f-${i}">${esc(nom(i))}${sigle(i) ? ' ' + lat(sigle(i)) : ''}</a>${notes(i)}</th>${['ouverture', 'clôture', 'écrit', 'résultats'].map(c => `<td>${date(i, c) ? jour(date(i, c)) : rien(i, c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
@@ -368,10 +370,10 @@ function vigilance() {
 }
 /* 'A' : le calendrier du bac vient d'un document officiel */
 const bacSur = L => L.every(e => e[2] === 'A');
-const bac7 = () => D.B7.length === 4 ? `<p class="bac7"><b>${t('bac7', PROCH)}</b>${dp()}${T.rep[k()].map((r, n) => `${minus(r)} <b class="nd">${periode(...D.B7[n])}</b>`).join(vg())}. ${bacSur(D.B7) ? '' : `<em>${t('nonConf')}</em>${vg()}`}<a href="${esc(D.B7[0][3])}" target="_blank" rel="noopener noreferrer">${t(bacSur(D.B7) ? 'bac7o' : 'bac7s')}</a></p>` : '';
+const bac7 = () => D.B7.length === 4 ? `<p class="bac7"><b>${t('bac7', PROCH)}</b>${dp()}${T.rep[k()].map((r, n) => `${minus(r)} <b class="nd">${periode(...D.B7[n])}</b>`).join(vg())}. ${bacSur(D.B7) ? '' : `<em>${t('nonConf')}</em>${vg()}`}<a href="${esc(D.B7[0][3])}" target="_blank" rel="noopener noreferrer">${t(bacSur(D.B7) ? 'bac7o' : 'bac7s')}</a></p>` : `<p class="bac7">${t('bac70', PROCH)}</p>`;
 const cinq = (l, f) => l.length > 6 ? `<ul>${l.slice(0, 5).map(f).join('')}</ul><details><summary>${t('plusN', l.length - 5)}</summary><ul>${l.slice(5).map(f).join('')}</ul></details>` : `<ul>${l.map(f).join('')}</ul>`;
-const maintenant = V => { const l = PERIME() ? [] : V.map(i => prochain(i)).filter(z => z && !z.reel && !z.clos && z.v <= moins(auj(), -7) && z.fin >= moins(auj(), 21)).sort((a, b) => a.fin < b.fin ? -1 : 1); return l.length ? `<section class="maint"><h2>${t('maint')}</h2><p>${t('maintS')}</p>${cinq(l, z => `<li><a href="#f-${z.i}"><b>${titre(z.i)}</b></a>${sigle(z.i) ? ' ' + compl(z.i) : ''}${vg()}<span>${t('maintD', campagne(z))}</span></li>`)}</section>` : ''; };
-const publies = V => { const l = V.map(prochain).filter(z => z && (z.reel || z.clos)).sort((a, b) => (a.clos || 0) - (b.clos || 0) || (a.c < b.c ? -1 : 1)); return l.length ? `<section class="publies"><h2>${t('reelT', PROCH)}</h2><p>${t('reelS')}</p>${cinq(l, z => `<li><a href="#f-${z.i}"><b>${titre(z.i)}</b></a>${sigle(z.i) ? ' ' + compl(z.i) : ''}${vg()}<b>${campagne(z)}</b>${z.clos ? ' ' + t('clos') : ''}${z.sur ? '' : ` <em>${t('nonConf')}</em>`}</li>`)}</section>` : ''; };
+const maintenant = V => { const l = PERIME() ? [] : V.map(i => prochain(i)).filter(z => z && !z.reel && !z.clos && z.v <= moins(auj(), -7) && z.fin >= moins(auj(), 21)).sort((a, b) => ord(a.fin, b.fin)); return l.length ? `<section class="maint"><h2>${t('maint')}</h2><p>${t('maintS')}</p>${cinq(l, z => `<li><a href="#f-${z.i}"><b>${titre(z.i)}</b></a>${sigle(z.i) ? ' ' + compl(z.i) : ''}${vg()}<span>${t('maintD', campagne(z))}</span></li>`)}</section>` : ''; };
+const publies = V => { const l = V.map(prochain).filter(z => z && (z.reel || z.clos)).sort((a, b) => (a.clos || 0) - (b.clos || 0) || ord(a.c, b.c)); return l.length ? `<section class="publies"><h2>${t('reelT', PROCH)}</h2><p>${t('reelS')}</p>${cinq(l, z => `<li><a href="#f-${z.i}"><b>${titre(z.i)}</b></a>${sigle(z.i) ? ' ' + compl(z.i) : ''}${vg()}<b>${campagne(z)}</b>${z.clos ? ' ' + t('clos') : ''}${z.sur ? '' : ` <em>${t('nonConf')}</em>`}</li>`)}</section>` : ''; };
 const chapo = () => { const n = TOUTES.map(prochain).filter(z => z && (z.reel || z.clos)).length, d = T.dejaDate; return n ? t('chapoN', PROCH, compte(n, [d[0], d[1], 'e'], d.slice(2))) : t('chapo', PROCH); };
 const accueil = () => `<div class="ouverture"><h1>${t('titre', AVANT(DATEES).length, k() ? DATEES.filter(sur).length + ' تكوينا' : DATEES.filter(sur).length)}</h1>${PERIME() ? '' : `<p>${chapo()}</p>${bac7()}`}</div>${filtres()}<p class="lecture" id="lecture" role="status">${lecture()}</p><div id="resultat">${resultat()}</div>${vigilance()}<section class="versprive"><h2>${t('prT')}</h2><p>${t('prC')}</p><p><a class="b" href="#prive">${t('prL')}</a></p></section>`;
 
@@ -461,7 +463,7 @@ const auj = () => iso(new Date()), moins = (s, n) => { const d = new Date(s + 'T
 const PERIME = () => auj() >= PROCH + '-10-01', avis = () => PERIME() || moins(auj(), 45) > D.vu ? `<p class="perime" role="note">${t(PERIME() ? 'perime' : 'vieux', jourAn(D.vu), PROCH)}</p>` : '';
 const campagne = z => depot(z.o, z.c) + ' ' + z.an;
 function campagnes(i) {
-  return (F[i].f['clôture'] || []).filter(v => DATE.test(v[0])).sort((a, b) => a[0] < b[0] ? 1 : -1).map(v => { const c = v[0], u = (F[i].f['ouverture'] || []).find(w => DATE.test(w[0]) && w[0] <= c && J(c) - J(w[0]) < 200); return { i, o: u ? u[0] : null, c, an: c.slice(0, 4), fv: v, sur: v[5] === 'A' && (!u || u[5] === 'A') }; });
+  return (F[i].f['clôture'] || []).filter(v => DATE.test(v[0])).sort((a, b) => ord(b[0], a[0])).map(v => { const c = v[0], u = (F[i].f['ouverture'] || []).find(w => DATE.test(w[0]) && w[0] <= c && J(c) - J(w[0]) < 200); return { i, o: u ? u[0] : null, c, an: c.slice(0, 4), fv: v, sur: v[5] === 'A' && (!u || u[5] === 'A') }; });
 }
 function prochain(i) {
   const l = campagnes(i), z = l[0]; if (!z) return null;
@@ -472,7 +474,7 @@ function prochain(i) {
 }
 function plan() {
   const g = {}; retenues().forEach(i => { const z = prochain(i), s = z ? z.fv[3] + z.c : i; (g[s] = g[s] || []).push(i); });
-  return Object.values(g).map(g => { const i = g[0], a = g.map(i => fait(i, 'adresse de candidature')).find(Boolean); return Object.assign({ o: null, c: null, v: null, sur: true }, prochain(i), { i, ids: g, n: g.length > 1 ? maj(g.map(nom).join(vg())) : nom(i), s: g.length > 1 ? '' : sigle(i), a: a && a[0], av: a }); }).sort((a, b) => (b.reel || 0) - (a.reel || 0) || ((a.reel ? a.c : a.v || '9') < (b.reel ? b.c : b.v || '9') ? -1 : 1));
+  return Object.values(g).map(g => { const i = g[0], a = g.map(i => fait(i, 'adresse de candidature')).find(Boolean); return Object.assign({ o: null, c: null, v: null, sur: true }, prochain(i), { i, ids: g, n: g.length > 1 ? maj(g.map(nom).join(vg())) : nom(i), s: g.length > 1 ? '' : sigle(i), a: a && a[0], av: a }); }).sort((a, b) => (b.reel || 0) - (a.reel || 0) || ord(a.reel ? a.c : a.v || '9', b.reel ? b.c : b.v || '9'));
 }
 const pourquoi = z => z.reel ? (z.o ? t('p3', jour(z.o), jourAn(z.c)) : t('p4', jourAn(z.c))) : z.o ? t('p1', jour(z.o), jour(z.c), PROCH, z.an) : t('p2', jour(z.c), PROCH, z.an);
 function piecesDossier(e, R) {
