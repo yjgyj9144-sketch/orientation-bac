@@ -8,7 +8,7 @@ La vidéo est faite de captures du vrai site. Rien n'est retouché. L'élève es
 
 | Temps | Geste | À dire |
 |---|---|---|
-| 0:00 | Ouvrir le site, descendre un peu | Au Maroc, beaucoup d'élèves attendent les résultats du bac pour s'inscrire. En 2026, dans les documents officiels lus, 18 candidatures sur 40 fermaient avant les résultats du rattrapage. |
+| 0:00 | Ouvrir le site, descendre un peu | Une candidature peut fermer avant la fin du bac. En 2026, dans les documents officiels lus, 18 candidatures sur 40 fermaient avant les résultats du rattrapage. Attendre ses résultats pouvait donc fermer des portes. |
 | 0:18 | Série : SVT. Province : Nador. Domaine : Santé | Voici une élève de SVT à Nador, attirée par la santé. Elle fait trois choix. Aucun compte, aucun nom demandé. Ses réponses restent sur son téléphone. |
 | 0:42 | Descendre jusqu'au chronogramme | Elle voit six formations. Chaque barre est une période de dépôt. Les traits numérotés sont les dates du bac. |
 | 1:00 | Ouvrir « Facultés de médecine », puis descendre | Chaque date porte le numéro du document et la page. On peut vérifier. Plus bas, le site prévient : l'ISPITS fermait le 13 juillet, avant la réponse de médecine, le 21. Il fallait déposer sans attendre. |

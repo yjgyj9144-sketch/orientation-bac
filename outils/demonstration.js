@@ -28,8 +28,10 @@ main{position:absolute;left:528px;top:30px;width:690px;height:660px;display:flex
   const choisir = async (champ, v) => { const l = await montrer(`[data-f=${champ}]`, 1); await l.selectOption(v); await p.waitForTimeout(60); await image(1); await lever(); };
   const lire = async s => (await f.innerText(s)).replace(/\s+/g, ' ').trim();
 
-  const phrase = await lire('main h1');
-  await scene(18, 'Des candidatures ferment avant les résultats du bac', phrase, 'ترشيحات تُغلق قبل ظهور نتائج البكالوريا', 'بعض الترشيحات تنتهي قبل أن يعرف التلميذ نتيجته. الموقع يبين ذلك في صورة واحدة.', async () => { await tenir(8); await glisser('#resultat'); });
+  /* la même phrase, lue dans les deux langues du site */
+  const phrase = await lire('main h1'); await f.click('[data-a=langue]'); await p.waitForTimeout(200); const phraseAr = await lire('main h1'); await f.click('[data-a=langue]'); await p.waitForTimeout(200);
+  if (phrase === phraseAr || await lire('main h1') !== phrase) throw Error('première phrase : langue mal lue');
+  await scene(18, 'Une candidature peut fermer avant la fin du bac', phrase, 'قد يُغلق الترشيح قبل نهاية البكالوريا', phraseAr, async () => { await tenir(8); await glisser('#resultat'); });
   await scene(24, 'Une élève de SVT, à Nador', 'Trois choix : sa série, sa province, un domaine. Rien à créer, rien à envoyer. Ses réponses restent sur son téléphone.', 'تلميذة في علوم الحياة والأرض بالناظور', 'ثلاثة اختيارات: الشعبة، الإقليم، المجال. بدون حساب، والأجوبة تبقى في هاتفها.', async () => { await glisser('[data-f=serie]', 120); await choisir('serie', 'SVT'); await choisir('prov', 'nador'); await choisir('dom', '0'); await glisser('#lecture', 90); });
   await scene(18, 'Elle voit ce qui lui est ouvert, et quand', 'Chaque barre est un dépôt. Les traits numérotés sont les dates du bac.', 'ترى ما هو متاح لها، ومتى', 'كل شريط هو فترة ترشيح. الخطوط المرقمة هي تواريخ البكالوريا.', async () => { await glisser('.grille', 150); });
   await scene(28, 'La médecine : chaque date a sa page', "Le numéro entre crochets renvoie au document officiel. Plus bas : ce qu'il faut déposer avant d'avoir la réponse.", 'الطب: لكل تاريخ صفحة في الوثيقة', 'الرقم بين معقوفين يحيل على الوثيقة الرسمية. وفي الأسفل: ما يجب إيداعه قبل ظهور الجواب.', async () => { await toucher('#resultat a[href="#f-medecine"]'); await tenir(3); await glisser('.corps', 90); await tenir(6); await f.evaluate(() => [...document.querySelectorAll('main h2')].find(h => h.textContent === t('fAvant')).id = 'demo-avant'); await glisser('#demo-avant', 110); });

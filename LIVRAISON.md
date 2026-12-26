@@ -6,6 +6,7 @@
 
 | Fichier | À quoi il sert | Pour qui |
 |---|---|---|
+| `site-essai.html` | Le même site avec 12 formations sur 66, et une barre pour approuver ou demander une modification, écran par écran | Vous, et les personnes de votre choix |
 | `index.html` | Le site complet, en arabe et en français. S'ouvre sans connexion | Élève, famille |
 | `demonstration.mp4` | Le site montré en 3 minutes, sans son, légendes dans les deux langues | Responsable |
 | `DEMONSTRATION.md` | Les gestes et le texte à dire pour le montrer soi-même | Vous |
@@ -20,6 +21,7 @@
 - **Le site dit lui-même si une personne a relu.** Aujourd'hui, la page « Sources » écrit que non. Le jour venu, on écrit la date dans un fichier et la phrase change.
 - **Une personne qui doute peut l'écrire.** Avant, le contrôle refusait de marquer « incertaine » une date lue dans une note officielle. Maintenant, le site affiche alors « non confirmé ».
 - **La vidéo se refait par une commande** : l'année prochaine, elle montrera les nouvelles dates.
+- **Un site d'essai court pour décider** (demande du commanditaire). 12 formations très différentes : concours, dossier, accès ouvert, date non confirmée, aucune date. 17 écrans à juger au lieu de 71. Un bandeau dit que les nombres ne comptent que ces 12. Rien n'est envoyé : les avis se copient.
 - **Aucune voix ajoutée à la vidéo** : la personne qui présente parle elle-même, ou laisse lire.
 
 ## 3. Défauts trouvés en préparant la livraison, et corrigés
@@ -38,10 +40,11 @@ Détail dans `EPREUVE.md`. Le jury et les dix élèves ont été joués par l'au
 
 ## 5. Preuves
 - 57 contrôles réussis ; 3 133 comparaisons entre le site et les fichiers, 0 écart ; 654 écrans, 0 débordement.
-- Trois navigateurs : @NAV@
-- Copie neuve : @COPIE@
+- Trois navigateurs : Chromium, Firefox et WebKit (le moteur de Safari) : les 57 contrôles passent dans les trois, sur GitHub.
+- Copie neuve : dépôt téléchargé, une commande lancée, 57 contrôles réussis, `index.html` identique octet pour octet à celui remis.
 - Classeur : les 714 faits y sont tous, comparés un par un aux fichiers, 0 écart.
-- 42 fautes volontaires sur 42 vues, étapes 4 et 5 ensemble.
+- Site d'essai : 17 écrans à 320, 390 et 1280 pixels dans les deux langues, 0 erreur, 0 débordement ; parcours complet, avis gardés après rechargement, texte copié.
+- 43 fautes volontaires sur 43 vues, étapes 4 et 5 ensemble.
 - Une date, une condition et une adresse officielles mises en doute dans une copie : tous les contrôles passent.
 
 ## 6. Faiblesses
@@ -54,5 +57,5 @@ Détail dans `EPREUVE.md`. Le jury et les dix élèves ont été joués par l'au
 7. L'élève sans aucune envie reste peu aidé : les documents ne parlent pas des métiers.
 
 ## 7. La seule décision attendue
-Mettre en ligne maintenant, ou attendre la relecture par une personne ?
-**Mon avis : attendre.** Commencer par les feuilles 1, 2 et 3 de `RELECTURE.xlsx`.
+Approuver le site, ou demander des modifications, avec `site-essai.html`.
+**Mon avis sur la mise en ligne : attendre.** D'abord vos modifications, puis la relecture des feuilles 1, 2 et 3 de `RELECTURE.xlsx`.

@@ -90,7 +90,7 @@ Entre deux arrêts, ne rien demander que le PDF, une recherche ou le jugement pu
 - Années : une date nouvelle s'ajoute, sans effacer l'ancienne. `donnees/reglages.csv` dit quelle année est affichée ; ne jamais écrire une année dans `site/src/`.
 - Après toute modification : `python3 outils/mettre-a-jour.py` (contrôle, construction, essais ; ne publie rien).
 - Mode d'emploi pour une personne qui ne programme pas : MISE-A-JOUR.md. Le tenir exact.
-- `python3 outils/relecture.py` : classeur pour la relecture par une personne. `node outils/demonstration.js` : vidéo de 3 minutes. Résultats dans `livraison/`, hors du dépôt.
+- `python3 outils/relecture.py` : classeur pour la relecture par une personne. `node outils/demonstration.js` : vidéo de 3 minutes. `python3 outils/essai.py` : site d'essai de 12 formations, avec une barre d'avis. Résultats dans `livraison/`, hors du dépôt.
 - Un essai nouveau est lui-même essayé avec une faute volontaire.
 
 ## Continuité

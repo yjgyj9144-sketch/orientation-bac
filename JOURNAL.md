@@ -16,6 +16,7 @@
 - 2026-12-26 : étape 3. Contenu complet (pièces, places, coefficients, spécialités, privé), dossier avec pièces à préparer, dates du bac 2027 non confirmées, mise à jour annuelle en une commande. 685 faits, 82 sources, 36 contrôles. Rapport : CONSTRUCTION.md.
 - 2026-12-26 : étape 4. Dix élèves et un jury joués par l'auteur, sans agents ; 13 défauts corrigés. 714 faits, 83 sources, 53 contrôles. Rapport : EPREUVE.md. Fiche d'essai : ESSAI-ELEVES.md.
 - 2026-12-26 : étape 5. Classeur de relecture humaine, démonstration de 3 minutes, liste avant mise en ligne, quatre défauts corrigés (cases des pièces, bac étranger, doute refusé, numéros retournés en arabe). 57 contrôles. Rapport : LIVRAISON.md.
+- 2026-12-26 : à la demande du commanditaire, site d'essai de 12 formations avec une barre d'avis (`outils/essai.py`). Le site complet n'a pas changé.
 
 ## Premiers constats sur la source (vus à l'œil sauf mention contraire)
 - p. 4 et 117 : le guide dit lui-même qu'il reprend les notes et annonces de la saison précédente et demande de suivre celles de la saison en cours. La plupart des pages citent une source 2025/2026 ; p. 84 et 90 : 2024/2025 ; p. 108-116 : 2024/2025.
@@ -69,6 +70,6 @@
 - Relecture humaine par une autre personne : pas encore faite.
 
 ## Prochaine action exacte
-- ARRÊT de l'étape 5, avant toute mise en ligne. Attendre la décision du commanditaire. Avis donné : attendre la relecture humaine des feuilles 1, 2 et 3 de RELECTURE.xlsx.
+- ARRÊT de l'étape 5, avant toute mise en ligne. Le commanditaire doit approuver ou demander des modifications avec `site-essai.html` ; il colle son texte « Mes avis » dans la conversation. Traiter chaque « À modifier », chercher toute la famille du défaut, refaire l'essai. Avis donné pour la mise en ligne : attendre la relecture humaine des feuilles 1, 2 et 3 de RELECTURE.xlsx.
 - Quand le classeur revient rempli : corriger chaque « non » et chaque « doute » dans `donnees/`, relancer la commande, puis écrire la date dans « relecture humaine ».
 - Si l'accord de mise en ligne est donné par écrit : suivre MISE-EN-LIGNE.md, partie 3.
