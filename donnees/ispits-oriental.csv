@@ -1,25 +1,25 @@
-﻿Spécialité;Nom arabe;Séries admises en 2026;Première épreuve écrite en 2026;Ville selon le guide (page 17);Ville selon la note 2025;Ville selon la note 2026;Le guide face à la note 2025
-Infirmier polyvalent;ممرض متعدد الاختصاصات;SM-A, SM-B, SP, SVT, SAGR;SVT;"Oujda ; annexe de Nador";"Oujda ; annexe de Nador pour Nador et Driouch";"Oujda ; annexe de Nador pour Nador et Driouch";Juste en 2025
-Anesthésie et réanimation;ممرض في التخدير والإنعاش;SM-A, SM-B, SP, SVT, SAGR;SVT;Oujda;Oujda;Oujda;Juste en 2025
-Santé mentale;ممرض في الصحة النفسية;SM-A, SM-B, SP, SVT, SAGR;SVT;Oujda;Oujda;Fès;Juste en 2025
-Urgences et soins intensifs;ممرض في العلاجات الاستعجالية والعناية المركزة;SM-A, SM-B, SP, SVT, SAGR;SVT;Oujda;Oujda;Oujda;Juste en 2025
-Santé de la famille et santé communautaire;ممرض في صحة الأسرة والصحة الجماعاتية;SM-A, SM-B, SP, SVT, SAGR;SVT;Annexe de Nador;"Annexe de Nador ; annexe de Taza pour Guercif";Annexe de Taza;Incomplet : annexe de Taza pour Guercif oubliée
-Néphrologie et hémodialyse;ممرض مختص في أمراض الكلي وتصفية الدم;SM-A, SM-B, SP, SVT, SAGR;SVT;Absente;Oujda;Fès;Oubli du guide
-Gériatrie;ممرض في أمراض الشيخوخة;SM-A, SM-B, SP, SVT, SAGR;SVT;Absente;Annexe de Meknès;Rabat;Oubli du guide
-Bloc opératoire;ممرض مختص في العمليات الجراحية;SM-A, SM-B, SP, SVT, SAGR;SVT;Absente;Oujda;Oujda;Oubli du guide
-Nouveau-nés et enfants;ممرض في علاجات المواليد والأطفال;SM-A, SM-B, SP, SVT, SAGR;SVT;Oujda;"Oujda ; annexe de Nador pour Nador et Driouch";Oujda;Incomplet : annexe de Nador pour Nador et Driouch oubliée
-Laboratoire;المختبر;SM-A, SM-B, SP, SVT, SAGR;Chimie;Oujda;Oujda;Oujda;Juste en 2025
-Préparateur en pharmacie;محضر في الصيدلة;SM-A, SM-B, SP, SVT, SAGR;Chimie;Rabat;Oujda;Fès;Erreur du guide
-Diététique et nutrition;الحمية والتغذية;SM-A, SM-B, SP, SVT, SAGR;SVT;Rabat;Fès;Fès;Erreur du guide
-Santé et environnement;الصحة والبيئة;SM-A, SM-B, SP, SVT, SAGR;SVT;Rabat;Oujda;Fès;Erreur du guide
-Radiologie;الأشعة;SM-A, SM-B, SP, SVT, SAGR;Physique;Oujda;Oujda;Oujda;Juste en 2025
-Maintenance biomédicale;صيانة المعدات البيوطبية;SM-A, SM-B, SP, SVT, SAGR, STE, STM;Physique;Casablanca;Fès;Fès;Erreur du guide
-Statistiques sanitaires;الإحصائيات الصحية;SM-A, SM-B, SP, SVT, SAGR, ECO, SGC;Mathématiques;Rabat;Oujda;Oujda;Erreur du guide
-Orthoptie;مقوم البصر;SM-A, SM-B, SP, SVT, SAGR;Physique;Rabat;Fès;Rabat;Erreur du guide
-Orthophonie;مصحح النطق;SM-A, SM-B, SP, SVT, SAGR, LET;SVT;Rabat;Oujda;Fès;Erreur du guide
-Psychomotricité;نفساني حركي;SM-A, SM-B, SP, SVT, SAGR, LET;SVT;Rabat;Fès;Fès;Erreur du guide
-Ergothérapie;الترويض بالعمل;SM-A, SM-B, SP, SVT, SAGR, LET;SVT;Rabat;Fès;Fès;Erreur du guide
-Kinésithérapie;الترويض الطبي;SM-A, SM-B, SP, SVT, SAGR;SVT;Absente;Fès;Casablanca;Oubli du guide
-Orthoprothésie;واضع أجهزة استبدال الأعضاء;;;Marrakech;Marrakech;Non proposée;Juste en 2025
-Sage-femme;القبالة;SM-A, SM-B, SP, SVT, SAGR;SVT;Oujda;"Oujda ; annexe de Nador pour Nador et Driouch";Oujda;Incomplet : annexe de Nador pour Nador et Driouch oubliée
-Assistant social;مساعد اجتماعي;SP, SVT, SAGR, LET;Philosophie et sociologie;Fès;"Oujda ; annexe de Nador pour Nador et Driouch";Annexe de Nador;Erreur du guide
+﻿Spécialité;Nom arabe;Séries admises en 2026;Première épreuve écrite en 2026;Ville selon le guide (page 17);Ville selon la note 2025;Ville selon la note 2026;Le guide face à la note 2025;Source;Page de la ville en 2026
+Infirmier polyvalent;ممرض متعدد الاختصاصات;SM-A, SM-B, SP, SVT, SAGR;SVT;"Oujda ; annexe de Nador";"Oujda ; annexe de Nador pour Nador et Driouch";"Oujda ; annexe de Nador pour Nador et Driouch";Juste en 2025;note-2026-ispits;6
+Anesthésie et réanimation;ممرض في التخدير والإنعاش;SM-A, SM-B, SP, SVT, SAGR;SVT;Oujda;Oujda;Oujda;Juste en 2025;note-2026-ispits;7
+Santé mentale;ممرض في الصحة النفسية;SM-A, SM-B, SP, SVT, SAGR;SVT;Oujda;Oujda;Fès;Juste en 2025;note-2026-ispits;8
+Urgences et soins intensifs;ممرض في العلاجات الاستعجالية والعناية المركزة;SM-A, SM-B, SP, SVT, SAGR;SVT;Oujda;Oujda;Oujda;Juste en 2025;note-2026-ispits;8
+Santé de la famille et santé communautaire;ممرض في صحة الأسرة والصحة الجماعاتية;SM-A, SM-B, SP, SVT, SAGR;SVT;Annexe de Nador;"Annexe de Nador ; annexe de Taza pour Guercif";Annexe de Taza;Incomplet : annexe de Taza pour Guercif oubliée;note-2026-ispits;9
+Néphrologie et hémodialyse;ممرض مختص في أمراض الكلي وتصفية الدم;SM-A, SM-B, SP, SVT, SAGR;SVT;Absente;Oujda;Fès;Oubli du guide;note-2026-ispits;9
+Gériatrie;ممرض في أمراض الشيخوخة;SM-A, SM-B, SP, SVT, SAGR;SVT;Absente;Annexe de Meknès;Rabat;Oubli du guide;note-2026-ispits;10
+Bloc opératoire;ممرض مختص في العمليات الجراحية;SM-A, SM-B, SP, SVT, SAGR;SVT;Absente;Oujda;Oujda;Oubli du guide;note-2026-ispits;10
+Nouveau-nés et enfants;ممرض في علاجات المواليد والأطفال;SM-A, SM-B, SP, SVT, SAGR;SVT;Oujda;"Oujda ; annexe de Nador pour Nador et Driouch";Oujda;Incomplet : annexe de Nador pour Nador et Driouch oubliée;note-2026-ispits;9
+Laboratoire;المختبر;SM-A, SM-B, SP, SVT, SAGR;Chimie;Oujda;Oujda;Oujda;Juste en 2025;note-2026-ispits;13
+Préparateur en pharmacie;محضر في الصيدلة;SM-A, SM-B, SP, SVT, SAGR;Chimie;Rabat;Oujda;Fès;Erreur du guide;note-2026-ispits;13
+Diététique et nutrition;الحمية والتغذية;SM-A, SM-B, SP, SVT, SAGR;SVT;Rabat;Fès;Fès;Erreur du guide;note-2026-ispits;15
+Santé et environnement;الصحة والبيئة;SM-A, SM-B, SP, SVT, SAGR;SVT;Rabat;Oujda;Fès;Erreur du guide;note-2026-ispits;14
+Radiologie;الأشعة;SM-A, SM-B, SP, SVT, SAGR;Physique;Oujda;Oujda;Oujda;Juste en 2025;note-2026-ispits;13
+Maintenance biomédicale;صيانة المعدات البيوطبية;SM-A, SM-B, SP, SVT, SAGR, STE, STM;Physique;Casablanca;Fès;Fès;Erreur du guide;note-2026-ispits;15
+Statistiques sanitaires;الإحصائيات الصحية;SM-A, SM-B, SP, SVT, SAGR, ECO, SGC;Mathématiques;Rabat;Oujda;Oujda;Erreur du guide;note-2026-ispits;14
+Orthoptie;مقوم البصر;SM-A, SM-B, SP, SVT, SAGR;Physique;Rabat;Fès;Rabat;Erreur du guide;note-2026-ispits;11
+Orthophonie;مصحح النطق;SM-A, SM-B, SP, SVT, SAGR, LET;SVT;Rabat;Oujda;Fès;Erreur du guide;note-2026-ispits;11
+Psychomotricité;نفساني حركي;SM-A, SM-B, SP, SVT, SAGR, LET;SVT;Rabat;Fès;Fès;Erreur du guide;note-2026-ispits;12
+Ergothérapie;الترويض بالعمل;SM-A, SM-B, SP, SVT, SAGR, LET;SVT;Rabat;Fès;Fès;Erreur du guide;note-2026-ispits;12
+Kinésithérapie;الترويض الطبي;SM-A, SM-B, SP, SVT, SAGR;SVT;Absente;Fès;Casablanca;Oubli du guide;note-2026-ispits;11
+Orthoprothésie;واضع أجهزة استبدال الأعضاء;;;Marrakech;Marrakech;Non proposée;Juste en 2025;note-2026-ispits;
+Sage-femme;القبالة;SM-A, SM-B, SP, SVT, SAGR;SVT;Oujda;"Oujda ; annexe de Nador pour Nador et Driouch";Oujda;Incomplet : annexe de Nador pour Nador et Driouch oubliée;note-2026-ispits;16
+Assistant social;مساعد اجتماعي;SP, SVT, SAGR, LET;Philosophie et sociologie;Fès;"Oujda ; annexe de Nador pour Nador et Driouch";Annexe de Nador;Erreur du guide;note-2026-ispits;16

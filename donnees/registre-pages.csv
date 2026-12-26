@@ -44,16 +44,16 @@
 43;ISITT Tanger, tourisme;oui;oui;Copie de note ou avis officiel;Erreur trouvée;"Filières et séries périmées ; adresse www.isite.ma fausse"
 44;INSAP, archéologie et patrimoine;oui;oui;Copie de note ou avis officiel;Pas d'erreur trouvée;
 45;Séparateur : classes préparatoires et BTS;oui;non, page en image;Sans objet;Page sans donnée;
-46;Classes préparatoires, conditions et centres;oui;oui;Copie de note ou avis officiel;Erreur trouvée;Une adresse écrite avec des virgules
+46;Classes préparatoires, conditions et centres;oui;oui;Copie de note ou avis officiel;Erreur trouvée;Une adresse écrite avec des virgules. Ne dit pas qu'il faut candidater avant les résultats du rattrapage, ni qu'il faut se préinscrire à chaque tour de la liste d'attente
 47;Classes préparatoires, débouchés;oui;oui;Aucune source extérieure trouvée;Non confirmé;
-48;BTS, conditions et centres;oui;oui;Copie de note ou avis officiel;Erreur trouvée;Les deux adresses de candidature sont fausses
+48;BTS, conditions et centres;oui;oui;Copie de note ou avis officiel;Erreur trouvée;Les deux adresses de candidature sont fausses. La règle « 75 % des places aux bacs techniques et professionnels » est fausse pour 27 spécialités sur 30
 49;BTS, séries admises par filière;oui;oui;Copie de note ou avis officiel;Erreur trouvée;Deux séries oubliées en intelligence artificielle
 50;Séparateur : université Mohammed Premier;oui;oui;Sans objet;Page sans donnée;
 51;Université d'Oujda : droit, économie;oui;oui;Copie de note ou avis officiel;Pas d'erreur trouvée;Lien cliquable de Nador cassé (pages 51 à 55)
 52;Université d'Oujda : lettres;oui;oui;Copie de note ou avis officiel;Pas d'erreur trouvée;
 53;Université d'Oujda : sciences;oui;oui;Copie de note ou avis officiel;Erreur trouvée;Anciens troncs communs
 54;Université d'Oujda : filières sans tronc commun;oui;oui;Copie de note ou avis officiel;Erreur trouvée;3 filières hors de la note 2025, 2 oubliées
-55;Faculté pluridisciplinaire de Nador;oui;oui;Copie de note ou avis officiel;Erreur trouvée;"Dit ouverte à tout le Maroc ; réservée à l'Oriental et à Al Hoceima"
+55;Faculté pluridisciplinaire de Nador;oui;oui;Copie de note ou avis officiel;Erreur trouvée;"Dit ses troncs communs ouverts à tout le Maroc ; ils sont réservés à l'Oriental et à Al Hoceima"
 56;ESEF Oujda, licence d'éducation;oui;oui;Copie de note ou avis officiel;Erreur trouvée;Date de calcul de l'âge
 57;Licence d'éducation, autres ESEF;oui;oui;Copie de note ou avis officiel;Erreur trouvée;"Filières oubliées ; adresses de Berrechid et d'Agadir fausses ; le lien d'El Jadida ouvre le site de Kénitra"
 58;Études islamiques;oui;oui;Copie de note ou avis officiel;Erreur trouvée;"Adresse de Dar el Hadith fausse ; Coran entier exigé et bourse de 2 000 DH par mois non dits. Les facultés de charia n'ont pas été comparées"

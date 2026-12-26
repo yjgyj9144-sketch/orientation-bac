@@ -8,6 +8,8 @@
 - 2026-12-25 : source de comparaison. Guide 2026 de l'académie Drâa-Tafilalet, 156 pages, PDF créé le 2026-01-22, SHA-256 9bc05769c19055cb5d0f2c4d5ec2b03f8e99a3a640fd98dd5530210148cab927, copie trouvée sur tawjih.info (hébergeur non officiel).
 - 2026-12-25 : étape 1 commencée. Double lecture par 12 agents lancée, puis arrêtée. Aucun de leurs résultats n'est utilisé.
 - 2026-12-25 : 34 pages du guide comparées aux notes et avis de concours de 2024, 2025 et 2026 (copies trouvées sur tawjih.info, hébergeur non officiel). Résultat : donnees/comparaison-guide.md. 16 pages contiennent au moins une erreur, lue deux fois par le même lecteur.
+- 2026-12-26 : étape 1 terminée. 118 pages au registre ; 50 comparées à une copie de note ou d'avis officiel, 28 avec au moins une erreur. Rapport : DECOUVERTE.md. Détail : donnees/comparaison-guide.md, réécrit en entier.
+- 2026-12-26 : données structurées en CSV (622 faits, 66 formations, 63 sources, coefficients, places, villes, BTS, classes préparatoires, formation professionnelle, privé, passerelles, calendrier du bac).
 
 ## Premiers constats sur la source (vus à l'œil sauf mention contraire)
 - p. 4 et 117 : le guide dit lui-même qu'il reprend les notes et annonces de la saison précédente et demande de suivre celles de la saison en cours. La plupart des pages citent une source 2025/2026 ; p. 84 et 90 : 2024/2025 ; p. 108-116 : 2024/2025.
@@ -23,6 +25,9 @@
 - 2026-12-25 : pages 7, 16 et 20, le guide applique la règle de 2024 sous une référence de 2025. Vérifié sur les notes des deux années.
 - 2026-12-25 : plateforme nationale de candidature. Les notes 2025 et 2026 (ENCG, médecine, licence d'éducation, art et design) donnent www.cursussup.gov.ma. La contradiction avec « Tawjihi » est tranchée.
 
+- 2026-12-26 : contrôle de 40 informations au hasard, 40 justes. Deux erreurs vues à côté du tirage : contrôle des textes explicatifs refait en entier sur les images. Causes et corrections : donnees/controle-40.md.
+- 2026-12-26 : outils/verifier.py ne trouve aucune erreur ; 18 fautes volontaires sur 18 détectées.
+
 ## Décisions
 - 2026-12-25 : sauvegarde sur un dépôt GitHub public, accepté par le commanditaire. Son nom et sa fonction sont retirés des fichiers. Cet accord concerne les fichiers de travail, pas la mise en ligne du site.
 - Ne pas envoyer le PDF source dans ce dépôt public sans vérifier le droit de le diffuser.
@@ -30,10 +35,17 @@
 - Un extrait de recherche web est une piste, jamais une donnée vérifiée.
 - 2026-12-25 : contrôle renforcé des données critiques (deux lectures séparées de chacune, puis relecture humaine avant livraison), car un échantillon de 40 peut laisser passer une date fausse. Détail dans CLAUDE.md.
 - 2026-12-25 : règle de source choisie par le commanditaire. Les règles du site viennent des notes officielles de l'année ; le guide sert de liste des formations. Détail dans CLAUDE.md.
+- 2026-12-26 : aucune donnée n'est dite « confirmée » tant qu'une note 2027 n'est pas lue. Une note 2024 à 2026 donne « Année précédente » ; un site privé ou le guide seul donne « Incertaine ».
+- 2026-12-26 : chaque formation doit avoir une ligne « séries », même « non donnée » : une série oubliée cacherait une voie à l'élève.
+- 2026-12-26 : les seuils des pages 93 et 94 du guide ne seront jamais montrés comme des notes à atteindre.
 
 ## Points ouverts
-- Sources officielles illisibles depuis la session : demander au commanditaire de télécharger et de joindre les pages ou PDF officiels nécessaires, une fois le PDF principal lu.
-- Les notes 2027 ne sont pas encore parues. Les dates 2026 servent seulement à prévoir.
+- Sites officiels illisibles depuis la session. Les notes viennent de copies sur un site privé : à relire sur le site officiel avant toute publication.
+- Les notes 2027 ne sont pas parues. Les dates 2026 servent seulement à prévoir.
+- IFPS : fenêtre habituelle en décembre, aucune note 2026 trouvée. À vérifier tout de suite.
+- 19 formations sans date de clôture ; pièces des dossiers non relevées ; bourse Minhaty contradictoire.
+- Dates du bac 2026 connues par des extraits de presse seulement.
+- Relecture humaine par une autre personne : pas encore faite.
 
 ## Prochaine action exacte
-- Comparer les pages 23, 30, 41, 42, 47, 50 à 55 et 57 à 116, faire la seconde lecture des données critiques, vérifier toutes les adresses web du guide (147 repérées, 3 fautes prouvées aux pages 43, 46 et 48), remplir le registre des 118 pages, contrôler 40 informations au hasard, puis remettre le rapport de Découverte.
+- ARRÊT de l'étape 1. Attendre l'accord du commanditaire. Ensuite seulement : écrire EXCELLENCE.md (critères et preuves), puis suivre la méthode créative de l'étape 2.

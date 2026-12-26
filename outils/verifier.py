@@ -144,9 +144,29 @@ for i, l in lire('bts-oriental.csv'):
 for nom in ('ispits-oriental.csv', 'cpge-oriental.csv'):
     lire(nom)
 
+for i, l in lire('passerelles.csv'):
+    if l['Formation'] not in formations or l['Source'] not in sources or not l['Page de la source'] or not re.fullmatch(r'\d*', l['Places en 2026']) or l['Statut'] not in STATUTS[l['Preuve']]:
+        erreurs.append(f'passerelles.csv, ligne {i} : formation, source, page, places ou statut à corriger')
+
+for i, l in lire('calendrier-bac.csv'):
+    d, f = date(l['Début']), date(l['Fin'])
+    if not d or not f or d > f or str(d.year) != l['Année'] or l['Statut'] not in STATUTS.get(l['Preuve'], ()):
+        erreurs.append(f'calendrier-bac.csv, ligne {i} : dates ou statut à corriger')
+# « Avant / après les résultats » écrit dans une précision doit être vrai
+res = {(l['Année'], 'rattrapage' in l['Événement']): l['Début'] for _, l in lire('calendrier-bac.csv') if l['Événement'].startswith('Résultats')}
+for i, l in faits:
+    if l['Champ'] == 'clôture' and 'résultats du bac' in l['Précision'] and 'Avant les résultats' in l['Précision']:
+        if (r := res.get((l['Année'], False))) and l['Valeur'] >= r:
+            erreurs.append(f"faits.csv, ligne {i} : {l['Valeur']} n'est pas avant les résultats ({r})")
+
 pages = [int(l['Page']) for _, l in lire('registre-pages.csv')]
 if sorted(pages) != list(range(1, 119)):
     erreurs.append('registre-pages.csv : les 118 pages ne sont pas toutes là, une seule fois')
+
+# La série du bac est la première question de l'élève : chaque formation en dit quelque chose, même « non donnée »
+for f in formations:
+    if not any(l['Formation'] == f and l['Champ'] == 'séries' for _, l in faits):
+        erreurs.append(f'faits.csv : aucune ligne « séries » pour {f}')
 
 # Une source de l'an passé : l'élève doit le voir
 if (an := max(int(s['Année']) for s in sources.values())) < datetime.date.today().year:
