@@ -85,6 +85,7 @@ iscae;adresse de candidature;www.groupeiscae.ma;;2026;avis-2026-iscae;1;1;Année
 iscae;villes de l'Oriental;Casablanca;Épreuves à Casablanca;2026;avis-2026-iscae;1;1;Année précédente;Casablanca et Rabat;11;À confirmer;Œil et machine;
 iscae;épreuves;Anglais, culture générale en français, mathématiques, puis entretien;;2026;guide-2026;11;3;Incertaine;Anglais, culture générale en français, mathématiques, puis entretien;11;Guide seul;Œil et machine;
 iscae;règle;Candidature ouverte avant les résultats du bac;;2026;avis-2026-iscae;1;1;Année précédente;;11;Absent du guide;Œil et machine;
+iscae;année du bac;Toute année;Élève de terminale, ou bac déjà obtenu;2026;avis-2026-iscae;1;1;Année précédente;;11;Absent du guide;Œil, deux fois;Ajouté à l'étape 4
 est;durée;2 ans;DUT;2026;note-2026-est;3;1;Année précédente;2 ans;12;Identique;Œil et machine;
 est;séries;ECO, SGC, SM-A, SM-B, SP, SVT, SAGR, PRO-COMPTA, PRO-COM, PRO-LOG, PRO-GEST, STE, STM, PRO-MIR, PRO-SEN, PRO-MAIN, PRO-AUTO, PRO-ELEC, PRO-ENR, PRO-FROID, PRO-AERO, PRO-FABM, PRO-STRM, PRO-AGRI, PRO-CHAN, PRO-DESB;Selon la filière. Coefficients dans coefficients.csv;2026;note-2026-est;11, 12;1;Année précédente;;;Non comparé;Œil, deux fois;
 est;année du bac;Année du concours ou année précédente;En 2026 : bac 2026 ou 2025;2026;note-2026-est;3;1;Année précédente;;;Non comparé;Œil et machine;
@@ -102,6 +103,7 @@ est;sélection;(75 % national + 25 % régional) × coefficient de la série;Sur 
 est;règle;Ne pas répondre à une proposition dans le délai vaut refus définitif : l'élève sort de toute la procédure;;2026;note-2026-est;4;1;Année précédente;;12;Absent du guide;Œil et machine;
 est;règle;Un choix obtenu annule tous les choix classés après lui;;2026;note-2026-est;4;1;Année précédente;;12;Absent du guide;Œil et machine;
 est;qui peut déposer;Élève inscrit en terminale, ou bachelier de l'année précédente;Il n'est pas nécessaire d'avoir déjà ses résultats du bac;2026;note-2026-est;3;1;Année précédente;;12;Absent du guide;Œil et machine;
+est;règle;Bac étranger : pièces à déposer avant la clôture générale;Au plus tard le 5 août 2026;2026;note-2026-est;3;1;Année précédente;;12;Absent du guide;Œil, deux fois;Ajouté à l'étape 4
 fst;durée;3 ans;Licence;2026;note-2026-fst;2;1;Année précédente;3 ans;13;Identique;Œil et machine;
 fst;séries;SM-A, SM-B, SP, SVT, SAGR, STE, STM, PRO-AERO, PRO-MAIN, PRO-FABM, PRO-ELEC, PRO-MIR, PRO-FROID, PRO-SEN, PRO-AUTO, PRO-CHAN, PRO-DESB, PRO-STRM, PRO-AGRI;Selon le tronc commun. Coefficients dans coefficients.csv;2026;note-2026-fst;4, 5, 6;1;Année précédente;SM-A, SM-B, SP, SVT, SAGR, STE, STM, PRO-AERO, PRO-MAIN, PRO-FABM, PRO-ELEC, PRO-MIR, PRO-FROID, PRO-SEN, PRO-AUTO, PRO-CHAN, PRO-DESB, PRO-STRM, PRO-AGRI;13;Identique;Œil et machine;
 fst;année du bac;Année du concours ou année précédente;En 2026 : bac 2026 ou 2025;2026;note-2026-fst;4;1;Année précédente;Année du concours ou année précédente;13;Identique;Œil et machine;
@@ -121,6 +123,7 @@ fst;règle;Ne pas répondre à une proposition dans le délai vaut refus défini
 fst;règle;8 troncs communs;;2026;note-2026-fst;4;1;Année précédente;4 troncs communs (BCG, MIP, MIPC, GE-GM);13;Erreur du guide;Œil et machine;
 fst;règle;Un choix obtenu annule tous les choix classés après lui;;2026;note-2026-fst;8;1;Année précédente;;13;Absent du guide;Œil et machine;
 fst;qui peut déposer;Élève inscrit en terminale, ou bachelier de l'année précédente;Il n'est pas nécessaire d'avoir déjà ses résultats du bac;2026;note-2026-fst;4;1;Année précédente;;13;Absent du guide;Œil et machine;
+fst;règle;Bac étranger : pièces à déposer avant la clôture générale;Au plus tard le 5 août 2026;2026;note-2026-fst;7;1;Année précédente;;13;Absent du guide;Œil, deux fois;Ajouté à l'étape 4
 eniadb;durée;5 ans;2 ans de cycle préparatoire puis 3 ans d'ingénieur;2026;guide-2026;14;3;Incertaine;5 ans;14;Guide seul;Œil et machine;
 eniadb;séries;SM-A, SM-B, SP, STE, STM;;2026;guide-2026;14;3;Incertaine;SM-A, SM-B, SP, STE, STM;14;Guide seul;Œil et machine;
 eniadb;année du bac;Année du concours ou année précédente;En 2026 : bac 2026 ou 2025;2026;avis-2026-eniadb;1;1;Année précédente;Année du concours ou année précédente;14;Identique;Œil et machine;
@@ -240,7 +243,7 @@ inau;présélection;2026-07-27;;2026;avis-2026-inau;2;1;Année précédente;;21;
 inau;confirmation début;2026-08-17;Sans confirmation, pas de concours;2026;avis-2026-inau;2;1;Année précédente;;21;Absent du guide;Œil et machine;
 inau;confirmation fin;2026-08-27;;2026;avis-2026-inau;2;1;Année précédente;;21;Absent du guide;Œil et machine;
 inau;convocation;2026-09-01;;2026;avis-2026-inau;2;1;Année précédente;;21;Absent du guide;Œil et machine;
-inau;écrit;2026-09-06;9 h 30;2026;avis-2026-inau;2;1;Année précédente;;21;Absent du guide;Œil et machine;
+inau;écrit;2026-09-06;9 h 30. Résultats de l'écrit le 17 septembre;2026;avis-2026-inau;2;1;Année précédente;;21;Absent du guide;Œil et machine;
 inau;oral début;2026-09-21;;2026;avis-2026-inau;2;1;Année précédente;;21;Absent du guide;Œil et machine;
 inau;oral fin;2026-09-22;;2026;avis-2026-inau;2;1;Année précédente;;21;Absent du guide;Œil et machine;
 inau;résultats;2026-09-24;;2026;avis-2026-inau;2;1;Année précédente;;21;Absent du guide;Œil et machine;
@@ -405,6 +408,7 @@ ismac;places;100;Quatre groupes de 25 : Rabat 75, Dakhla 25;2026;avis-2026-ismac
 ismac;adresse de candidature;ismac-inscriptions.com;;2026;avis-2026-ismac;1;1;Année précédente;www.ismac.ac.ma;37;Changé depuis;Œil et machine;
 ismac;séries;TOUTES;"Études cinématographiques ; cinéma, gaming et web";2026;avis-2026-ismac;2;1;Année précédente;TOUTES;37;Identique;Œil et machine;
 ismac;séries;SM-A, SM-B, SP, SVT, STE, PRO-SEN;Son et image. Bac professionnel : « maintenance et systèmes numériques », écrit ainsi dans l'avis;2026;avis-2026-ismac;2;1;Année précédente;Bac scientifique ou technique, sans liste;37;À confirmer;Œil et machine;
+ismac;année du bac;Année du concours ou année précédente;En 2026 : bac 2026 ou 2025;2026;avis-2026-ismac;2;1;Année précédente;;37;Absent du guide;Œil, deux fois;Ajouté à l'étape 4
 inba;séries;TOUTES;;2026;avis-2026-inba;1;1;Année précédente;TOUTES;38;Identique;Œil et machine;
 inba;âge minimum;17;;2026;avis-2026-inba;1;1;Année précédente;17;38;Identique;Œil et machine;
 inba;âge maximum;24;Au 16 juillet 2026 : né le 16 juillet 2002 ou après;2026;avis-2026-inba;1;1;Année précédente;24;38;Identique;Œil et machine;
@@ -437,6 +441,7 @@ ensad;règle;Deux filières ouvertes;;2026;note-2026-ensad;4;1;Année précéden
 ensad;règle;Ne pas répondre à une proposition dans le délai vaut refus définitif : l'élève sort de toute la procédure;;2026;note-2026-ensad;4;1;Année précédente;;40;Absent du guide;Œil et machine;
 ensad;règle;Un choix obtenu annule tous les choix classés après lui;;2026;note-2026-ensad;4;1;Année précédente;;40;Absent du guide;Œil et machine;
 ensad;qui peut déposer;Élève inscrit en terminale, ou bachelier de l'année précédente;Il n'est pas nécessaire d'avoir déjà ses résultats du bac;2026;note-2026-ensad;2;1;Année précédente;;40;Absent du guide;Œil et machine;
+ensad;règle;Bac étranger : pièces à déposer avant la clôture générale;Au plus tard le 5 août 2026;2026;note-2026-ensad;4;1;Année précédente;;40;Absent du guide;Œil, deux fois;Ajouté à l'étape 4
 isitt;séries;TOUTES;;2026;avis-2026-isitt;1;1;Année précédente;Liste limitée de séries;43;Erreur du guide;Œil et machine;
 isitt;âge maximum;25;;2026;avis-2026-isitt;1;1;Année précédente;25;43;Identique;Œil et machine;
 isitt;moyenne minimale;14;;2026;avis-2026-isitt;1;1;Année précédente;14;43;Identique;Œil et machine;
@@ -477,6 +482,7 @@ cpge;adresse de candidature;www.cpge.ac.ma;;2026;note-2026-cpge;1;1;Année préc
 cpge;adresse de candidature;massarservice.men.gov.ma/moutamadris;;2026;note-2026-cpge;2;1;Année précédente;massarservice.men,gov,ma/moutamadris;46;Erreur du guide;Œil et machine;
 cpge;règle;Mention assez bien exigée, sauf séries SM, STE et STM;;2026;note-2026-cpge;2;1;Année précédente;Mention assez bien exigée, sauf séries SM, STE et STM;46;Identique;Œil et machine;
 cpge;séries;SM-A, SM-B, SP, SVT, SAGR, STE, STM, ECO, SGC;Selon la filière : voir cpge-oriental.csv;2026;note-2026-cpge-annexes;8;1;Année précédente;SM-A, SM-B, SP, SVT, SAGR, STE, STM, ECO, SGC;46;Identique;Œil et machine;
+cpge;règle;Liste additionnelle et complémentaire : inscription à une période fixée;En 2026 : du 10 au 16 juillet;2026;note-2026-cpge;3;1;Année précédente;;46;Absent du guide;Œil, deux fois;Ajouté à l'étape 4
 bts;durée;2 ans;;2026;guide-2026;48;3;Incertaine;2 ans;48;Guide seul;Œil et machine;
 bts;âge maximum;23;À la fin de septembre 2026;2026;note-2026-bts;1;1;Année précédente;;;Non comparé;Œil et machine;
 bts;ouverture;2026-06-19;;2026;note-2026-bts;1;1;Année précédente;;48;Absent du guide;Œil et machine;
@@ -514,6 +520,7 @@ licence-education;sélection;(75 % national + 25 % régional) × coefficient de 
 licence-education;règle;Un choix obtenu annule tous les choix classés après lui;;2026;note-2026-licence-education;6;1;Année précédente;;56;Absent du guide;Œil et machine;
 licence-education;règle;Pour améliorer son choix : cliquer sur « تحسين الاختيار » et déposer son dossier dans l'établissement déjà obtenu;;2026;note-2026-licence-education;6;1;Année précédente;;56;Absent du guide;Œil et machine;
 licence-education;qui peut déposer;Élève inscrit en terminale, ou bachelier de l'année précédente;Il n'est pas nécessaire d'avoir déjà ses résultats du bac;2026;note-2026-licence-education;3;1;Année précédente;;56;Absent du guide;Œil et machine;
+licence-education;règle;Bac étranger : pièces à déposer avant la clôture générale;Au plus tard le 5 août 2026;2026;note-2026-licence-education;4;1;Année précédente;;56;Absent du guide;Œil, deux fois;Ajouté à l'étape 4
 ump;règle;La faculté dépend de la province où le bac a été obtenu;;2026;note-2026-universites;1;1;Année précédente;La faculté dépend de la province où le bac a été obtenu;51;Identique;Œil et machine;
 ump;villes de l'Oriental;Oujda, Nador, selon la filière;"Troncs communs : Oriental et Al Hoceima ; six provinces de plus pour les études amazighes. Filières sans tronc commun : tout le Maroc. La note ne dit pas qui va à Oujda et qui va à Nador : à demander à l'université";2026;note-2026-universites;11;1;Année précédente;Troncs communs de Nador ouverts à tout le Maroc;51;Erreur du guide;Œil et machine;
 ump;séries;TOUTES;Accès ouvert à tous les bacheliers;2026;note-2026-universites;1;1;Année précédente;TOUTES;51;Identique;Œil et machine;
@@ -521,7 +528,7 @@ edhh;durée;4 ans;Huit semestres, dont deux préparatoires;2026;avis-2026-edhh;1
 edhh;moyenne minimale;12;12/20 en moyenne générale, en arabe, en français et en anglais ou espagnol;2026;avis-2026-edhh;1;1;Année précédente;12;58;Identique;Œil et machine;
 edhh;clôture;2026-07-09;Avant 16 h 30;2026;avis-2026-edhh;1;1;Année précédente;;58;Absent du guide;Œil et machine;
 edhh;présélection;2026-07-11;;2026;avis-2026-edhh;1;1;Année précédente;;58;Absent du guide;Œil et machine;
-edhh;oral début;2026-07-13;Récitation du Coran entier;2026;avis-2026-edhh;1;1;Année précédente;;58;Absent du guide;Œil et machine;
+edhh;oral début;2026-07-13;"Récitation du Coran entier ; résultat le 14 juillet";2026;avis-2026-edhh;1;1;Année précédente;;58;Absent du guide;Œil et machine;
 edhh;écrit;2026-07-15;15 et 16 juillet;2026;avis-2026-edhh;1;1;Année précédente;;58;Absent du guide;Œil et machine;
 edhh;places;40;;2026;avis-2026-edhh;1;1;Année précédente;;58;Absent du guide;Œil et machine;
 edhh;année du bac;Année du concours ou année précédente;;2026;avis-2026-edhh;1;1;Année précédente;;;Non comparé;Œil et machine;
@@ -562,6 +569,11 @@ ifmeree-ts;oral fin;2026-09-11;;2026;avis-2026-ifmeree-ts;1;1;Année précédent
 ifmeree-ts;résultats;2026-09-12;;2026;avis-2026-ifmeree-ts;1;1;Année précédente;;70;Absent du guide;Œil et machine;
 ifmeree-ts;adresse de candidature;inscription.ifmeree.ac.ma;Le guide donne aussi www.ifmeree.ma, qui est faux;2026;avis-2026-ifmeree-ts;1;1;Année précédente;inscription.ifmeree.ac.ma;70;Identique;Œil et machine;
 ifmeree-ts;séries;SM-A, SM-B, SP, SVT, SAGR, STE, STM, PRO;Bac professionnel : « professionnel industriel » seulement, liste non donnée;2026;avis-2026-ifmeree-ts;1;1;Année précédente;SM-A, SM-B, SP, SVT, SAGR, STE, STM, PRO;70;Identique;Œil, deux fois;
+ifmeree-ts;durée;2 ans;;2026;avis-2026-ifmeree-ts;1;1;Année précédente;;70;Absent du guide;Œil, deux fois;Ajouté à l'étape 4
+ifmeree-ts;sélection;Présélection sur dossier, puis entretien oral;Admission : points de l'examen national et note de l'entretien;2026;avis-2026-ifmeree-ts;1;1;Année précédente;;70;Absent du guide;Œil, deux fois;Ajouté à l'étape 4
+ifmeree-ts;inscription début;2026-09-14;;2026;avis-2026-ifmeree-ts;1;1;Année précédente;;70;Absent du guide;Œil, deux fois;Ajouté à l'étape 4
+ifmeree-ts;inscription fin;2026-09-18;;2026;avis-2026-ifmeree-ts;1;1;Année précédente;;70;Absent du guide;Œil, deux fois;Ajouté à l'étape 4
+ifmeree-ts;liste d'attente fin;2026-09-25;Liste d'attente publiée le 19 septembre;2026;avis-2026-ifmeree-ts;1;1;Année précédente;;70;Absent du guide;Œil, deux fois;Ajouté à l'étape 4
 iftl;séries;SM-A, SM-B, SP, SVT, SAGR, STE, STM, PRO;Technicien spécialisé. « Bac scientifique, technique ou professionnel »;2024;avis-2024-iftl;2;1;Année précédente;Toutes les séries;76;Erreur du guide;Œil et machine;
 iftl;frais de dossier;150;DH;2024;avis-2024-iftl;2;1;Année précédente;;76;Absent du guide;Œil et machine;
 iftl;âge maximum;30;Au début de la formation;2024;avis-2024-iftl;2;1;Année précédente;30;76;Identique;Œil et machine;
@@ -658,6 +670,10 @@ iss-settat;oral fin;2026-09-17;;2026;avis-2026-iss-settat-ts;4;1;Année précéd
 iss-settat;résultats;2026-09-18;;2026;avis-2026-iss-settat-ts;4;1;Année précédente;;89;Absent du guide;Œil et machine;
 iss-settat;adresse de candidature;preinscription.uh1.ac.ma/preinscription/ISS.html;;2026;avis-2026-iss-settat-ts;3;1;Année précédente;Même adresse, écrite avec des accents;89;Erreur du guide;Œil et machine;
 iss-settat;règle;Le dossier papier doit arriver avant la clôture, sinon la candidature est rejetée;;2026;avis-2026-iss-settat-es;3;1;Année précédente;;;Non comparé;Œil et machine;
+iss-settat;oral début;2026-09-16;;2026;avis-2026-iss-settat-es;3;1;Année précédente;;89;Absent du guide;Œil, deux fois;Ajouté à l'étape 4
+iss-settat;inscription début;2026-09-21;;2026;avis-2026-iss-settat-es;3;1;Année précédente;;89;Absent du guide;Œil, deux fois;Ajouté à l'étape 4
+iss-settat;inscription fin;2026-09-22;;2026;avis-2026-iss-settat-es;3;1;Année précédente;;89;Absent du guide;Œil, deux fois;Ajouté à l'étape 4
+iss-settat;liste d'attente fin;2026-09-25;;2026;avis-2026-iss-settat-es;3;1;Année précédente;;89;Absent du guide;Œil, deux fois;Ajouté à l'étape 4
 iss-fes;ouverture;2026-07-23;;2026;avis-2026-iss-fes;1;1;Année précédente;;90;Absent du guide;Œil et machine;
 iss-fes;clôture;2026-08-31;;2026;avis-2026-iss-fes;1;1;Année précédente;;90;Absent du guide;Œil et machine;
 iss-fes;écrit;2026-09-10;;2026;avis-2026-iss-fes;1;1;Année précédente;;90;Absent du guide;Œil et machine;
@@ -665,6 +681,13 @@ iss-fes;adresse de candidature;bit.ly/ISSF2627;;2026;avis-2026-iss-fes;1;1;Anné
 iss-fes;séries;SM-A, SM-B, SP, SVT, SH, LET, ECO;Éducation physique. L'avis cite aussi « informatique » et le bac sport-études;2026;avis-2026-iss-fes;1;1;Année précédente;SM-A, SM-B, SP, SVT, SH, LET, ECO;90;Identique;Œil et machine;
 iss-fes;séries;SM-A, SM-B, SP, SVT, ECO;Management du sport;2026;guide-2026;90;3;Incertaine;SM-A, SM-B, SP, SVT, ECO;90;Guide seul;Œil et machine;
 iss-fes;séries;SM-A, SM-B, SP, SVT, SH, LET, ECO;Entraînement sportif;2026;guide-2026;90;3;Incertaine;SM-A, SM-B, SP, SVT, SH, LET, ECO;90;Guide seul;Œil et machine;
+iss-fes;présélection;2026-09-07;;2026;avis-2026-iss-fes;1;1;Année précédente;;90;Absent du guide;Œil, deux fois;Ajouté à l'étape 4
+iss-fes;oral début;2026-09-15;Test physique et entretien;2026;avis-2026-iss-fes;1;1;Année précédente;;90;Absent du guide;Œil, deux fois;Ajouté à l'étape 4
+iss-fes;oral fin;2026-09-17;;2026;avis-2026-iss-fes;1;1;Année précédente;;90;Absent du guide;Œil, deux fois;Ajouté à l'étape 4
+iss-fes;résultats;2026-09-21;;2026;avis-2026-iss-fes;1;1;Année précédente;;90;Absent du guide;Œil, deux fois;Ajouté à l'étape 4
+iss-fes;inscription début;2026-09-23;;2026;avis-2026-iss-fes;1;1;Année précédente;;90;Absent du guide;Œil, deux fois;Ajouté à l'étape 4
+iss-fes;inscription fin;2026-09-24;;2026;avis-2026-iss-fes;1;1;Année précédente;;90;Absent du guide;Œil, deux fois;Ajouté à l'étape 4
+iss-fes;liste d'attente fin;2026-09-28;;2026;avis-2026-iss-fes;1;1;Année précédente;;90;Absent du guide;Œil, deux fois;Ajouté à l'étape 4
 ims-kenitra;année du bac;Année du concours ou année précédente;;2026;guide-2026;91;3;Incertaine;Année du concours ou année précédente;91;Guide seul;Œil et machine;
 ims-kenitra;adresse de candidature;ims.uit.ac.ma/pre-inscrip;;2026;guide-2026;91;3;Incertaine;ims.uit.ac.ma/pre-inscrip;91;Guide seul;Œil et machine;imsk.uit.ac.ma/2026-2027 en 2026 selon l'institut
 ims-kenitra;séries;ECO, SGC, SM-A, SM-B, SP, SVT;Administration des affaires;2026;guide-2026;91;3;Incertaine;ECO, SGC, SM-A, SM-B, SP, SVT;91;Guide seul;Œil et machine;
