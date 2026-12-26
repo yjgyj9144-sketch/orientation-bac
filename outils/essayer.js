@@ -62,7 +62,7 @@ const dit = (iso, k, an) => { const [a, m, j] = iso.split('-').map(Number); retu
         const lum = c => { const v = c.map(x => { x /= 255; return x <= .03928 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4; }); return .2126 * v[0] + .7152 * v[1] + .0722 * v[2]; }, rgb = s => (s.match(/[\d.]+/g) || []).map(Number);
         for (const h of H) {
           try { history.replaceState(null, '', '#' + h); } catch (e) { /* Safari : 100 changements d'adresse en 10 s, pas plus */ await new Promise(r => setTimeout(r, 10500)); history.replaceState(null, '', '#' + h); } voir();
-          if (document.documentElement.scrollWidth > innerWidth) out.deb.push(h + ' ' + S.vue + ' ' + document.documentElement.scrollWidth + ' < ' + [...document.querySelectorAll('body *')].filter(e => { const b = e.getBoundingClientRect(); return b.width && (b.right > innerWidth + .5 || b.left < -.5) && !e.closest('.cadre') && !e.closest('.vh'); }).slice(0, 4).map(e => e.tagName + '.' + e.className + ' ' + Math.round(e.getBoundingClientRect().left) + '-' + Math.round(e.getBoundingClientRect().right) + ' ' + e.textContent.slice(0, 30)).join(' ; '));
+          if (document.documentElement.scrollWidth > innerWidth) { const R = document.documentElement, L = R.scrollWidth, ch = []; let e = document.body; for (;;) { const c = [...e.children].find(x => { const d = x.style.display; x.style.setProperty('display', 'none', 'important'); const ok = R.scrollWidth < L; x.style.display = d; return ok; }); if (!c) break; ch.push(c.tagName + (c.className ? '.' + c.className : '') + (c.dataset.f ? '[' + c.dataset.f + ']' : '')); e = c; } out.deb.push(h + ' ' + S.vue + ' ' + L + ' px, à cause de ' + ch.join(' > ') + ' « ' + e.textContent.slice(0, 40) + ' »'); }
           document.querySelectorAll('details').forEach(e => { e.open = true; });
           (document.getElementById('contenu').textContent.match(/\b(DEUG|DEUP|DEUST)\b|bac ?\+ ?[2-9]|باك ?\+ ?\d|passerelle|الجسور/gi) || []).forEach(m => out.deug.push(h + ' ' + m));
           if (document.querySelectorAll('h1').length !== 1) out.sem.push(h + ' h1'); const t0 = [...document.querySelectorAll('h1,h2,h3')].map(e => +e.tagName[1]); if (t0.some((n, i) => i && n - t0[i - 1] > 1)) out.sem.push(h + ' ordre des titres');
@@ -120,7 +120,7 @@ const dit = (iso, k, an) => { const [a, m, j] = iso.split('-').map(Number); retu
   };
 
   const clavier = async () => {
-    const p = await page(); let n = 0; const vers = async s => { for (let i = 0; i < 160; i++) { await p.keyboard.press('Tab'); n++; if (await p.evaluate(s => document.activeElement.matches(s), s)) { if (!await p.evaluate(() => { const c = getComputedStyle(document.activeElement); return c.outlineStyle !== 'none' && parseFloat(c.outlineWidth) >= 3 || c.outlineStyle === 'auto'; })) throw Error('focus invisible sur ' + s); return; } } throw Error('inaccessible : ' + s); };
+    const p = await page(); let n = 0; const vers = async s => { for (let i = 0; i < 160; i++) { await p.keyboard.press('Tab'); n++; if (await p.evaluate(s => document.activeElement.matches(s), s)) { if (!await p.evaluate(() => { const c = getComputedStyle(document.activeElement); return c.outlineStyle !== 'none' && parseFloat(c.outlineWidth) >= 3 || c.outlineStyle === 'auto'; })) throw Error('focus invisible sur ' + s + ' : ' + await p.evaluate(() => { const c = getComputedStyle(document.activeElement); return [c.outlineStyle, c.outlineWidth, document.activeElement.matches(':focus-visible'), document.hasFocus()].join(' '); })); return; } } throw Error('inaccessible : ' + s); };
     try {
       await vers('[data-a=langue]'); await p.keyboard.press('Enter'); await vers('[data-f=serie]'); for (let i = 0; i < 4; i++) await p.keyboard.press('ArrowDown'); await vers('[data-r=ensa]'); await p.keyboard.press('Space'); await vers('#resultat a[href="#f-ensam"]'); await p.keyboard.press('Enter'); await p.waitForTimeout(80);
       await vers('[data-a=dossier]'); await p.keyboard.press('Enter'); await p.keyboard.press('Shift+Tab'); await p.evaluate(() => $('contenu').focus()); await p.keyboard.press('Shift+Tab'); for (let i = 0; i < 8 && !await p.evaluate(() => document.activeElement.matches('nav a[href="#dossier"]')); i++) await p.keyboard.press('Shift+Tab'); await p.keyboard.press('Enter'); await p.waitForTimeout(80);
@@ -196,6 +196,8 @@ const dit = (iso, k, an) => { const [a, m, j] = iso.split('-').map(Number); retu
     dire('épreuve : aucune erreur de programme', !p.err.length, p.err[0]);
   };
   const parties = { exactitude, listes, tousEcrans, clavier, pannes, epreuve }, seule = parties[process.argv[3]]; if (process.argv[3] && !seule) { console.log('Partie inconnue : ' + process.argv[3]); process.exit(1); }
-  await Promise.all((seule ? [seule] : Object.values(parties)).map(f => f()).map(x => x.catch(e => dire('essai interrompu', false, e.message.slice(0, 300)))));
+  // hors Chromium, le focus n'est montré que dans la fenêtre active : le clavier s'essaie seul, avant le reste
+  const autre = process.env.NAVIGATEUR && process.env.NAVIGATEUR !== 'chromium' && !seule; if (autre) await parties.clavier().catch(e => dire('essai interrompu', false, e.message.slice(0, 300)));
+  await Promise.all((seule ? [seule] : Object.values(parties).filter(f => !autre || f !== parties.clavier)).map(f => f()).map(x => x.catch(e => dire('essai interrompu', false, e.message.slice(0, 300)))));
   await b.close(); console.log(ko ? `\n${ko} échec(s)` : seule ? '\nCette partie passe.' : '\nTout passe.'); process.exit(ko ? 1 : 0);
 })();
