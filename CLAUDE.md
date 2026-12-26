@@ -60,6 +60,9 @@ Interfaces de très haute qualité, simples à utiliser par l'élève, qui refl�
 - Création : conçoit, vérifie les données, construit, écrit dans les deux langues.
 - Jury : élèves contrastés, famille arabophone, spécialiste de l'orientation, créatif, ingénieur, contrôleur des données, relecteur marocain de l'arabe. Utilise réellement le site, sans les justifications ; ne modifie rien ; chaque défaut = écran, geste, résultat, conséquence pour l'élève ; répond à « Qu'est-ce qui, ici, existe déjà ailleurs ? ». Jurés remplacés après une correction importante.
 
+## Tenue (consigne du commanditaire, 2026-12-26)
+« La plateforme doit être professionnelle et pas comme simple jeu, c'est un travail académique. » Forme sobre, figures légendées, références numérotées, méthode et limites écrites. Pas de jeu, pas de mise en scène.
+
 ## Boucle d'évaluation, à chaque étape
 Construire > regarder (navigateur, téléphone et grand écran, ar et fr, captures) > attaquer (jury, tests, cas limites, données manquantes, retour arrière, hors ligne) > corriger la cause > prouver (avant, après, test de non-régression).
 - Avant de construire : critères et moyens de vérification dans EXCELLENCE.md (exactitude, utilité, pertinence des conseils, singularité, émotion, clarté, langue, accès, solidité). Jamais abaissés.

@@ -204,6 +204,7 @@ Oujda et Meknès sont complètes.
 6. **Un seul choix, impossible à changer** : ENA (une école), ISPITS (une spécialité ; en choisir deux annule la candidature), ISSS (une licence).
 7. **La série du bac multiplie la note** (EST, FST, ENSAD, licence d'éducation). Pour enseigner au primaire, 12 en sciences expérimentales compte 18 ; 14 en lettres compte 16,8.
 8. **Première session obligatoire** pour les quatre écoles d'officiers : mention assez bien exigée à la session normale.
+9. **Il ne faut pas attendre le bac pour candidater.** Les notes 2026 de l'ENCG, l'ENSA, l'ENSAM, l'EST, la FST, l'ENSAD, la médecine (avec pharmacie et dentaire) et la licence d'éducation demandent d'être inscrit en terminale, ou bachelier de l'année précédente. ENCG, ENSA, ENSAM et médecine fermaient le 10 juillet 2026, la veille des résultats du rattrapage.
 
 ## 8. Les deuxièmes portes
 

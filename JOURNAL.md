@@ -11,6 +11,8 @@
 - 2026-12-26 : étape 1 terminée. 118 pages au registre ; 50 comparées à une copie de note ou d'avis officiel, 28 avec au moins une erreur. Rapport : DECOUVERTE.md. Détail : donnees/comparaison-guide.md, réécrit en entier.
 - 2026-12-26 : données structurées en CSV (622 faits, 66 formations, 63 sources, coefficients, places, villes, BTS, classes préparatoires, formation professionnelle, privé, passerelles, calendrier du bac).
 
+- 2026-12-26 : étape 2. Site complet en arabe et en français (`site/index.html`), 660 faits, 28 contrôles automatiques. Rapport : VISION.md.
+
 ## Premiers constats sur la source (vus à l'œil sauf mention contraire)
 - p. 4 et 117 : le guide dit lui-même qu'il reprend les notes et annonces de la saison précédente et demande de suivre celles de la saison en cours. La plupart des pages citent une source 2025/2026 ; p. 84 et 90 : 2024/2025 ; p. 108-116 : 2024/2025.
 - Aucune date d'ouverture ou de clôture des candidatures trouvée par recherche dans le texte des 118 pages ; le guide écrit « dans les délais fixés ». À confirmer par la lecture visuelle.
@@ -26,6 +28,7 @@
 - 2026-12-25 : plateforme nationale de candidature. Les notes 2025 et 2026 (ENCG, médecine, licence d'éducation, art et design) donnent www.cursussup.gov.ma. La contradiction avec « Tawjihi » est tranchée.
 
 - 2026-12-26 : contrôle de 40 informations au hasard, 40 justes. Deux erreurs vues à côté du tirage : contrôle des textes explicatifs refait en entier sur les images. Causes et corrections : donnees/controle-40.md.
+- 2026-12-26 : outils/essayer.js, 28 contrôles réussis ; 5 fautes volontaires sur 5 détectées, dont une seulement après correction du test (admission selon la série).
 - 2026-12-26 : outils/verifier.py ne trouve aucune erreur ; 18 fautes volontaires sur 18 détectées.
 
 ## Décisions
@@ -38,6 +41,9 @@
 - 2026-12-26 : aucune donnée n'est dite « confirmée » tant qu'une note 2027 n'est pas lue. Une note 2024 à 2026 donne « Année précédente » ; un site privé ou le guide seul donne « Incertaine ».
 - 2026-12-26 : chaque formation doit avoir une ligne « séries », même « non donnée » : une série oubliée cacherait une voie à l'élève.
 - 2026-12-26 : les seuils des pages 93 et 94 du guide ne seront jamais montrés comme des notes à atteindre.
+- 2026-12-26 : la version « calendrier à arracher » est abandonnée à la demande du commanditaire : la plateforme doit être professionnelle et académique, pas un jeu. Copie dans essais/d-feuilles.html.
+- 2026-12-26 : police IBM Plex Sans Arabic (OFL), dessinée pour l'arabe et le latin ensemble. Aucune image produite par une intelligence artificielle, aucune photo.
+- 2026-12-26 : le site dit lui-même que la lecture des données a été faite avec l'aide d'une intelligence artificielle et qu'une relecture humaine reste à faire.
 
 ## Points ouverts
 - Sites officiels illisibles depuis la session. Les notes viennent de copies sur un site privé : à relire sur le site officiel avant toute publication.
@@ -48,4 +54,4 @@
 - Relecture humaine par une autre personne : pas encore faite.
 
 ## Prochaine action exacte
-- ARRÊT de l'étape 1. Attendre l'accord du commanditaire. Ensuite seulement : écrire EXCELLENCE.md (critères et preuves), puis suivre la méthode créative de l'étape 2.
+- ARRÊT de l'étape 2. Attendre l'accord du commanditaire sur la direction (VISION.md). Ensuite, étape 3 : pièces des dossiers, dates manquantes, notes 2027 dès leur parution, puis essais avec de vrais élèves.
