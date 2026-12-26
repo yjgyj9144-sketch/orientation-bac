@@ -54,11 +54,11 @@ const dit = (iso, k, an) => { const [a, m, j] = iso.split('-').map(Number); retu
   };
 
   const ecrans = async (l, w) => {
-    const p = await page({ viewport: { width: w, height: 844 } }), T_ = { lat: new Set(), pet: new Set(), con: new Set(), deb: new Set(), sem: new Set(), deug: new Set() }; let n = 0;
+    const p = await page({ viewport: { width: w, height: 844 } }), T_ = { inv: new Set(), lat: new Set(), pet: new Set(), con: new Set(), deb: new Set(), sem: new Set(), deug: new Set() }; let n = 0;
     for (const e of [{ serie: 'SP', prov: 'nador', sit: 'ratt', r: ['medecine', 'pharmacie', 'ensa', 'imslec', 'est', 'inau', 'police'] }, { serie: 'PRO-ELEC', prov: 'ailleurs', sit: 'sans', vue: 'table', r: ['ofppt'] }, { serie: '', r: [] }]) {
       await etat(p, Object.assign({ l }, e), 'dossier');
       const r = await p.evaluate(async ([l, tout]) => {
-        const out = { lat: [], pet: [], con: [], deb: [], sem: [], deug: [] }, H = ['', 'comparer', 'dossier', 'prive', 'methode', ...TOUTES.filter((i, n) => tout || n % 5 === 0).map(i => 'f-' + i)];
+        const out = { inv: [], lat: [], pet: [], con: [], deb: [], sem: [], deug: [] }, H = ['', 'comparer', 'dossier', 'prive', 'methode', ...TOUTES.filter((i, n) => tout || n % 5 === 0).map(i => 'f-' + i)];
         const lum = c => { const v = c.map(x => { x /= 255; return x <= .03928 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4; }); return .2126 * v[0] + .7152 * v[1] + .0722 * v[2]; }, rgb = s => (s.match(/[\d.]+/g) || []).map(Number);
         for (const h of H) {
           try { history.replaceState(null, '', '#' + h); } catch (e) { /* Safari : 100 changements d'adresse en 10 s, pas plus */ await new Promise(r => setTimeout(r, 10500)); history.replaceState(null, '', '#' + h); } voir();
@@ -71,6 +71,7 @@ const dit = (iso, k, an) => { const [a, m, j] = iso.split('-').map(Number); retu
           document.querySelectorAll('button,select,summary,.coche,nav a,input[type=search]').forEach(e => { const r = e.getBoundingClientRect(); if (r.width && r.height < 43.5) out.pet.push(h + ' ' + e.textContent.slice(0, 20) + ' ' + Math.round(r.height)); });
           const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let t;
           while ((t = w.nextNode())) { const e = t.parentElement; if (!t.data.trim() || /SCRIPT|STYLE|NOSCRIPT|OPTION/.test(e.tagName) || !e.getClientRects().length || e.closest('.saut,.vh,[hidden]')) continue;
+            if (l === 'ar') for (const m of t.data.matchAll(/\d+(?:[-–]\d+)+/g)) { const g = document.createRange(), o = [0, m[0].length - 1].map(z => { g.setStart(t, m.index + z); g.setEnd(t, m.index + z + 1); return g.getBoundingClientRect(); }); if (o[0].width && Math.abs(o[0].top - o[1].top) < 4 && o[0].left > o[1].left) out.inv.push(m[0]); }
             if (l === 'ar' && !e.closest('[lang=fr]')) (t.data.match(/[A-Za-zÀ-ÿ][A-Za-zÀ-ÿ.'-]+/g) || []).forEach(m => out.lat.push(m));
             const c = getComputedStyle(e); let f = e, g; while (f && (g = rgb(getComputedStyle(f).backgroundColor), g.length === 4 && g[3] < .5)) f = f.parentElement; if (!f) g = [255, 255, 255];
             const a = lum(rgb(c.color)), z = lum(g), q = (Math.max(a, z) + .05) / (Math.min(a, z) + .05), gros = parseFloat(c.fontSize) >= 24 || parseFloat(c.fontSize) >= 18.66 && +c.fontWeight >= 600;
@@ -79,7 +80,7 @@ const dit = (iso, k, an) => { const [a, m, j] = iso.split('-').map(Number); retu
       n += r.n; for (const c in T_) r[c].forEach(m => T_[c].add(m));
     }
     const sig = new Set(formations.map(f => f.Sigle).join(' ').split(/[^A-Za-zÀ-ÿ]+/)), dip = 'DUT BTS MPSI PCSI TSI ECS ECT TAFEM ONOUSC AAP PDF USB PNG JPG JPEG'.split(' ');
-    return { l, w, n, err: p.err, deb: [...T_.deb], con: [...T_.con], pet: [...T_.pet], sem: [...T_.sem], deug: [...T_.deug], lat: [...T_.lat].map(m => m.replace(/\.$/, '')).filter(m => !sig.has(m) && !dip.includes(m) && !/\.(ma|com)$/.test(m)) };
+    return { l, w, n, err: p.err, deb: [...T_.deb], con: [...T_.con], pet: [...T_.pet], sem: [...T_.sem], deug: [...T_.deug], inv: [...T_.inv], lat: [...T_.lat].map(m => m.replace(/\.$/, '')).filter(m => !sig.has(m) && !dip.includes(m) && !/\.(ma|com)$/.test(m)) };
   };
   // Pièces, places, coefficients, BTS, classes préparatoires, OFPPT, privé : tout ce qui est dans les fichiers doit se lire sur la page, et rien de plus.
   const listes = async () => {
@@ -116,7 +117,7 @@ const dit = (iso, k, an) => { const [a, m, j] = iso.split('-').map(Number); retu
   };
   const tousEcrans = async () => {
     const R_ = await Promise.all(['fr', 'ar'].flatMap(l => [320, 390, 1280].map(w => ecrans(l, w)))), u = c => [...new Set(R_.flatMap(r => r[c].map(m => c === 'deb' ? r.w + ' ' + r.l + ' ' + m : m)))], d = (t, c) => { const l = u(c); dire(t, !l.length, l.slice(0, 7).join(' | ')); };
-    d('aucun débordement à 320, 390 et 1280 px', 'deb'); d('texte lisible (contraste 4,5 ; 3 en grand)', 'con'); d('commandes d\'au moins 44 px', 'pet'); d('titres, champs et repères nommés pour le lecteur d\'écran', 'sem'); d('version arabe sans mots français', 'lat'); d('écrans sans erreur', 'err'); d('règle : aucune entrée par DEUG ou autre diplôme après le bac', 'deug');
+    d('aucun débordement à 320, 390 et 1280 px', 'deb'); d('texte lisible (contraste 4,5 ; 3 en grand)', 'con'); d('commandes d\'au moins 44 px', 'pet'); d('titres, champs et repères nommés pour le lecteur d\'écran', 'sem'); d('version arabe sans mots français', 'lat'); d('version arabe : numéros à tiret dans l\'ordre du document', 'inv'); d('écrans sans erreur', 'err'); d('règle : aucune entrée par DEUG ou autre diplôme après le bac', 'deug');
     console.log('      ' + R_.reduce((a, r) => a + r.n, 0) + ' écrans mesurés');
   };
 

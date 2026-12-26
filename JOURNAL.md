@@ -15,7 +15,7 @@
 
 - 2026-12-26 : étape 3. Contenu complet (pièces, places, coefficients, spécialités, privé), dossier avec pièces à préparer, dates du bac 2027 non confirmées, mise à jour annuelle en une commande. 685 faits, 82 sources, 36 contrôles. Rapport : CONSTRUCTION.md.
 - 2026-12-26 : étape 4. Dix élèves et un jury joués par l'auteur, sans agents ; 13 défauts corrigés. 714 faits, 83 sources, 53 contrôles. Rapport : EPREUVE.md. Fiche d'essai : ESSAI-ELEVES.md.
-- 2026-12-26 : étape 5. Classeur de relecture humaine, démonstration de 3 minutes, liste avant mise en ligne, trois défauts corrigés (cases des pièces, bac étranger, doute refusé). 56 contrôles. Rapport : LIVRAISON.md.
+- 2026-12-26 : étape 5. Classeur de relecture humaine, démonstration de 3 minutes, liste avant mise en ligne, quatre défauts corrigés (cases des pièces, bac étranger, doute refusé, numéros retournés en arabe). 57 contrôles. Rapport : LIVRAISON.md.
 
 ## Premiers constats sur la source (vus à l'œil sauf mention contraire)
 - p. 4 et 117 : le guide dit lui-même qu'il reprend les notes et annonces de la saison précédente et demande de suivre celles de la saison en cours. La plupart des pages citent une source 2025/2026 ; p. 84 et 90 : 2024/2025 ; p. 108-116 : 2024/2025.

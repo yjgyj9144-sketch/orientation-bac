@@ -28,19 +28,20 @@
 | Dossier, toucher le carré devant une pièce | Rien : le carré ne servait qu'à l'impression | La case se coche et reste cochée sur l'appareil |
 | Dossier d'une élève marocaine | Le document réservé aux bacs étrangers avait sa case, comme les autres | Il reste écrit, sans case, sauf pour qui choisit « Autre bac, ou bac étranger » |
 | Mise à jour, mettre une date officielle en doute | Refusé par le contrôle | Accepté, et montré à l'élève |
+| Version arabe, lire un numéro à tiret | La note « 488-3 » s'affichait « 3-488 » : introuvable pour la famille | L'ordre du document est gardé, et un contrôle le vérifie sur tous les écrans |
 
 ## 4. Bilan du jury
 Détail dans `EPREUVE.md`. Le jury et les dix élèves ont été joués par l'auteur.
-- 13 défauts corrigés à l'étape 4, 3 à l'étape 5.
+- 13 défauts corrigés à l'étape 4, 4 à l'étape 5.
 - Cinq notes atteignent leur seuil : tenue académique, pertinence, accès, solidité, légèreté.
 - Sept restent au-dessous : exactitude, utilité, singularité, clarté, émotion, langue, durée. Aucune n'a été relevée ici, car aucune personne n'a encore essayé ni relu.
 
 ## 5. Preuves
-- 56 contrôles réussis ; 3 133 comparaisons entre le site et les fichiers, 0 écart ; 654 écrans, 0 débordement.
+- 57 contrôles réussis ; 3 133 comparaisons entre le site et les fichiers, 0 écart ; 654 écrans, 0 débordement.
 - Trois navigateurs : @NAV@
 - Copie neuve : @COPIE@
 - Classeur : les 714 faits y sont tous, comparés un par un aux fichiers, 0 écart.
-- 41 fautes volontaires sur 41 vues, étapes 4 et 5 ensemble.
+- 42 fautes volontaires sur 42 vues, étapes 4 et 5 ensemble.
 - Une date, une condition et une adresse officielles mises en doute dans une copie : tous les contrôles passent.
 
 ## 6. Faiblesses

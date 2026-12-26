@@ -98,7 +98,9 @@ const [EX, R1, RT, R2] = D.B;
 /* ---------- langue ---------- */
 const k = () => S.l === 'ar' ? 1 : 0;
 const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
-const fin = s => k() ? s : s.replace(/« /g, '«\u00a0').replace(/ ([»:;?!%])/g, '\u00a0$1').replace(/(\d) (?=DH|h\b|m\b|\d{3}\b)/g, '$1\u00a0');
+/* en arabe, « 488-3 » s'afficherait « 3-488 » : le nombre à tiret est isolé pour garder l'ordre du document */
+const isole = s => String(s).replace(/\d+(?:[-–]\d+)+/g, '\u2066$&\u2069');
+const fin = s => k() ? isole(s) : s.replace(/« /g, '«\u00a0').replace(/ ([»:;?!%])/g, '\u00a0$1').replace(/(\d) (?=DH|h\b|m\b|\d{3}\b)/g, '$1\u00a0');
 const t = (c, ...a) => a.reduce((s, x, i) => s.split('{' + i + '}').join(x), fin(T[c][k()]));
 const x = v => { const e = D.X[v]; return fin(e ? e[k()] : v); };
 const dp = () => k() ? ': ' : '\u00a0: ', vg = () => k() ? '، ' : ', ';
@@ -262,7 +264,7 @@ const accueil = () => `<div class="ouverture"><h1>${t('titre', AVANT(DATEES).len
 /* références numérotées d'une page */
 function References() {
   const l = []; const n = s => { let p = l.indexOf(s); if (p < 0) p = l.push(s) - 1; return p + 1; };
-  return { n, ref: v => `<span class="ref"><a href="#ref-${n(v[3])}" data-ref="${n(v[3])}" aria-label="${t('refL')} [${n(v[3])}]">[${n(v[3])}]</a>${v[4] ? ' ' + t('page', v[4]) : ''}</span>`, html: () => `<ol class="biblio">${l.map((s, p) => `<li id="ref-${p + 1}" tabindex="-1">${biblio(s)}</li>`).join('')}</ol>` };
+  return { n, ref: v => `<span class="ref"><a href="#ref-${n(v[3])}" data-ref="${n(v[3])}" aria-label="${t('refL')} [${n(v[3])}]">[${n(v[3])}]</a>${v[4] ? ' ' + t('page', k() ? isole(v[4]) : v[4]) : ''}</span>`, html: () => `<ol class="biblio">${l.map((s, p) => `<li id="ref-${p + 1}" tabindex="-1">${biblio(s)}</li>`).join('')}</ol>` };
 }
 function biblio(s) {
   const d = D.src[s]; if (!d) return esc(s);
