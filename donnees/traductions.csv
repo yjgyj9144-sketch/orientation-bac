@@ -206,7 +206,7 @@ L'année de candidature;;سنة الترشيح
 Le guide donne une seule taille, sans distinguer femmes et hommes;;يذكر الدليل قامة واحدة دون التمييز بين النساء والرجال
 Vue d'au moins 7/10 sans correction;;حدة البصر 7/10 على الأقل دون تصحيح
 Internat et bourse;;داخلية ومنحة
-"Au début de l'année d'études ; 30 ans avec une licence ; la page 74 dit 30 ans pour tous";;عند بداية السنة الدراسية؛ 30 سنة لحاملي الإجازة؛ والصفحة 74 تقول 30 سنة للجميع
+"Au début de l'année d'études ; la page 74 dit 30 ans";;عند بداية السنة الدراسية؛ والصفحة 74 تقول 30 سنة
 Entraînement sportif;;التدريب الرياضي
 Moins de 7/20;;أقل من 7/20
 Avant 15 h. Avis de 2024;;قبل الساعة 15:00. إعلان 2024
@@ -265,11 +265,11 @@ Commercialisation de produits et services;;تسويق المنتجات والخ�
 Métiers du parasport;;مهن الرياضة لذوي الإعاقة
 Entrepreneuriat sportif numérique;;المقاولة الرياضية الرقمية
 Selon la spécialité;;حسب التخصص
-10 villes : voir places-2026.csv;10 villes;10 مدن
-12 villes : voir places-2026.csv;12 villes;12 مدينة
-13 villes : voir places-2026.csv;13 villes;13 مدينة
-22 villes : voir places-2026.csv;22 villes;22 مدينة
-8 villes : voir places-2026.csv;8 villes;8 مدن
+10 villes : voir places.csv;10 villes;10 مدن
+12 villes : voir places.csv;12 villes;12 مدينة
+13 villes : voir places.csv;13 villes;13 مدينة
+22 villes : voir places.csv;22 villes;22 مدينة
+8 villes : voir places.csv;8 villes;8 مدن
 Al Majaara (Ouezzane), Aoulouz (Taroudant);;المجاعرة (وزان)، أولوز (تارودانت)
 Aït Melloul;;أيت ملول
 Benslimane;;بنسليمان
@@ -306,19 +306,253 @@ Annexe de Nador;;ملحقة الناظور
 Annexe de Taza;;ملحقة تازة
 "Oujda ; annexe de Nador pour Nador et Driouch";;وجدة؛ وملحقة الناظور لإقليمي الناظور والدريوش
 Non proposée;;غير مقترح
-DEUG, DUT, BTS ou diplôme équivalent;;DEUG أو DUT أو BTS أو دبلوم معادل
-Licence en économie ou en gestion, ou diplôme équivalent;;إجازة في الاقتصاد أو التدبير، أو دبلوم معادل
-Troisième : DEUG, DEUP, DEUST, DUT, licence ou diplôme équivalent. Quatrième : licence (bac + 3);;السنة الثالثة: DEUG أو DEUP أو DEUST أو DUT أو إجازة أو دبلوم معادل. السنة الرابعة: إجازة (باك + 3)
-Troisième : DEUG, DEUP, DEUST, DUT, BTS, technicien spécialisé (DTS), licence ou diplôme équivalent. Quatrième : licence (bac + 3);;السنة الثالثة: DEUG أو DEUP أو DEUST أو DUT أو BTS أو تقني متخصص (DTS) أو إجازة أو دبلوم معادل. السنة الرابعة: إجازة (باك + 3)
-DEUST, DEUG, DEUP, DUT, BTS, DEUG des études médicales, pharmaceutiques ou dentaires, classes préparatoires;;DEUST أو DEUG أو DEUP أو DUT أو BTS أو DEUG الدراسات الطبية أو الصيدلية أو طب الأسنان أو الأقسام التحضيرية
-Première : DEUG, DEUP, DEUST, DUT, licence, classes préparatoires. Deuxième : licence (bac + 3);;السنة الأولى: DEUG أو DEUP أو DEUST أو DUT أو إجازة أو الأقسام التحضيرية. السنة الثانية: إجازة (باك + 3)
-Fixés par chaque établissement;;تحددها كل مؤسسة
-Troisième année;;السنة الثالثة
-Quatrième année;;السنة الرابعة
-Troisième et quatrième années;;السنتان الثالثة والرابعة
-Troisième année de licence;;السنة الثالثة من الإجازة
-Première ou deuxième année du cycle d'ingénieur;;السنة الأولى أو الثانية من سلك المهندس
-Deuxième ou troisième année;;السنة الثانية أو الثالثة
 Moins de 26 ans à la date du bac, selon des sites privés;;أقل من 26 سنة في تاريخ البكالوريا، حسب مواقع خاصة
 La famille doit être inscrite au registre national de la population (www.rnp.ma) et au registre social unifié (www.rsu.ma);;يجب أن تكون الأسرة مسجلة في السجل الوطني للسكان (www.rnp.ma) والسجل الاجتماعي الموحد (www.rsu.ma)
 Un autre site privé dit le 30 septembre 2026 : à confirmer;;موقع خاص آخر يقول 30 شتنبر 2026: يجب التأكد
+Même date sur deux sites privés;;التاريخ نفسه في موقعين خاصين
+Avant 16 h 30. Même date sur deux sites privés;;قبل الساعة 16:30. التاريخ نفسه في موقعين خاصين
+Avant midi. Même date sur deux sites privés;;قبل منتصف النهار. التاريخ نفسه في موقعين خاصين
+"Même date sur deux sites privés ; un troisième dit le 30 mai";;التاريخ نفسه في موقعين خاصين، وموقع ثالث يذكر 30 ماي
+"Même date sur deux sites privés ; l'avis de l'institut ne donne aucune date";;التاريخ نفسه في موقعين خاصين، وإعلان المعهد لا يذكر أي تاريخ
+Un seul site privé donne le 11 septembre 2026, pour la calligraphie : à vérifier;;موقع خاص واحد فقط يذكر 11 شتنبر 2026، بالنسبة لشعبة الخط: يجب التحقق
+Date lue dans un extrait du site de l'école;;تاريخ مأخوذ من مقتطف من موقع المؤسسة
+Un seul site privé donne le 17 juillet 2026 : à vérifier;;موقع خاص واحد فقط يذكر 17 يوليوز 2026: يجب التحقق
+Un seul site privé donne le 19 juillet 2026 : à vérifier;;موقع خاص واحد فقط يذكر 19 يوليوز 2026: يجب التحقق
+Un seul site privé donne le 20 août 2026 : à vérifier;;موقع خاص واحد فقط يذكر 20 غشت 2026: يجب التحقق
+Un site privé place la clôture en juillet 2026, sans jour lisible : à vérifier;;موقع خاص يذكر الإغلاق في يوليوز 2026 دون يوم واضح: يجب التحقق
+Dans tout le Maroc;;على الصعيد الوطني
+"Selon Le Matin et un site privé ; un autre site dit le 30 septembre";;حسب جريدة لوماتان وموقع خاص، وموقع آخر يذكر 30 شتنبر
+Selon Le Matin et un site privé;;حسب جريدة لوماتان وموقع خاص
+Agadir;;أكادير
+Al Hoceima;;الحسيمة
+Ben Guérir;;ابن جرير
+Berrechid;;برشيد
+Béni Mellal;;بني ملال
+Chefchaouen;;شفشاون
+Dakhla;;الداخلة
+El Hajeb;;الحاجب
+El Jadida;;الجديدة
+El Kelâa des Sraghna;;قلعة السراغنة
+Errachidia;;الرشيدية
+Essaouira;;الصويرة
+Fquih Ben Salah;;الفقيه بن صالح
+Guelmim;;كلميم
+Khouribga;;خريبكة
+Khénifra;;خنيفرة
+Laâyoune;;العيون
+Nador;;الناظور
+Rabat-Salé;;الرباط / سلا
+Safi;;آسفي
+Sidi Bennour;;سيدي بنور
+Taounate;;تاونات
+Bouskoura;;بوسكورة
+Sala El Jadida;;سلا الجديدة
+"Ben Guérir ; Béni Mellal";;ابن جرير؛ بني ملال
+"Casablanca ; Rabat";;الدار البيضاء؛ الرباط
+places militaires;;مقاعد عسكرية
+faculté des sciences de l'éducation;;كلية علوم التربية
+Faculté des sciences de l'éducation;;كلية علوم التربية
+ENS;;المدرسة العليا للأساتذة
+ESEF;;المدرسة العليا للتربية والتكوين
+ENSET;;المدرسة العليا لأساتذة التعليم التقني
+Génie biologique;;الهندسة البيولوجية
+Génie chimique;;الهندسة الكيميائية
+Génie civil;;الهندسة المدنية
+Génie de l'environnement et géosciences;;هندسة البيئة وعلوم الأرض
+Génie informatique;;الهندسة المعلوماتية
+Génie mécanique et systèmes industriels;;الهندسة الميكانيكية والأنظمة الصناعية
+Génie physique;;الهندسة الفيزيائية
+Génie électrique et systèmes embarqués;;الهندسة الكهربائية والأنظمة المدمجة
+Mathématiques et sciences des données;;الرياضيات وعلوم المعطيات
+design graphique et numérique;;التصميم الغرافيكي والرقمي
+cinéma et audiovisuel;;السينما والسمعي البصري
+études cinématographiques;;الدراسات السينمائية
+cinéma, jeu vidéo et web;;السينما والألعاب الإلكترونية والويب
+son et image;;الصوت والصورة
+Gestion, commerce, logistique;;التدبير والتجارة واللوجستيك
+Informatique, réseaux, données;;المعلوميات والشبكات والمعطيات
+Électricité, énergie, industrie;;الكهرباء والطاقة والصناعة
+Mécanique;;الميكانيك
+Agroalimentaire, biologie, eau;;الصناعة الغذائية والبيولوجيا والماء
+Mesures physiques, métrologie;;القياسات الفيزيائية والمترولوجيا
+Environnement, procédés, mines;;البيئة والأساليب والمعادن
+"Design graphique et numérique ; cinéma et audiovisuel";;التصميم الغرافيكي والرقمي؛ السينما والسمعي البصري
+Primaire, bilingue;;الابتدائي، مزدوج اللغة
+Primaire, amazighe;;الابتدائي، الأمازيغية
+Secondaire : mathématiques, physique-chimie, SVT, informatique;;الثانوي: الرياضيات، الفيزياء والكيمياء، علوم الحياة والأرض، المعلوميات
+Secondaire : sciences industrielles;;الثانوي: العلوم الصناعية
+Secondaire : arabe, philosophie, études islamiques, histoire-géographie;;الثانوي: اللغة العربية، الفلسفة، الدراسات الإسلامية، التاريخ والجغرافيا
+Secondaire : français, anglais;;الثانوي: الفرنسية، الإنجليزية
+Secondaire : économie et gestion;;الثانوي: الاقتصاد والتدبير
+Secondaire : éducation physique et sportive;;الثانوي: التربية البدنية والرياضة
+Histoire et géographie;;التاريخ والجغرافيا
+Informatique;;المعلوميات
+Langue anglaise;;اللغة الإنجليزية
+Langue arabe;;اللغة العربية
+Langue française;;اللغة الفرنسية
+Mathématiques;;الرياضيات
+Philosophie;;الفلسفة
+Physique et chimie;;الفيزياء والكيمياء
+Sciences de la vie et de la Terre;;علوم الحياة والأرض
+Sciences industrielles;;العلوم الصناعية
+Économie et gestion;;الاقتصاد والتدبير
+Éducation physique et sportive;;التربية البدنية والرياضة
+Études islamiques;;الدراسات الإسلامية
+Tout le Maroc;;كل المغرب
+Oriental;;جهة الشرق
+Oriental et Drâa-Tafilalet;;الشرق ودرعة تافيلالت
+Deux régions;;جهتان
+Trois régions;;ثلاث جهات
+Quatre régions;;أربع جهات
+Cinq régions;;خمس جهات
+Six régions;;ست جهات
+Moulay Ismail;;مولاي إسماعيل
+Laymoune;;الليمون
+Al Khawarizmi;;الخوارزمي
+Al Khawarizmi technique;;الخوارزمي التقنية
+Ibn Sina;;ابن سينا
+Lycée technique;;الثانوية التقنية
+Mehdi Ben Barka;;المهدي بن بركة
+Al Maghreb Al Arabi;;المغرب العربي
+Zoulikha Naciri;;زليخة الناصري
+Moulay Youssef;;مولاي يوسف
+Mohammed V;;محمد الخامس
+"Mohammed VI d'excellence ; Mohammed V";;محمد السادس للتميز؛ محمد الخامس
+Mohammed VI d'excellence;;محمد السادس للتميز
+Ibn Al Awam;;ابن العوام
+"Ibn Al Awam ; Mohammed VI d'excellence";;ابن العوام؛ محمد السادس للتميز
+Omar Ben Abdelaziz;;عمر بن عبد العزيز
+Moulay Idriss;;مولاي إدريس
+Omar Ibn Al Khattab;;عمر بن الخطاب
+Abdelkrim El Khattabi;;عبد الكريم الخطابي
+Aucune classe dans l'Oriental;;لا يوجد أي قسم بجهة الشرق
+Places partagées avec une partie de la région Fès-Meknès;;مقاعد مشتركة مع جزء من جهة فاس مكناس
+SVT : option sport seulement;;علوم الحياة والأرض: خيار الرياضة فقط
+"SM-A et SM-B : 90 % ; SP : 10 %";"Sciences mathématiques A et B : 90 % ; sciences physiques : 10 %";العلوم الرياضية أ وب: 90%؛ العلوم الفيزيائية: 10%
+"SM-A et SM-B : 40 % ; SP : 40 % ; SVT et SAGR : 20 %";"Sciences mathématiques A et B : 40 % ; sciences physiques : 40 % ; SVT et sciences agronomiques : 20 %";العلوم الرياضية أ وب: 40%؛ العلوم الفيزيائية: 40%؛ علوم الحياة والأرض والعلوم الزراعية: 20%
+"STE : 70 % ; STM : 30 %";"Sciences et technologies électriques : 70 % ; mécaniques : 30 %";العلوم والتكنولوجيات الكهربائية: 70%؛ العلوم والتكنولوجيات الميكانيكية: 30%
+"SM-A et SM-B : 50 % ; SP, SVT et SAGR : 50 %";"Sciences mathématiques A et B : 50 % ; sciences physiques, SVT et sciences agronomiques : 50 %";العلوم الرياضية أ وب: 50%؛ العلوم الفيزيائية وعلوم الحياة والأرض والعلوم الزراعية: 50%
+"ECO : 75 % ; SGC : 25 %";"Sciences économiques : 75 % ; sciences de gestion comptable : 25 %";العلوم الاقتصادية: 75%؛ علوم التدبير المحاسباتي: 25%
+Centre de formation dans les métiers de l'automobile, Oujda;;مركز التكوين في مهن السيارات، وجدة
+Centre de formation et d'insertion des jeunes Ahl Angad, Oujda;;مركز تكوين وإدماج الشباب أهل أنكاد، وجدة
+Centre mixte de formation professionnelle, Oujda;;المركز المختلط للتكوين المهني، وجدة
+Cité des métiers et des compétences, Nador;;مدينة المهن والكفاءات، الناظور
+Complexe des métiers des nouvelles technologies de l'information, de l'offshoring et de l'électronique, Oujda;;مركب مهن التكنولوجيات الجديدة للإعلام والأوفشورينغ والإلكترونيك، وجدة
+Institut de formation dans les métiers de la santé et de l'action sociale, Oujda;;معهد التكوين في مهن الصحة والعمل الاجتماعي، وجدة
+Institut spécialisé dans les métiers du transport routier, Taourirt;;المعهد المتخصص في مهن النقل الطرقي، تاوريرت
+Institut spécialisé de l'hôtellerie et de la restauration Omar Ben Omar, Oujda;;المعهد المتخصص في الفندقة والإطعام عمر بن عمر، وجدة
+Institut spécialisé de l'hôtellerie et du tourisme, Oujda;;المعهد المتخصص في الفندقة والسياحة، وجدة
+Institut spécialisé en industrie agroalimentaire et oléiculture, Berkane;;المعهد المتخصص في الصناعة الغذائية وزراعة الزيتون، بركان
+ISTA Ahfir;;المعهد المتخصص للتكنولوجيا التطبيقية، أحفير
+ISTA Aïn Beni Mathar;;المعهد المتخصص للتكنولوجيا التطبيقية، عين بني مطهر
+ISTA Berkane;;المعهد المتخصص للتكنولوجيا التطبيقية، بركان
+ISTA Bni Nsar;;المعهد المتخصص للتكنولوجيا التطبيقية، بني انصار
+ISTA Bouarfa;;المعهد المتخصص للتكنولوجيا التطبيقية، بوعرفة
+ISTA Debdou;;المعهد المتخصص للتكنولوجيا التطبيقية، دبدو
+ISTA El Aounia, Oujda;;المعهد المتخصص للتكنولوجيا التطبيقية العونية، وجدة
+ISTA Guercif;;المعهد المتخصص للتكنولوجيا التطبيقية، جرسيف
+ISTA Jerrada;;المعهد المتخصص للتكنولوجيا التطبيقية، جرادة
+ISTA Koulouche, Oujda;;المعهد المتخصص للتكنولوجيا التطبيقية كولوش، وجدة
+ISTA Lazaret, Oujda;;المعهد المتخصص للتكنولوجيا التطبيقية لازاري، وجدة
+ISTA Midar;;المعهد المتخصص للتكنولوجيا التطبيقية، ميضار
+ISTA Nador;;المعهد المتخصص للتكنولوجيا التطبيقية، الناظور
+ISTA Saïdia (métiers des services à la personne);;المعهد المتخصص للتكنولوجيا التطبيقية، السعيدية (مهن الخدمات للأشخاص)
+ISTA Sidi Maafa, Oujda;;المعهد المتخصص للتكنولوجيا التطبيقية سيدي معافة، وجدة
+ISTA Taddart;;المعهد المتخصص للتكنولوجيا التطبيقية، تادرت
+ISTA Taourirt;;المعهد المتخصص للتكنولوجيا التطبيقية، تاوريرت
+ISTA Zaio;;المعهد المتخصص للتكنولوجيا التطبيقية، زايو
+ITA Al Aaroui;;معهد التكنولوجيا التطبيقية، العروي
+ITA El Aïoun Sidi Mellouk;;معهد التكنولوجيا التطبيقية، العيون سيدي ملوك
+ITA Figuig;;معهد التكنولوجيا التطبيقية، فجيج
+ITA Laârassi, Nador;;معهد التكنولوجيا التطبيقية العراصي، الناظور
+ITA de transformation des dattes, Figuig;;معهد التكنولوجيا التطبيقية لتحويل التمور، فجيج
+Agences de voyages;;وكالات الأسفار
+Agent d'entretien en froid et génie thermique;;عون صيانة التبريد والهندسة الحرارية
+Agent socio-éducatif;;عون اجتماعي تربوي
+Agent technique de vente;;عون تقني للبيع
+Agro-industrie;;الصناعة الفلاحية
+Aide Educateur en Préscolaire;Aide-éducateur en préscolaire;مساعد مربي التعليم الأولي
+Ambulancier;;سائق سيارة الإسعاف
+Analyses médicales;;التحاليل الطبية
+Art de table service de restauration;Arts de la table et service de restauration;فنون المائدة وخدمة المطاعم
+Arts culinaires;;فنون الطبخ
+Assistant Administratif;Assistant administratif;مساعد إداري
+Assistant administratif;;مساعد إداري
+Assistant en cabinet de réeducation réhabilitation;Assistant en cabinet de rééducation et de réhabilitation;مساعد في عيادة الترويض وإعادة التأهيل
+Automatisation et instrumentation industrielle;;الأتمتة والأجهزة الصناعية
+Auxiliaire de Soins;Auxiliaire de soins;مساعد في العلاج
+Boulanger Pâtisserie;Boulangerie et pâtisserie;خباز وصانع الحلويات
+Bâtiment;;البناء
+Commerce;;التجارة
+Cuisine;;الطبخ
+Dessinateur de bâtiment;;رسام البناء
+Diagnostic en electronique embarquée;Diagnostic en électronique embarquée;تشخيص الإلكترونيك المدمج
+Diagnostic en électronique embarquée;;تشخيص الإلكترونيك المدمج
+Diagnostic et Electronique Embarquée Automobile;Diagnostic et électronique embarquée, automobile;تشخيص وإلكترونيك السيارات المدمج
+Développement digital;;التطوير الرقمي
+Eau et assainissement;;الماء والتطهير
+Educateur Spécialisé dans la Petite Enfance;Éducateur spécialisé en petite enfance;مربي متخصص في الطفولة الصغرى
+Educateur Spécialisé en Petite Enfance;Éducateur spécialisé en petite enfance;مربي متخصص في الطفولة الصغرى
+Electricité de Maintenance industrielle;Électricité de maintenance industrielle;كهرباء الصيانة الصناعية
+Electricité de maintenance industrielle;Électricité de maintenance industrielle;كهرباء الصيانة الصناعية
+Electricité industrielle;Électricité industrielle;الكهرباء الصناعية
+Electromécanique des systèmes automatisés;Électromécanique des systèmes automatisés;الكهروميكانيك للأنظمة الآلية
+Emballage et Conditionnement;Emballage et conditionnement;التعبئة والتلفيف
+Exploitation;;الاستغلال
+Fabrication Industrie Agroalimentaire;Fabrication en industrie agroalimentaire;الإنتاج في الصناعة الغذائية
+Fabrication mécanique;;التصنيع الميكانيكي
+Froid commercial et climatisation;;التبريد التجاري والتكييف
+Froid industriel;;التبريد الصناعي
+Gestion des Entreprises;Gestion des entreprises;تسيير المقاولات
+Gestion des entreprises;;تسيير المقاولات
+Génie Civil;Génie civil;الهندسة المدنية
+Génie Energétique;Génie énergétique;الهندسة الطاقية
+Génie Industriel;Génie industriel;الهندسة الصناعية
+Génie Mécanique;Génie mécanique;الهندسة الميكانيكية
+Génie Thermique;Génie thermique;الهندسة الحرارية
+Génie climatique;;هندسة التكييف
+Génie topographique;;الهندسة الطبوغرافية
+Génie électrique;;الهندسة الكهربائية
+Géomètre topographe;;مساح طبوغرافي
+Hygiène et Qualité;Hygiène et qualité;النظافة والجودة
+Industrie Agroalimentaire, Option: Machines;Industrie agroalimentaire, option machines;الصناعة الغذائية، خيار الآلات
+Industrie Agroalimentaire, Option: Procédés;Industrie agroalimentaire, option procédés;الصناعة الغذائية، خيار الأساليب
+Infographie;;التصميم الغرافيكي
+Infographie prépresse;;التصميم الغرافيكي لما قبل الطباعة
+Infrastructure Digitale;Infrastructure digitale;البنية التحتية الرقمية
+Infrastructure digitale;;البنية التحتية الرقمية
+Installation et Maintenance Biomédicale;Installation et maintenance biomédicale;تركيب وصيانة الأجهزة الطبية
+Management Agricole;Management agricole;التدبير الفلاحي
+Management Touristique;Management touristique;التدبير السياحي
+Management hôtelier;;التدبير الفندقي
+Moniteur auto-école;Moniteur d'auto-école;مدرب تعليم السياقة
+Mécatronique;;الميكاترونيك
+Méthodes en fabrication mécanique;;أساليب التصنيع الميكانيكي
+Opérateur de stérilisation;;عامل التعقيم
+Production et Qualité en Automobile;Production et qualité en automobile;الإنتاج والجودة في صناعة السيارات
+Préparateur en pharmacie;;محضر في الصيدلة
+Qualité Hygiène Sécurité Environnement;Qualité, hygiène, sécurité, environnement;الجودة والنظافة والسلامة والبيئة
+Radiologie diagnostique;;الأشعة التشخيصية
+Responsable d'exploitation logistique;;مسؤول الاستغلال اللوجستيكي
+Réparation des engins à moteur: Option automobiles;Réparation des engins à moteur, option automobiles;إصلاح المركبات ذات محرك، خيار السيارات
+Réseaux informatiques;;الشبكات المعلوماتية
+Secrétaire Médicale;Secrétariat médical;كتابة طبية
+Service de Restaurant 'Arts de table';Service de restaurant, arts de la table;خدمة المطاعم « فنون المائدة »
+Service de Restauration;Service de restauration;خدمة المطاعم
+Technicien Comptable d'Entreprises;Technicien comptable d'entreprises;تقني محاسب المقاولات
+Technicien Spécialisé Géomètre Topographe;Géomètre topographe;مساح طبوغرافي
+Technicien en Peinture Automobile;Peinture automobile;صباغة السيارات
+Technicien en Réparation des Engins à Moteur (Option: Automobile);Réparation des engins à moteur, option automobiles;إصلاح المركبات ذات محرك، خيار السيارات
+Technicien en Réparation des Engins à Moteur (Option: Poids Lourds et Autocars);Réparation des engins à moteur, option poids lourds et autocars;إصلاح المركبات ذات محرك، خيار الشاحنات والحافلات
+Technicien en réparation des engins à moteur: Option automobiles;Réparation des engins à moteur, option automobiles;إصلاح المركبات ذات محرك، خيار السيارات
+Technicien en valorisation des dattes;Valorisation des dattes;تثمين التمور
+Technicien spécialisé d'exploitation en transport;Exploitation en transport;الاستغلال في النقل
+Technicien spécialisé en Diagnostic et Electronique Embarquée;Diagnostic et électronique embarquée;التشخيص والإلكترونيك المدمج
+Technico-commercial en vente de Véhicules et Pièces de Rechange;Technico-commercial en vente de véhicules et de pièces de rechange;تقني تجاري في بيع العربات وقطع الغيار
+Techniques d'horticulture;;تقنيات البستنة
+Techniques de développement informatique;;تقنيات التطوير المعلوماتي
+Techniques de secrétariat de direction;;تقنيات كتابة الإدارة
+Technologie des Aliments;Technologie des aliments;تكنولوجيا الأغذية
+Transformation et valorisation des plantes Aromatiques et médicinales;Transformation et valorisation des plantes aromatiques et médicinales;تحويل وتثمين النباتات العطرية والطبية
+Enseignement primaire, bilingue;;التعليم الابتدائي، مزدوج اللغة
+Enseignement primaire, langue amazighe;;التعليم الابتدائي، اللغة الأمازيغية

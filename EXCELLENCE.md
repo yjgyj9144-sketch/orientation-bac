@@ -14,6 +14,7 @@
 | Langue | 8 | Arabe et français écrits ensemble, mois marocains (يوليوز، غشت، شتنبر) | Test : aucun texte français dans la version arabe. Relecture par un arabophone |
 | Accès | 8 | Clavier, lecteur d'écran, 320 px de large, mouvement réduit | Parcours entier au clavier ; contrastes calculés, 4,5 au moins ; captures à 320, 390 et 1280 px |
 | Solidité | 8 | Fonctionne hors ligne, sans compte, après un retour arrière ou une fermeture | Tests : recharger au milieu, revenir, effacer, mémoire bloquée |
+| Durée | 8 | Une personne qui ne programme pas change les données d'une année à l'autre, et une erreur l'arrête avant le site | Mise à jour 2027 simulée dans une copie ; fautes volontaires refusées ; essai par une vraie personne |
 | Légèreté | 8 | Moins de 250 Ko transmis, tout compris | Poids compressé mesuré |
 
 ## Ajout du 2026-12-26, demandé par le commanditaire

@@ -30,7 +30,6 @@ Rien n'est dessiné : c'est la règle de cette étape. Vous pouvez vérifier mon
 
 ### Des voies ignorées
 
-- **6 267 places pour entrer plus tard**, après un DEUG, un DUT ou un BTS, dont 572 à Oujda. Un technicien spécialisé peut passer le concours de l'ENSAM. Une partie de ces places est partagée avec les classes préparatoires. Le guide n'en parle que pour une école.
 - **39 filières de la licence d'éducation absentes du guide** : 4 193 places sur 17 629 en 2025.
 - **Des voies ouvertes sans le bac**, avec le niveau de terminale : métiers de la santé (IFPS), arts traditionnels.
 

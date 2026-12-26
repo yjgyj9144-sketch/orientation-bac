@@ -206,23 +206,9 @@ Oujda et Meknès sont complètes.
 8. **Première session obligatoire** pour les quatre écoles d'officiers : mention assez bien exigée à la session normale.
 9. **Il ne faut pas attendre le bac pour candidater.** Les notes 2026 de l'ENCG, l'ENSA, l'ENSAM, l'EST, la FST, l'ENSAD, la médecine (avec pharmacie et dentaire) et la licence d'éducation demandent d'être inscrit en terminale, ou bachelier de l'année précédente. ENCG, ENSA, ENSAM et médecine fermaient le 10 juillet 2026, la veille des résultats du rattrapage.
 
-## 8. Les deuxièmes portes
+## 8. Section retirée
 
-Le guide ne parle d'une entrée après deux ans d'études que pour l'ENIADB (p. 14). Les notes 2026 en ouvrent bien d'autres, sur concours. Détail dans `passerelles.csv`.
-
-| Formation | On entre en | Avec | Places 2026 | Dont Oujda |
-|---|---|---|---|---|
-| ENCG | 3e année | DEUG, DUT, **BTS** | 1 500 | 130 |
-| ENCG | 4e année | Licence en économie ou en gestion | 480 | 40 |
-| ENSA | 3e et 4e années | DEUG, DEUP, DEUST, DUT, licence | 1 160 | 130 |
-| ENSAM | 3e et 4e années | DEUG, DEUP, DEUST, DUT, **BTS, technicien spécialisé**, licence | 310 | – |
-| FST | 3e année de licence | DEUST, DEUG, DEUP, DUT, **BTS** | Non donné | Non donné |
-| FST | Cycle d'ingénieur, 1re ou 2e année | DEUG, DEUP, DEUST, DUT, licence | Non donné | Non donné |
-| Licence d'éducation | 2e ou 3e année | Fixé par chaque école ; 22 ou 23 ans au plus | 2 817 | 272 |
-
-Total des places données : **6 267, dont 572 à Oujda**. Dans les ENCG en 3e année, les ENSA et les ENSAM, elles sont partagées avec les élèves des classes préparatoires.
-
-Ces concours restent sélectifs : ce sont des possibilités, pas des promesses. L'ENSA ne cite ni le BTS ni le technicien spécialisé.
+Elle listait des concours ouverts après des études supérieures. Retirée le 2026-12-26 à la demande du commanditaire : la plateforme ne traite que l'entrée après le bac.
 
 ## 9. Quand fermaient les candidatures en 2026
 

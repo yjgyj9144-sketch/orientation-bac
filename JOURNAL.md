@@ -9,9 +9,11 @@
 - 2026-12-25 : étape 1 commencée. Double lecture par 12 agents lancée, puis arrêtée. Aucun de leurs résultats n'est utilisé.
 - 2026-12-25 : 34 pages du guide comparées aux notes et avis de concours de 2024, 2025 et 2026 (copies trouvées sur tawjih.info, hébergeur non officiel). Résultat : donnees/comparaison-guide.md. 16 pages contiennent au moins une erreur, lue deux fois par le même lecteur.
 - 2026-12-26 : étape 1 terminée. 118 pages au registre ; 50 comparées à une copie de note ou d'avis officiel, 28 avec au moins une erreur. Rapport : DECOUVERTE.md. Détail : donnees/comparaison-guide.md, réécrit en entier.
-- 2026-12-26 : données structurées en CSV (622 faits, 66 formations, 63 sources, coefficients, places, villes, BTS, classes préparatoires, formation professionnelle, privé, passerelles, calendrier du bac).
+- 2026-12-26 : données structurées en CSV (622 faits, 66 formations, 63 sources, coefficients, places, villes, BTS, classes préparatoires, formation professionnelle, privé, calendrier du bac).
 
 - 2026-12-26 : étape 2. Site complet en arabe et en français (`site/index.html`), 660 faits, 28 contrôles automatiques. Rapport : VISION.md.
+
+- 2026-12-26 : étape 3. Contenu complet (pièces, places, coefficients, spécialités, privé), dossier avec pièces à préparer, dates du bac 2027 non confirmées, mise à jour annuelle en une commande. 685 faits, 82 sources, 36 contrôles. Rapport : CONSTRUCTION.md.
 
 ## Premiers constats sur la source (vus à l'œil sauf mention contraire)
 - p. 4 et 117 : le guide dit lui-même qu'il reprend les notes et annonces de la saison précédente et demande de suivre celles de la saison en cours. La plupart des pages citent une source 2025/2026 ; p. 84 et 90 : 2024/2025 ; p. 108-116 : 2024/2025.
@@ -30,6 +32,8 @@
 - 2026-12-26 : contrôle de 40 informations au hasard, 40 justes. Deux erreurs vues à côté du tirage : contrôle des textes explicatifs refait en entier sur les images. Causes et corrections : donnees/controle-40.md.
 - 2026-12-26 : outils/essayer.js, 28 contrôles réussis ; 5 fautes volontaires sur 5 détectées, dont une seulement après correction du test (admission selon la série).
 - 2026-12-26 : outils/verifier.py ne trouve aucune erreur ; 18 fautes volontaires sur 18 détectées.
+- 2026-12-26 : 18 fautes volontaires dans le site sur 18 détectées, dont 2 seulement après correction des essais. Mise à jour 2027 simulée dans une copie, avec des dates inventées jamais recopiées ici ; cinq erreurs de saisie sur cinq refusées.
+- 2026-12-26 : seconde lecture sur les notes des 252 coefficients et des 31 lycées de BTS, aucun écart.
 
 ## Décisions
 - 2026-12-25 : sauvegarde sur un dépôt GitHub public, accepté par le commanditaire. Son nom et sa fonction sont retirés des fichiers. Cet accord concerne les fichiers de travail, pas la mise en ligne du site.
@@ -45,13 +49,17 @@
 - 2026-12-26 : police IBM Plex Sans Arabic (OFL), dessinée pour l'arabe et le latin ensemble. Aucune image produite par une intelligence artificielle, aucune photo.
 - 2026-12-26 : le site dit lui-même que la lecture des données a été faite avec l'aide d'une intelligence artificielle et qu'une relecture humaine reste à faire.
 
+- 2026-12-26 : consigne du commanditaire, seulement l'entrée après le bac. Les concours ouverts avec un DEUG ou un autre diplôme du supérieur sont retirés des données, du site et des rapports. Règle écrite dans CLAUDE.md, gardée par deux contrôles.
+- 2026-12-26 : `places-2026.csv` devient `places.csv` ; les années sont dans `reglages.csv`.
+- 2026-12-26 : le contrôle GitHub donne le site à télécharger et ne publie rien. GitHub Pages n'est pas activé.
+
 ## Points ouverts
 - Sites officiels illisibles depuis la session. Les notes viennent de copies sur un site privé : à relire sur le site officiel avant toute publication.
 - Les notes 2027 ne sont pas parues. Les dates 2026 servent seulement à prévoir.
-- IFPS : fenêtre habituelle en décembre, aucune note 2026 trouvée. À vérifier tout de suite.
-- 19 formations sans date de clôture ; pièces des dossiers non relevées ; bourse Minhaty contradictoire.
-- Dates du bac 2026 connues par des extraits de presse seulement.
+- IFPS et ITSGC : fenêtre habituelle en décembre, aucun avis de décembre 2026 trouvé (recherches du 2026-12-26). Un site privé écrit la même chose pour l'IFPS au 8 décembre 2026. À revérifier souvent.
+- 13 formations sans aucune date de clôture ; 30 sans liste de pièces ; bourse Minhaty contradictoire.
+- Dates du bac 2026 connues par des extraits de presse, celles de 2027 par un site privé. Arrêté n° 047.26 à lire.
 - Relecture humaine par une autre personne : pas encore faite.
 
 ## Prochaine action exacte
-- ARRÊT de l'étape 2. Attendre l'accord du commanditaire sur la direction (VISION.md). Ensuite, étape 3 : pièces des dossiers, dates manquantes, notes 2027 dès leur parution, puis essais avec de vrais élèves.
+- ARRÊT de l'étape 3. Attendre l'accord du commanditaire. Ensuite, étape 4 : épreuve avec un jury et dix élèves, sans agents sauf demande contraire ; corriger la cause de chaque défaut.

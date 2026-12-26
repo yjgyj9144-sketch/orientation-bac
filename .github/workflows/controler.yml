@@ -1,0 +1,26 @@
+# Après chaque modification : contrôle les données, refait le site, l'essaie, et le donne à télécharger.
+# Ne met rien en ligne et ne modifie pas le dépôt.
+name: Contrôler et construire
+on:
+  push:
+    paths: ['donnees/**', 'site/src/**', 'outils/**', '.github/workflows/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: pip install fonttools brotli
+      - run: npm install --no-save --no-package-lock playwright@1.63.0 && npx playwright install --with-deps chromium
+      - name: Contrôler, construire, essayer
+        run: python outils/mettre-a-jour.py
+      - uses: actions/upload-artifact@v4
+        with: { name: site, path: site/index.html, retention-days: 30 }

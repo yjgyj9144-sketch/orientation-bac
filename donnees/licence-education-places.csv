@@ -1,13 +1,13 @@
-﻿Filière;Type d'établissement;Ville;Citée dans le guide;Page du guide;Places 2025 (note 04/1929);Places 2026 (note 02/0138)
-Enseignement primaire;Faculté des sciences de l'éducation;Rabat;non;;605;577
+﻿Filière;Type d'établissement;Ville;Citée dans le guide;Page du guide;Places l'année d'avant;Places
+Enseignement primaire, bilingue;Faculté des sciences de l'éducation;Rabat;non;;605;577
 Éducation physique et sportive;Faculté des sciences de l'éducation;Rabat;non;;80;75
 Histoire et géographie;Faculté des sciences de l'éducation;Rabat;non;;180;192
 Langue anglaise;Faculté des sciences de l'éducation;Rabat;non;;150;178
 Langue arabe;Faculté des sciences de l'éducation;Rabat;non;;100;111
 Langue française;Faculté des sciences de l'éducation;Rabat;non;;127;137
 Philosophie;Faculté des sciences de l'éducation;Rabat;non;;40;43
-Enseignement primaire;ENS;Rabat;oui;59;500;496
-Primaire, langue amazighe;ENS;Rabat;non;59;120;154
+Enseignement primaire, bilingue;ENS;Rabat;oui;59;500;496
+Enseignement primaire, langue amazighe;ENS;Rabat;non;59;120;154
 Études islamiques;ENS;Rabat;oui;59;150;161
 Histoire et géographie;ENS;Rabat;oui;59;100;103
 Langue anglaise;ENS;Rabat;oui;59;140;155
@@ -17,7 +17,7 @@ Mathématiques;ENS;Rabat;oui;59;90;30
 Physique et chimie;ENS;Rabat;oui;59;100;50
 Philosophie;ENS;Rabat;oui;59;70;44
 Sciences de la vie et de la Terre;ENS;Rabat;oui;59;80;21
-Enseignement primaire;ENS;Fès;oui;59;520;416
+Enseignement primaire, bilingue;ENS;Fès;oui;59;520;416
 Études islamiques;ENS;Fès;oui;59;160;159
 Langue anglaise;ENS;Fès;non;59;70;61
 Langue arabe;ENS;Fès;non;59;70;56
@@ -26,7 +26,7 @@ Mathématiques;ENS;Fès;oui;59;140;127
 Physique et chimie;ENS;Fès;oui;59;70;74
 Philosophie;ENS;Fès;oui;59;90;56
 Sciences de la vie et de la Terre;ENS;Fès;oui;59;70;67
-Enseignement primaire;ENS;Meknès;oui;59;496;561
+Enseignement primaire, bilingue;ENS;Meknès;oui;59;496;561
 Informatique;ENS;Meknès;oui;59;57;77
 Langue anglaise;ENS;Meknès;oui;59;160;187
 Langue arabe;ENS;Meknès;oui;59;130;149
@@ -34,7 +34,7 @@ Langue française;ENS;Meknès;oui;59;125;140
 Mathématiques;ENS;Meknès;oui;59;140;166
 Physique et chimie;ENS;Meknès;oui;59;60;70
 Philosophie;ENS;Meknès;oui;59;80;80
-Enseignement primaire;ENS;Tétouan;oui;59;496;603
+Enseignement primaire, bilingue;ENS;Tétouan;oui;59;496;603
 Études islamiques;ENS;Tétouan;oui;59;150;163
 Éducation physique et sportive;ENS;Tétouan;oui;59;202;292
 Histoire et géographie;ENS;Tétouan;oui;59;125;120
@@ -44,14 +44,14 @@ Langue française;ENS;Tétouan;oui;59;145;162
 Mathématiques;ENS;Tétouan;oui;59;120;161
 Physique et chimie;ENS;Tétouan;oui;59;120;139
 Sciences de la vie et de la Terre;ENS;Tétouan;oui;59;100;122
-Enseignement primaire;ENS;Casablanca;oui;59;436;389
+Enseignement primaire, bilingue;ENS;Casablanca;oui;59;436;389
 Éducation physique et sportive;ENS;Casablanca;oui;59;300;422
 Langue anglaise;ENS;Casablanca;non;59;60;66
 Langue française;ENS;Casablanca;oui;59;85;93
 Mathématiques;ENS;Casablanca;oui;59;100;98
 Physique et chimie;ENS;Casablanca;oui;59;80;91
 Sciences de la vie et de la Terre;ENS;Casablanca;oui;59;120;117
-Enseignement primaire;ENS;Marrakech;non;59;496;518
+Enseignement primaire, bilingue;ENS;Marrakech;non;59;496;518
 Éducation physique et sportive;ENS;Marrakech;non;59;80;86
 Informatique;ENS;Marrakech;non;59;30;37
 Langue anglaise;ENS;Marrakech;non;59;86;69
@@ -60,8 +60,8 @@ Langue française;ENS;Marrakech;non;59;85;81
 Mathématiques;ENS;Marrakech;non;59;150;162
 Physique et chimie;ENS;Marrakech;non;59;70;74
 Sciences de la vie et de la Terre;ENS;Marrakech;non;59;80;92
-Enseignement primaire;ESEF;Kénitra;oui;57;440;372
-Primaire, langue amazighe;ESEF;Kénitra;non;57;100;31
+Enseignement primaire, bilingue;ESEF;Kénitra;oui;57;440;372
+Enseignement primaire, langue amazighe;ESEF;Kénitra;non;57;100;31
 Études islamiques;ESEF;Kénitra;oui;57;150;145
 Éducation physique et sportive;ESEF;Kénitra;non;57;100;
 Histoire et géographie;ESEF;Kénitra;oui;57;100;102
@@ -73,7 +73,7 @@ Physique et chimie;ESEF;Kénitra;oui;57;50;39
 Philosophie;ESEF;Kénitra;oui;57;80;60
 Économie et gestion;ESEF;Kénitra;non;57;30;
 Sciences de la vie et de la Terre;ESEF;Kénitra;oui;57;40;86
-Enseignement primaire;ESEF;El Jadida;oui;57;571;663
+Enseignement primaire, bilingue;ESEF;El Jadida;oui;57;571;663
 Informatique;ESEF;El Jadida;non;57;56;13
 Sciences industrielles;ESEF;El Jadida;oui;57;55;63
 Langue anglaise;ESEF;El Jadida;oui;57;99;91
@@ -82,16 +82,16 @@ Langue française;ESEF;El Jadida;oui;57;85;104
 Mathématiques;ESEF;El Jadida;oui;57;160;136
 Physique et chimie;ESEF;El Jadida;oui;57;80;66
 Sciences de la vie et de la Terre;ESEF;El Jadida;non;57;40;63
-Enseignement primaire;ESEF;Agadir;oui;57;496;561
-Primaire, langue amazighe;ESEF;Agadir;non;57;120;140
+Enseignement primaire, bilingue;ESEF;Agadir;oui;57;496;561
+Enseignement primaire, langue amazighe;ESEF;Agadir;non;57;120;140
 Langue anglaise;ESEF;Agadir;oui;57;110;97
 Langue arabe;ESEF;Agadir;non;57;60;51
 Langue française;ESEF;Agadir;oui;57;85;57
 Mathématiques;ESEF;Agadir;oui;57;80;111
 Physique et chimie;ESEF;Agadir;oui;57;50;65
 Sciences de la vie et de la Terre;ESEF;Agadir;oui;57;60;71
-Enseignement primaire;ESEF;Berrechid;oui;57;516;420
-Primaire, langue amazighe;ESEF;Berrechid;non;57;120;100
+Enseignement primaire, bilingue;ESEF;Berrechid;oui;57;516;420
+Enseignement primaire, langue amazighe;ESEF;Berrechid;non;57;120;100
 Histoire et géographie;ESEF;Berrechid;non;57;60;80
 Informatique;ESEF;Berrechid;oui;57;60;35
 Langue anglaise;ESEF;Berrechid;non;57;120;60
@@ -100,8 +100,8 @@ Langue française;ESEF;Berrechid;oui;57;95;85
 Mathématiques;ESEF;Berrechid;oui;57;90;80
 Physique et chimie;ESEF;Berrechid;oui;57;90;65
 Sciences de la vie et de la Terre;ESEF;Berrechid;oui;57;90;70
-Enseignement primaire;ESEF;Béni Mellal;oui;57;496;624
-Primaire, langue amazighe;ESEF;Béni Mellal;non;57;60;
+Enseignement primaire, bilingue;ESEF;Béni Mellal;oui;57;496;624
+Enseignement primaire, langue amazighe;ESEF;Béni Mellal;non;57;60;
 Études islamiques;ESEF;Béni Mellal;non;57;60;
 Éducation physique et sportive;ESEF;Béni Mellal;non;57;60;34
 Langue anglaise;ESEF;Béni Mellal;oui;57;150;202
@@ -110,8 +110,8 @@ Langue française;ESEF;Béni Mellal;oui;57;120;136
 Mathématiques;ESEF;Béni Mellal;oui;57;100;126
 Physique et chimie;ESEF;Béni Mellal;oui;57;38;57
 Sciences de la vie et de la Terre;ESEF;Béni Mellal;oui;57;60;85
-Enseignement primaire;ESEF;Oujda;oui;56;496;650
-Primaire, langue amazighe;ESEF;Oujda;oui;56;575;700
+Enseignement primaire, bilingue;ESEF;Oujda;oui;56;496;650
+Enseignement primaire, langue amazighe;ESEF;Oujda;oui;56;575;700
 Histoire et géographie;ESEF;Oujda;oui;56;100;100
 Informatique;ESEF;Oujda;oui;56;30;36
 Sciences industrielles;ESEF;Oujda;oui;56;55;55

@@ -1,67 +1,67 @@
-﻿Identifiant;Domaine;Sigle;Nom français;Nom arabe;Niveau exigé;Où;Page du guide;Meilleure preuve;Année de cette preuve;Dernière clôture connue;Nombre de faits
-encg;Commerce et gestion;ENCG;Écoles nationales de commerce et de gestion;المدارس الوطنية للتجارة والتسيير;Bac;13 villes : voir places-2026.csv;7;Copie de note ou avis officiel;2026;2026-07-10;20
-ensa;Ingénierie;ENSA;Écoles nationales des sciences appliquées;المدارس الوطنية للعلوم التطبيقية;Bac;13 villes : voir places-2026.csv;8;Copie de note ou avis officiel;2026;2026-07-10;20
-ensam;Ingénierie;ENSAM;Écoles nationales supérieures d'arts et métiers;المدارس الوطنية العليا للفنون والمهن;Bac;Meknès, Casablanca, Rabat;9;Copie de note ou avis officiel;2026;2026-07-10;20
-ensck;Ingénierie;ENSC;École nationale supérieure de chimie;المدرسة الوطنية العليا للكيمياء;Bac;Kénitra;10;Copie de note ou avis officiel;2026;2026-07-12;16
-iscae;Commerce et gestion;ISCAE;Institut supérieur de commerce et d'administration des entreprises;المعهد العالي للتجارة وإدارة المقاولات;Bac;Casablanca;11;Copie de note ou avis officiel;2026;2026-06-22;10
-est;Technologie;EST;Écoles supérieures de technologie;المدارس العليا للتكنولوجيا;Bac;22 villes : voir places-2026.csv;12;Copie de note ou avis officiel;2026;2026-08-23;17
-fst;Sciences et techniques;FST;Facultés des sciences et techniques;كليات العلوم والتقنيات;Bac;10 villes : voir places-2026.csv;13;Copie de note ou avis officiel;2026;2026-08-23;19
-eniadb;Ingénierie;ENIADB;École nationale de l'intelligence artificielle et du digital;المدرسة الوطنية للذكاء الاصطناعي والرقمي;Bac;Berkane;14;Copie de note ou avis officiel;2026;2026-07-11;11
-medecine;Santé;FMP;Facultés de médecine;كليات الطب والصيدلة;Bac;13 villes : voir places-2026.csv;16;Copie de note ou avis officiel;2026;2026-07-10;22
-pharmacie;Santé;FMP;Pharmacie;الصيدلة;Bac;8 villes : voir places-2026.csv;16;Copie de note ou avis officiel;2026;2026-07-10;18
-dentaire;Santé;FMD;Médecine dentaire;طب الأسنان;Bac;Rabat, Casablanca, Fès;16;Copie de note ou avis officiel;2026;2026-07-10;18
-ispits;Santé;ISPITS;Instituts supérieurs des professions infirmières et techniques de santé;المعاهد العليا للمهن التمريضية وتقنيات الصحة;Bac;Selon la spécialité : voir ispits-oriental.csv;17;Copie de note ou avis officiel;2026;2026-07-13;13
-isss;Santé;ISSS;Institut supérieur des sciences de la santé;المعهد العالي لعلوم الصحة;Bac;Settat;18;Copie de note ou avis officiel;2026;;11
-ena;Architecture et aménagement;ENA;Écoles nationales d'architecture;المدرسة الوطنية للهندسة المعمارية;Bac;Rabat, Marrakech, Tétouan, Fès, Agadir, Oujda;20;Copie de note ou avis officiel;2026;2026-07-13;15
-inau;Architecture et aménagement;INAU;Institut national d'aménagement et d'urbanisme;المعهد الوطني للتهيئة والتعمير;Bac;Rabat;21;Copie de note ou avis officiel;2026;2026-07-17;17
-iftsau;Architecture et aménagement;IFTSAU;Institut de formation des techniciens spécialisés en architecture et en urbanisme;معهد تكوين التقنيين المتخصصين في التعمير والهندسة المعمارية;Bac;Oujda;22;Copie de note ou avis officiel;2025;2025-09-14;15
-itsgc;Architecture et aménagement;ITSGC;Institut des techniciens spécialisés en génie civil, travaux des collectivités territoriales;معاهد تكوين التقنيين المتخصصين في الهندسة المدنية تخصص أشغال الجماعات الترابية;Bac;Oujda;23;Guide seul : non confirmé;2026;;5
-istp;Architecture et aménagement;ISTP;Institut de formation des techniciens spécialisés en travaux publics;معهد تكوين التقنيين المتخصصين في الأشغال العمومية;Bac;Oujda, Fès, Marrakech et autres : voir l'avis;;Copie de note ou avis officiel;2026;2026-08-31;9
-arm;Armée et sécurité;ARM;Académie royale militaire;الأكاديمية الملكية العسكرية;Bac;Meknès;25;Copie de note ou avis officiel;2026;2026-05-29;10
-ern;Armée et sécurité;ERN;École royale navale;المدرسة الملكية البحرية;Bac;Casablanca;26;Copie de note ou avis officiel;2026;2026-05-29;10
-sof-terre;Armée et sécurité;;Sous-officiers de l'armée de terre;سلك ضباط الصف للقوات البرية;Bac;Selon la spécialité : tableau de la page 27 du guide;27;Copie de note ou avis officiel;2024;2024-05-05;9
-sof-air;Armée et sécurité;;Sous-officiers de l'armée de l'air;سلك ضباط الصف للقوات الجوية;Bac;Marrakech;28;Copie de note ou avis officiel;2026;2026-05-29;8
-sof-marine;Armée et sécurité;;Sous-officiers de la marine;سلك ضباط الصف للقوات البحرية;Bac;Casablanca;29;Copie de note ou avis officiel;2026;2026-05-29;8
-sof-fa;Armée et sécurité;;Sous-officiers des Forces auxiliaires;القوات المساعدة، سلك ضباط الصف;Bac;Benslimane;30;Guide seul : non confirmé;2026;;6
-fa-officiers;Armée et sécurité;;Officiers des Forces auxiliaires;القوات المساعدة، سلك الضباط;Bac;Meknès;31;Copie de note ou avis officiel;2026;2026-05-29;10
-fa-mokhaznis;Armée et sécurité;;Mokhaznis des Forces auxiliaires;أفراد القوات المساعدة;Sans bac;Al Majaara (Ouezzane), Aoulouz (Taroudant);;Copie de note ou avis officiel;2026;2026-10-16;10
-era;Armée et sécurité;ERA;École royale de l'air;المدرسة الملكية الجوية;Bac;Marrakech;32;Copie de note ou avis officiel;2026;2026-05-29;10
-gendarmerie;Armée et sécurité;;Élèves gendarmes, École royale de gendarmerie;المدرسة الملكية للدرك;Bac;Marrakech;33;Copie de note ou avis officiel;2026;2026-04-15;9
-police;Armée et sécurité;;Gardiens de la paix, Institut royal de police;المعهد الملكي للشرطة، حراس الأمن;Bac;Écoles régionales : lieu non précisé;34;Copie de note ou avis officiel;2026;2026-09-22;13
-isic;Médias et arts;ISIC;Institut supérieur de l'information et de la communication;المعهد العالي للإعلام والاتصال;Bac;Rabat;36;Copie de note ou avis officiel;2026;2026-06-18;10
-ismac;Médias et arts;ISMAC;Institut supérieur des métiers de l'audiovisuel et du cinéma;المعهد العالي لمهن السمعي البصري والسينما;Bac;Rabat, Dakhla;37;Copie de note ou avis officiel;2026;2026-07-18;9
-inba;Médias et arts;INBA;Institut national des beaux-arts;المعهد الوطني للفنون الجميلة;Bac;Tétouan, Agadir, Rabat-Salé, Oujda;38;Copie de note ou avis officiel;2026;2026-07-14;9
-esba;Médias et arts;ESBA;École supérieure des beaux-arts;المدرسة العليا للفنون الجميلة;Bac;Casablanca;39;Copie de note ou avis officiel;2025;2025-05-31;6
-ensad;Médias et arts;ENSAD;École nationale supérieure d'art et de design;المدرسة الوطنية العليا للفن والتصميم;Bac;Mohammedia;40;Copie de note ou avis officiel;2026;2026-08-23;16
-esith-licence;Textile;ESITH;École supérieure des industries du textile et de l'habillement, licence professionnelle;المدرسة العليا لصناعات النسيج والألبسة;Bac;Casablanca;41;Guide seul : non confirmé;2026;;3
-aat;Médias et arts;AAT;Académie des arts traditionnels;أكاديمية الفنون التقليدية;Niveau bac;Casablanca;42;Guide seul : non confirmé;2026;;4
-isitt;Tourisme et patrimoine;ISITT;Institut supérieur international de tourisme;المعهد العالي الدولي للسياحة;Bac;Tanger;43;Copie de note ou avis officiel;2026;2026-07-03;8
-insap;Tourisme et patrimoine;INSAP;Institut national des sciences de l'archéologie et du patrimoine;المعهد الوطني لعلوم الآثار والتراث;Bac;Rabat;44;Copie de note ou avis officiel;2026;2026-07-15;7
-cpge;Classes préparatoires;CPGE;Classes préparatoires aux grandes écoles;الأقسام التحضيرية للمدارس العليا;Bac;Pour l'Oriental : voir cpge-oriental.csv;46;Copie de note ou avis officiel;2026;2026-06-22;15
-bts;Classes de BTS;BTS;Brevet de technicien supérieur;شهادة التقني العالي;Bac;Pour l'Oriental : voir bts-oriental.csv;48;Copie de note ou avis officiel;2026;2026-07-15;15
-ump;Université;UMP;Université Mohammed Premier, accès ouvert;جامعة محمد الأول;Bac;Oujda, Nador;51;Copie de note ou avis officiel;2026;;3
-licence-education;Enseignement;ESEF, ENS;Licence d'éducation;الإجازة في التربية;Bac;12 villes : voir places-2026.csv;56;Copie de note ou avis officiel;2026;2026-08-23;22
-edhh;Études islamiques;EDHH;Établissement Dar El Hadith El Hassania;مؤسسة دار الحديث الحسنية;Bac;Rabat;58;Copie de note ou avis officiel;2026;2026-07-09;11
-imslec;Études islamiques;;Institut Mohammed VI des lectures et études coraniques;معهد محمد السادس للقراءات والدراسات القرآنية;Bac;Rabat;58;Copie de note ou avis officiel;2026;2026-07-15;7
-ofppt;Formation professionnelle;OFPPT;Technicien spécialisé et technicien;مكتب التكوين المهني وإنعاش الشغل;Bac ou niveau bac;Oriental : voir ofppt-oriental.csv;61;Site privé;2026;2026-07-27;8
-ifps;Santé;IFPS;Institut de formation aux professions de santé, techniciens;معهد التكوين في الميدان الصحي;Niveau bac;Oujda;68;Copie de note ou avis officiel;2025;2025-12-24;10
-imt;Énergie et mines;IMT;Institut des mines de Touissit;معهد المعادن بتويسيت;Bac;Touissit;69;Copie de note ou avis officiel;2026;2026-07-15;7
-ifmeree-ts;Énergie et mines;IFMEREE;Institut de formation aux métiers des énergies renouvelables et de l'efficacité énergétique;معهد التكوين في مهن الطاقات المتجددة والنجاعة الطاقية;Bac;Oujda;70;Copie de note ou avis officiel;2026;2026-07-29;10
-ismtl;Transport et logistique;ISMTL;Institut spécialisé dans les métiers du transport routier et de la logistique;المعهد المتخصص في مهن النقل الطرقي واللوجستيك;Bac ou niveau bac;Taourirt;71;Guide seul : non confirmé;2026;;2
-ifmbtp;Bâtiment;IFMBTP;Institut de formation aux métiers du bâtiment et des travaux publics;معهد التكوين في مهن البناء والأشغال العمومية;Bac;Fès;72;Guide seul : non confirmé;2026;;2
-ismc;Médias et arts;ISMC;Institut spécialisé dans les métiers du cinéma;المعهد المتخصص في مهن السينما;Bac ou niveau bac;Ouarzazate;73;Guide seul : non confirmé;2026;;3
-esith-ts;Textile;ESITH;Technicien spécialisé des industries textiles;التقني المتخصص في صناعات النسيج;Bac;Casablanca;75;Guide seul : non confirmé;2026;;6
-iftl;Transport et logistique;IFTL;Institut de formation aux métiers du transport et des services logistiques;معهد التكوين في مهن النقل والخدمات اللوجستية;Bac;Nouaceur;76;Copie de note ou avis officiel;2024;2024-07-02;6
-iav;Agriculture;IAV;Institut agronomique et vétérinaire Hassan II, année préparatoire;معهد الحسن الثاني للزراعة والبيطرة;Bac;Rabat;78;Copie de note ou avis officiel;2026;2026-07-13;7
-enam;Agriculture;ENAM;École nationale d'agriculture;المدرسة الوطنية للفلاحة;Bac;Meknès;79;Guide seul : non confirmé;2026;;5
-itsa-zraib;Agriculture;ITSA;Institut des techniciens spécialisés en agriculture, Zraib;معهد تكوين التقنيين المتخصصين في الفلاحة بالزرايب;Bac;Zraib, province de Berkane;80;Guide seul : non confirmé;2026;;4
-cha;Agriculture;CHA;Complexe horticole d'Agadir, technicien spécialisé;مركب البستنة بأكادير;Bac;Aït Melloul;81;Guide seul : non confirmé;2026;;4
-irtsef;Agriculture;IRTSEF;Institut royal des techniciens spécialisés des eaux et forêts;المعهد الملكي للتقنيين المتخصصين في المياه والغابات;Bac;Salé;82;Guide seul : non confirmé;2026;;7
-itshm;Agriculture;ITSHM;Institut des techniciens spécialisés en horticulture;معهد التقنيين المتخصصين في البستنة;Bac;Meknès;83;Guide seul : non confirmé;2026;;3
-itsgrt;Agriculture;ITSGRT;Institut des techniciens spécialisés en génie rural et topographie;معهد التقنيين المتخصصين في الهندسة القروية ومسح الأراضي;Bac;Meknès;84;Guide seul : non confirmé;2026;;3
-itsmaer;Agriculture;ITSMAER;Institut des techniciens spécialisés en mécanisation agricole et équipement rural;معهد التقنيين المتخصصين في الميكنة الفلاحية والتجهيز القروي;Bac;Bouknadel;85;Guide seul : non confirmé;2026;;3
-itsat;Agriculture;ITSAT;Institut des techniciens spécialisés en agriculture, Tétouan;معهد التقنيين المتخصصين في الفلاحة بتطوان;Bac;Tétouan;86;Guide seul : non confirmé;2026;;3
-irfcjs;Sport;IRFCJS;Institut royal de formation des cadres de la jeunesse et des sports;المعهد الملكي لتكوين أطر الشبيبة والرياضة;Bac;Salé;88;Copie de note ou avis officiel;2024;2024-08-30;7
-iss-settat;Sport;ISS;Institut des sciences du sport;معهد علوم الرياضة;Bac;Settat;89;Copie de note ou avis officiel;2026;2026-09-05;12
-iss-fes;Sport;ISSF;Institut des sciences du sport;معهد علوم الرياضة;Bac;Fès;90;Copie de note ou avis officiel;2026;2026-08-31;7
-ims-kenitra;Sport;IMS;Institut des métiers du sport;معهد مهن الرياضة;Bac;Kénitra;91;Guide seul : non confirmé;2026;;7
+﻿Identifiant;Domaine;Sigle;Nom français;Nom arabe;Niveau exigé;Où;Page du guide
+encg;Commerce et gestion;ENCG;Écoles nationales de commerce et de gestion;المدارس الوطنية للتجارة والتسيير;Bac;13 villes : voir places.csv;7
+ensa;Ingénierie;ENSA;Écoles nationales des sciences appliquées;المدارس الوطنية للعلوم التطبيقية;Bac;13 villes : voir places.csv;8
+ensam;Ingénierie;ENSAM;Écoles nationales supérieures d'arts et métiers;المدارس الوطنية العليا للفنون والمهن;Bac;Meknès, Casablanca, Rabat;9
+ensck;Ingénierie;ENSC;École nationale supérieure de chimie;المدرسة الوطنية العليا للكيمياء;Bac;Kénitra;10
+iscae;Commerce et gestion;ISCAE;Institut supérieur de commerce et d'administration des entreprises;المعهد العالي للتجارة وإدارة المقاولات;Bac;Casablanca;11
+est;Technologie;EST;Écoles supérieures de technologie;المدارس العليا للتكنولوجيا;Bac;22 villes : voir places.csv;12
+fst;Sciences et techniques;FST;Facultés des sciences et techniques;كليات العلوم والتقنيات;Bac;10 villes : voir places.csv;13
+eniadb;Ingénierie;ENIADB;École nationale de l'intelligence artificielle et du digital;المدرسة الوطنية للذكاء الاصطناعي والرقمي;Bac;Berkane;14
+medecine;Santé;FMP;Facultés de médecine;كليات الطب والصيدلة;Bac;13 villes : voir places.csv;16
+pharmacie;Santé;FMP;Pharmacie;الصيدلة;Bac;8 villes : voir places.csv;16
+dentaire;Santé;FMD;Médecine dentaire;طب الأسنان;Bac;Rabat, Casablanca, Fès;16
+ispits;Santé;ISPITS;Instituts supérieurs des professions infirmières et techniques de santé;المعاهد العليا للمهن التمريضية وتقنيات الصحة;Bac;Selon la spécialité : voir ispits-oriental.csv;17
+isss;Santé;ISSS;Institut supérieur des sciences de la santé;المعهد العالي لعلوم الصحة;Bac;Settat;18
+ena;Architecture et aménagement;ENA;Écoles nationales d'architecture;المدرسة الوطنية للهندسة المعمارية;Bac;Rabat, Marrakech, Tétouan, Fès, Agadir, Oujda;20
+inau;Architecture et aménagement;INAU;Institut national d'aménagement et d'urbanisme;المعهد الوطني للتهيئة والتعمير;Bac;Rabat;21
+iftsau;Architecture et aménagement;IFTSAU;Institut de formation des techniciens spécialisés en architecture et en urbanisme;معهد تكوين التقنيين المتخصصين في التعمير والهندسة المعمارية;Bac;Oujda;22
+itsgc;Architecture et aménagement;ITSGC;Institut des techniciens spécialisés en génie civil, travaux des collectivités territoriales;معاهد تكوين التقنيين المتخصصين في الهندسة المدنية تخصص أشغال الجماعات الترابية;Bac;Oujda;23
+istp;Architecture et aménagement;ISTP;Institut de formation des techniciens spécialisés en travaux publics;معهد تكوين التقنيين المتخصصين في الأشغال العمومية;Bac;Oujda, Fès, Marrakech et autres : voir l'avis;
+arm;Armée et sécurité;ARM;Académie royale militaire;الأكاديمية الملكية العسكرية;Bac;Meknès;25
+ern;Armée et sécurité;ERN;École royale navale;المدرسة الملكية البحرية;Bac;Casablanca;26
+sof-terre;Armée et sécurité;;Sous-officiers de l'armée de terre;سلك ضباط الصف للقوات البرية;Bac;Selon la spécialité : tableau de la page 27 du guide;27
+sof-air;Armée et sécurité;;Sous-officiers de l'armée de l'air;سلك ضباط الصف للقوات الجوية;Bac;Marrakech;28
+sof-marine;Armée et sécurité;;Sous-officiers de la marine;سلك ضباط الصف للقوات البحرية;Bac;Casablanca;29
+sof-fa;Armée et sécurité;;Sous-officiers des Forces auxiliaires;القوات المساعدة، سلك ضباط الصف;Bac;Benslimane;30
+fa-officiers;Armée et sécurité;;Officiers des Forces auxiliaires;القوات المساعدة، سلك الضباط;Bac;Meknès;31
+fa-mokhaznis;Armée et sécurité;;Mokhaznis des Forces auxiliaires;أفراد القوات المساعدة;Sans bac;Al Majaara (Ouezzane), Aoulouz (Taroudant);
+era;Armée et sécurité;ERA;École royale de l'air;المدرسة الملكية الجوية;Bac;Marrakech;32
+gendarmerie;Armée et sécurité;;Élèves gendarmes, École royale de gendarmerie;المدرسة الملكية للدرك;Bac;Marrakech;33
+police;Armée et sécurité;;Gardiens de la paix, Institut royal de police;المعهد الملكي للشرطة، حراس الأمن;Bac;Écoles régionales : lieu non précisé;34
+isic;Médias et arts;ISIC;Institut supérieur de l'information et de la communication;المعهد العالي للإعلام والاتصال;Bac;Rabat;36
+ismac;Médias et arts;ISMAC;Institut supérieur des métiers de l'audiovisuel et du cinéma;المعهد العالي لمهن السمعي البصري والسينما;Bac;Rabat, Dakhla;37
+inba;Médias et arts;INBA;Institut national des beaux-arts;المعهد الوطني للفنون الجميلة;Bac;Tétouan, Agadir, Rabat-Salé, Oujda;38
+esba;Médias et arts;ESBA;École supérieure des beaux-arts;المدرسة العليا للفنون الجميلة;Bac;Casablanca;39
+ensad;Médias et arts;ENSAD;École nationale supérieure d'art et de design;المدرسة الوطنية العليا للفن والتصميم;Bac;Mohammedia;40
+esith-licence;Textile;ESITH;École supérieure des industries du textile et de l'habillement, licence professionnelle;المدرسة العليا لصناعات النسيج والألبسة;Bac;Casablanca;41
+aat;Médias et arts;AAT;Académie des arts traditionnels;أكاديمية الفنون التقليدية;Niveau bac;Casablanca;42
+isitt;Tourisme et patrimoine;ISITT;Institut supérieur international de tourisme;المعهد العالي الدولي للسياحة;Bac;Tanger;43
+insap;Tourisme et patrimoine;INSAP;Institut national des sciences de l'archéologie et du patrimoine;المعهد الوطني لعلوم الآثار والتراث;Bac;Rabat;44
+cpge;Classes préparatoires;CPGE;Classes préparatoires aux grandes écoles;الأقسام التحضيرية للمدارس العليا;Bac;Pour l'Oriental : voir cpge-oriental.csv;46
+bts;Classes de BTS;BTS;Brevet de technicien supérieur;شهادة التقني العالي;Bac;Pour l'Oriental : voir bts-oriental.csv;48
+ump;Université;UMP;Université Mohammed Premier, accès ouvert;جامعة محمد الأول;Bac;Oujda, Nador;51
+licence-education;Enseignement;ESEF, ENS;Licence d'éducation;الإجازة في التربية;Bac;12 villes : voir places.csv;56
+edhh;Études islamiques;EDHH;Établissement Dar El Hadith El Hassania;مؤسسة دار الحديث الحسنية;Bac;Rabat;58
+imslec;Études islamiques;;Institut Mohammed VI des lectures et études coraniques;معهد محمد السادس للقراءات والدراسات القرآنية;Bac;Rabat;58
+ofppt;Formation professionnelle;OFPPT;Technicien spécialisé et technicien;مكتب التكوين المهني وإنعاش الشغل;Bac ou niveau bac;Oriental : voir ofppt-oriental.csv;61
+ifps;Santé;IFPS;Institut de formation aux professions de santé, techniciens;معهد التكوين في الميدان الصحي;Niveau bac;Oujda;68
+imt;Énergie et mines;IMT;Institut des mines de Touissit;معهد المعادن بتويسيت;Bac;Touissit;69
+ifmeree-ts;Énergie et mines;IFMEREE;Institut de formation aux métiers des énergies renouvelables et de l'efficacité énergétique;معهد التكوين في مهن الطاقات المتجددة والنجاعة الطاقية;Bac;Oujda;70
+ismtl;Transport et logistique;ISMTL;Institut spécialisé dans les métiers du transport routier et de la logistique;المعهد المتخصص في مهن النقل الطرقي واللوجستيك;Bac ou niveau bac;Taourirt;71
+ifmbtp;Bâtiment;IFMBTP;Institut de formation aux métiers du bâtiment et des travaux publics;معهد التكوين في مهن البناء والأشغال العمومية;Bac;Fès;72
+ismc;Médias et arts;ISMC;Institut spécialisé dans les métiers du cinéma;المعهد المتخصص في مهن السينما;Bac ou niveau bac;Ouarzazate;73
+esith-ts;Textile;ESITH;Technicien spécialisé des industries textiles;التقني المتخصص في صناعات النسيج;Bac;Casablanca;75
+iftl;Transport et logistique;IFTL;Institut de formation aux métiers du transport et des services logistiques;معهد التكوين في مهن النقل والخدمات اللوجستية;Bac;Nouaceur;76
+iav;Agriculture;IAV;Institut agronomique et vétérinaire Hassan II, année préparatoire;معهد الحسن الثاني للزراعة والبيطرة;Bac;Rabat;78
+enam;Agriculture;ENAM;École nationale d'agriculture;المدرسة الوطنية للفلاحة;Bac;Meknès;79
+itsa-zraib;Agriculture;ITSA;Institut des techniciens spécialisés en agriculture, Zraib;معهد تكوين التقنيين المتخصصين في الفلاحة بالزرايب;Bac;Zraib, province de Berkane;80
+cha;Agriculture;CHA;Complexe horticole d'Agadir, technicien spécialisé;مركب البستنة بأكادير;Bac;Aït Melloul;81
+irtsef;Agriculture;IRTSEF;Institut royal des techniciens spécialisés des eaux et forêts;المعهد الملكي للتقنيين المتخصصين في المياه والغابات;Bac;Salé;82
+itshm;Agriculture;ITSHM;Institut des techniciens spécialisés en horticulture;معهد التقنيين المتخصصين في البستنة;Bac;Meknès;83
+itsgrt;Agriculture;ITSGRT;Institut des techniciens spécialisés en génie rural et topographie;معهد التقنيين المتخصصين في الهندسة القروية ومسح الأراضي;Bac;Meknès;84
+itsmaer;Agriculture;ITSMAER;Institut des techniciens spécialisés en mécanisation agricole et équipement rural;معهد التقنيين المتخصصين في الميكنة الفلاحية والتجهيز القروي;Bac;Bouknadel;85
+itsat;Agriculture;ITSAT;Institut des techniciens spécialisés en agriculture, Tétouan;معهد التقنيين المتخصصين في الفلاحة بتطوان;Bac;Tétouan;86
+irfcjs;Sport;IRFCJS;Institut royal de formation des cadres de la jeunesse et des sports;المعهد الملكي لتكوين أطر الشبيبة والرياضة;Bac;Salé;88
+iss-settat;Sport;ISS;Institut des sciences du sport;معهد علوم الرياضة;Bac;Settat;89
+iss-fes;Sport;ISSF;Institut des sciences du sport;معهد علوم الرياضة;Bac;Fès;90
+ims-kenitra;Sport;IMS;Institut des métiers du sport;معهد مهن الرياضة;Bac;Kénitra;91

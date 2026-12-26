@@ -55,7 +55,7 @@ Tout a été relu par le même auteur, à l'œil et à la machine. Ce contrôle 
 | 1 | faits.csv | isic ; durée ; 3 ans ; guide-2026 ; 36 |
 | 2 | faits.csv | itsgc ; épreuves ; QCM (3 h, coefficient 3) et oral (coefficient 2) ; guide-2026 ; 23 |
 | 3 | coefficients.csv | licence-education / Primaire, amazighe ; ORIG ; 1,2 ; note-2026-licence-education ; 10 |
-| 4 | places-2026.csv | est ; Safi ; 660 ; note-2026-est ; 2 |
+| 4 | places.csv | est ; Safi ; 660 ; note-2026-est ; 2 |
 | 5 | ofppt-oriental.csv | Nador ; ITA Al Aaroui ; non ; Technicien spécialisé ; Gestion des entreprises ; non ; 62 |
 | 6 | coefficients.csv | fst / Génie mécanique et systèmes industriels ; PRO-AERO ; 1 ; note-2026-fst ; 6 |
 | 7 | faits.csv | ispits ; sélection ; 75 % examen national + 25 % examen régional ; note-2026-ispits ; 2 |
@@ -89,6 +89,6 @@ Tout a été relu par le même auteur, à l'œil et à la machine. Ce contrôle 
 | 35 | faits.csv | ifps ; clôture ; 2025-12-24 ; note-2025-ifps ; 2 |
 | 36 | faits.csv | gendarmerie ; adresse de candidature ; recrutement.gr.ma ; avis-2026-gendarmerie ; 1 |
 | 37 | faits.csv | ispits ; année du bac ; Année du concours ou année précédente ; note-2026-ispits ; 2 |
-| 38 | places-2026.csv | medecine ; Fès ; 650 ; note-2026-medecine ; 2 |
+| 38 | places.csv | medecine ; Fès ; 650 ; note-2026-medecine ; 2 |
 | 39 | faits.csv | imslec ; règle ; Bourse de 2 000 DH par mois pour les étudiants admis ; avis-2025-imslec ; 1 |
 | 40 | faits.csv | ensa ; présélection ; 2026-07-16 ; note-2026-ensa ; 5 |

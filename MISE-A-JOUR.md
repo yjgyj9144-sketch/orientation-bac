@@ -1,0 +1,89 @@
+# Mettre le site à jour, sans programmer
+
+Pour la personne qui s'occupe des données. Il faut un tableur et un compte GitHub. Compter une demi-heure pour la première note, moins ensuite.
+
+## La règle à retenir
+- **Une date nouvelle : ajouter une ligne.** L'ancienne reste. Le site montre les deux années.
+- **Une autre information qui change** (places, conditions, pièces) : **remplacer la ligne**, avec sa nouvelle source, sa page et son année.
+- **Rien sans document.** Une date lue sur un site privé s'inscrit, mais comme « non confirmé ».
+- **Seulement l'entrée après le bac.** Aucun concours ouvert avec un DEUG, un DUT, un BTS, une licence ou un autre diplôme obtenu après le bac. Le contrôle refuse ces lignes.
+
+## Le calendrier de l'année
+| Quand | Quoi faire |
+|---|---|
+| Novembre et décembre | Chercher les avis qui sortent tôt : IFPS, ITSGC. Leur dépôt dure parfois dix jours |
+| Mars à juillet | Une fois par semaine, chercher les notes nouvelles. Chaque note trouvée : étapes 1 à 4 ci-dessous |
+| Dès que le ministère publie les dates du bac | Corriger les quatre lignes de l'année dans `calendrier-bac.csv` |
+| Octobre | Changer d'année (voir plus bas) |
+
+## Une note vient de paraître : quatre étapes
+
+**1. La lire deux fois.** Une première fois pour relever les dates, une seconde sans regarder ses premières réponses. Comparer. La machine voit une date impossible ; elle ne voit pas une date fausse mais possible.
+
+**2. L'ajouter dans `sources.csv`.** Copier la ligne de la même école pour l'année précédente, puis changer : l'identifiant (`note-2027-encg`), le titre, le numéro, la date, l'année et l'adresse.
+
+**3. Ajouter les dates dans `faits.csv`.** Une ligne pour l'ouverture, une pour la clôture, une pour chaque épreuve.
+
+| Colonne | Exemple |
+|---|---|
+| Formation | encg |
+| Champ | clôture |
+| Valeur | 09/07/2027 (ou 2027-07-09) |
+| Année | 2027 |
+| Source | note-2027-encg |
+| Page de la source | 5 |
+| Preuve | 1 : note officielle ; 2 : site privé ou presse ; 3 : guide |
+| Statut | « Confirmée » pour la note de l'année ; « Année précédente » pour une note plus ancienne ; « Incertaine » pour une preuve 2 ou 3 |
+
+L'exemple montre la forme. Ce n'est pas une vraie date.
+
+**4. Dans `reglages.csv`, écrire la date du jour** à « dernière recherche ». Elle s'affiche en bas de chaque page. La changer aussi quand la recherche n'a rien donné.
+
+Si la note contient un texte nouveau, écrire aussi sa version arabe dans `traductions.csv`. Sinon la construction s'arrête et donne la phrase qui manque.
+
+## Enregistrer et obtenir le site
+
+**Sans rien installer, par GitHub**
+1. Ouvrir le fichier dans `donnees/`, cliquer sur le crayon, corriger, enregistrer. Pour un fichier préparé au tableur : bouton « Add file », puis « Upload files ».
+2. Ouvrir l'onglet « Actions ». Le contrôle démarre seul et dure quelques minutes.
+3. Vert : ouvrir la ligne et télécharger `site`, en bas de page. Il contient `index.html`, le site complet.
+4. Rouge : ouvrir la ligne et lire la phrase qui commence par `ERREUR` ou `ÉCHEC`. Elle donne le fichier et la ligne à corriger.
+
+Ce contrôle **ne met rien en ligne**. La mise en ligne reste une décision à part.
+
+**Sur un ordinateur équipé de Python**
+
+```bash
+python3 outils/mettre-a-jour.py
+```
+
+Si un essai échoue, l'ancien site est remis en place.
+
+**Avec le tableur** : ouvrir en UTF-8, avec le point-virgule comme séparateur, et enregistrer sous « CSV UTF-8 ». Si l'arabe devient illisible, ne pas enregistrer. Les dates écrites `09/07/2027` sont acceptées. Ne pas renommer les colonnes.
+
+## En octobre : changer d'année
+Seulement quand la saison est finie et qu'au moins 15 clôtures officielles de l'année sont dans `faits.csv`. Dans `reglages.csv` :
+- « année des notes » : 2027 ;
+- « année préparée » : 2028.
+
+Ajouter les quatre lignes de 2028 dans `calendrier-bac.csv`. Le titre, le chronogramme, les comptes et le dossier changent seuls. Si les notes de l'année manquent, le contrôle refuse le changement.
+
+## À quoi sert chaque fichier de `donnees/`
+| Fichier | Contenu |
+|---|---|
+| `faits.csv` | Dates, conditions, séries, règles, coûts : le plus important |
+| `sources.csv` | Les documents, avec numéro, date et adresse |
+| `reglages.csv` | Les deux années et le jour de la dernière recherche |
+| `calendrier-bac.csv` | Examens et résultats du bac |
+| `pieces.csv` | Pièces à fournir |
+| `places.csv`, `licence-education-places.csv` | Places par ville et par filière |
+| `coefficients.csv` | Poids de chaque série dans la présélection |
+| `bts-oriental.csv`, `cpge-oriental.csv`, `ispits-oriental.csv`, `ofppt-oriental.csv` | Spécialités et villes pour l'Oriental |
+| `prive-*.csv` | Enseignement supérieur privé, d'après le guide |
+| `traductions.csv` | Chaque texte français et sa version arabe |
+| `formations.csv`, `series.csv`, `domaines.csv` | Les listes de base : y toucher rarement |
+
+## Avant de donner le nouveau site à quelqu'un
+1. Ouvrir la fiche de chaque formation modifiée, en français **et** en arabe.
+2. Comparer chaque date avec la note, une dernière fois.
+3. Faire relire les dates par une autre personne. Une erreur d'un jour peut coûter une année à un élève.

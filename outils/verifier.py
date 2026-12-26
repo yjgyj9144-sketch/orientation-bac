@@ -5,23 +5,18 @@ S'arrête sur une erreur si une donnée est impossible, sans source, sans page
 ou contradictoire. À lancer après chaque mise à jour d'un fichier de donnees/.
 Ne prouve pas que les données sont justes : cela demande de relire la note.
 """
-import csv, datetime, re, sys
+import datetime, re, sys
 from collections import Counter, defaultdict
-from pathlib import Path
+from commun import D, FichierAbime, dire_et_sortir, lignes, reglages
 
-D = Path(__file__).resolve().parent.parent / 'donnees'
 erreurs, avis = [], []
 
 
 def lire(nom):
-    with open(D / nom, encoding='utf-8-sig', newline='') as f:
-        lignes = list(csv.DictReader(f, delimiter=';'))
-    if not lignes:
-        erreurs.append(f'{nom} : fichier vide')
-    for i, l in enumerate(lignes, 2):
-        if None in l or None in l.values():
-            erreurs.append(f'{nom}, ligne {i} : nombre de colonnes incorrect')
-    return list(enumerate(lignes, 2))
+    try:
+        return lignes(nom)
+    except FichierAbime as e:
+        dire_et_sortir(e)
 
 
 def date(v):
@@ -104,6 +99,8 @@ for i, l in faits:
     elif ch == 'adresse de candidature':
         if re.search(r'[\s,]|//|^http|^\.|\.$', v) or '.' not in v:
             erreurs.append(f'{ou} : adresse mal écrite « {v} »')
+    if l['Champ'] in DATES and l['Source'].startswith('croise') and not sources.get(l['Source'], {}).get('Second site'):
+        erreurs.append(f'{ou} : une date de site privé demande un second site dans sources.csv')
     if l['Relue par'] == 'Œil':
         avis.append(f'{ou} : lue une seule fois')
 for k, n in vus.items():
@@ -116,10 +113,10 @@ for (f, s), p in parcours.items():
 
 # Places : la somme des lignes doit égaler le total
 somme, total = defaultdict(int), {}
-for i, l in lire('places-2026.csv'):
+for i, l in lire('places.csv'):
     n = l['Places en première année']
     if not re.fullmatch(r'\d+', n) or not l['Page de la source'] or l['Source'] not in sources:
-        erreurs.append(f'places-2026.csv, ligne {i} : nombre, page ou source à corriger')
+        erreurs.append(f'places.csv, ligne {i} : nombre, page ou source à corriger')
         continue
     if l['Ville ou filière'].startswith('TOTAL'):
         total[l['Formation']] = int(n)
@@ -127,10 +124,10 @@ for i, l in lire('places-2026.csv'):
         somme[l['Formation']] += int(n)
 for f in set(somme) | set(total):
     if somme[f] != total.get(f):
-        erreurs.append(f'places-2026.csv, {f} : somme {somme[f]}, total {total.get(f)}')
+        erreurs.append(f'places.csv, {f} : somme {somme[f]}, total {total.get(f)}')
 for i, l in faits:
     if l['Champ'] == 'places' and l['Formation'] in total and l['Source'].endswith(l['Formation']) and int(l['Valeur']) != total[l['Formation']]:
-        erreurs.append(f"faits.csv, ligne {i} : {l['Valeur']} places, mais {total[l['Formation']]} dans places-2026.csv")
+        erreurs.append(f"faits.csv, ligne {i} : {l['Valeur']} places, mais {total[l['Formation']]} dans places.csv")
 
 for i, l in lire('coefficients.csv'):
     n = nombre(l['Coefficient'])
@@ -139,18 +136,45 @@ for i, l in lire('coefficients.csv'):
 
 for i, l in lire('bts-oriental.csv'):
     q = [int(l[c]) for c in l if c and c.startswith('Part des')]
-    if sum(q) != 100 or any(c not in series for c in l['Séries admises en 2026'].split(', ')):
+    if sum(q) != 100 or any(c not in series for c in l['Séries admises'].split(', ')):
         erreurs.append(f'bts-oriental.csv, ligne {i} : parts ou série à corriger')
 for nom in ('ispits-oriental.csv', 'cpge-oriental.csv'):
     lire(nom)
 
-for i, l in lire('passerelles.csv'):
-    if l['Formation'] not in formations or l['Source'] not in sources or not l['Page de la source'] or not re.fullmatch(r'\d*', l['Places en 2026']) or l['Statut'] not in STATUTS[l['Preuve']]:
-        erreurs.append(f'passerelles.csv, ligne {i} : formation, source, page, places ou statut à corriger')
+# Pièces à fournir
+MOMENTS = {'Pour se porter candidat', "Le jour de l'épreuve", "Pour s'inscrire, si admis"}
+for i, l in lire('pieces.csv'):
+    s = sources.get(l['Source'])
+    if l['Formation'] not in formations | AIDES or l['Moment'] not in MOMENTS or not l['Pièce'] or not re.search('[\u0600-\u06ff]', l['Pièce en arabe']):
+        erreurs.append(f'pieces.csv, ligne {i} : formation, moment, pièce ou version arabe à corriger')
+    elif not s or s['Année'] != l['Année'] or not re.fullmatch(r'\d+(, \d+)*', l['Page de la source']):
+        erreurs.append(f'pieces.csv, ligne {i} : source, année ou page à corriger')
+
+# Licence d'éducation : les places par filière redonnent le total de chaque ville
+par = defaultdict(int)
+for i, l in lire('licence-education-places.csv'):
+    par[l['Ville'], l["Type d'établissement"].replace('Faculté', 'faculté')] += int(l['Places'] or 0)
+for i, l in lire('places.csv'):
+    if l['Formation'] == 'licence-education' and not l['Ville ou filière'].startswith('TOTAL'):
+        k = tuple(l['Ville ou filière'].split(', ', 1))
+        if par.get(k) != int(l['Places en première année']):
+            erreurs.append(f"licence-education-places.csv : {k} donne {par.get(k)}, le total de la note est {l['Places en première année']}")
+
+for nom, n in (('ofppt-oriental.csv', 'Page du guide'), ('prive-reconnu.csv', 'Page du guide'), ('prive-universites-autorisees.csv', 'Page du guide'), ('prive-ecoles-autorisees.csv', 'Page du guide')):
+    for i, l in lire(nom):
+        if not re.match(r'\d+', l[n]):
+            erreurs.append(f'{nom}, ligne {i} : page du guide manquante')
+
+# Règle du commanditaire (2026-12-26) : seulement l'entrée après le bac, aucun concours ouvert par un DEUG ou un autre diplôme obtenu après le bac
+INTERDIT = re.compile(r'\b(DEUG|DEUP|DEUST)\b|bac ?\+ ?[2-9]|باك ?\+|passerelle|titulaires? d.un(e)? (DUT|BTS|DTS|licence)|(troisième|quatrième) année', re.I)
+for nom in ('faits.csv', 'pieces.csv', 'places.csv', 'coefficients.csv', 'formations.csv', 'traductions.csv', 'bts-oriental.csv', 'cpge-oriental.csv', 'licence-education-places.csv'):
+    for i, l in lire(nom):
+        if any(INTERDIT.search(v) for c, v in l.items() if c != 'Remarque' and not c.startswith('Le guide')):
+            erreurs.append(f"{nom}, ligne {i} : entrée par un DEUG ou un diplôme après le bac. La plateforme ne traite que l'entrée après le bac")
 
 for i, l in lire('calendrier-bac.csv'):
     d, f = date(l['Début']), date(l['Fin'])
-    if not d or not f or d > f or str(d.year) != l['Année'] or l['Statut'] not in STATUTS.get(l['Preuve'], ()):
+    if not d or not f or d > f or str(d.year) != l['Année'] or not l['Événement'] or l['Statut'] not in STATUTS.get(l['Preuve'], ()):
         erreurs.append(f'calendrier-bac.csv, ligne {i} : dates ou statut à corriger')
 # « Avant / après les résultats » écrit dans une précision doit être vrai
 res = {(l['Année'], 'rattrapage' in l['Événement']): l['Début'] for _, l in lire('calendrier-bac.csv') if l['Événement'].startswith('Résultats')}
@@ -167,6 +191,22 @@ if sorted(pages) != list(range(1, 119)):
 for f in formations:
     if not any(l['Formation'] == f and l['Champ'] == 'séries' for _, l in faits):
         erreurs.append(f'faits.csv : aucune ligne « séries » pour {f}')
+
+try:
+    AN, PROCH, RECHERCHE = reglages()
+except FichierAbime as e:
+    dire_et_sortir(e)
+officielles = {l['Formation'] for _, l in lire('faits.csv') if l['Champ'] == 'clôture' and l['Valeur'].startswith(AN + '-') and l['Preuve'] == '1'}
+if len(officielles) < 15:
+    erreurs.append(f"reglages.csv : seulement {len(officielles)} clôtures officielles de {AN}. Garder l'année précédente comme « année des notes » tant que les notes de {AN} ne sont pas lues")
+for nom, col in (('traductions.csv', 'العربية'), ('formations.csv', 'Nom arabe'), ('series.csv', 'Nom arabe'), ('domaines.csv', 'العربية'), ('bts-oriental.csv', 'Nom arabe')):
+    for i, l in lire(nom):
+        if not re.search('[\u0600-\u06ff]', l[col]) and re.search('[A-Za-zÀ-ÿ]{3}', l.get('Nom français') or l.get('Français (tel que dans les données)') or 'texte'):
+            erreurs.append(f"{nom}, ligne {i} : version arabe absente ou abîmée")
+if (datetime.date.today() - date(RECHERCHE)).days > 30:
+    avis.append(f'Dernière recherche de notes nouvelles : {RECHERCHE}. Elle a plus de 30 jours')
+if datetime.date.today() >= datetime.date(int(PROCH), 10, 1):
+    avis.append(f"reglages.csv : l'année préparée est encore {PROCH}. En octobre, passer à l'année suivante")
 
 # Une source de l'an passé : l'élève doit le voir
 if (an := max(int(s['Année']) for s in sources.values())) < datetime.date.today().year:

@@ -1,21 +1,20 @@
 # orientation-bac
 
-Travail en cours pour aider les bacheliers marocains à choisir leur voie. **Ce dépôt n'est pas officiel** et ne remplace aucune annonce d'un ministère ou d'un établissement.
+Travail en cours pour aider les bacheliers marocains à choisir leur voie. **Ce dépôt n'est pas officiel** et ne remplace aucune annonce d'un ministère ou d'un établissement. Il traite seulement l'entrée après le bac.
 
-- `DECOUVERTE.md` : rapport de l'étape 1.
-- `VISION.md` : rapport de l'étape 2.
 - `site/index.html` : le site, en un seul fichier, à ouvrir dans un navigateur. Il n'est pas en ligne.
-- `site/src/` : textes, style et programme du site. Ne pas modifier `site/index.html` à la main.
-- `essais/` : quatre idées essayées puis abandonnées.
+- `MISE-A-JOUR.md` : comment changer les données chaque année, sans programmer.
+- `DECOUVERTE.md`, `VISION.md`, `CONSTRUCTION.md` : rapports des étapes 1, 2 et 3.
+- `JOURNAL.md` : avancement et décisions. `EXCELLENCE.md` : critères de réussite.
 - `donnees/` : données en CSV (séparateur `;`, à ouvrir avec un tableur), avec la source, la page, l'année et le statut des faits.
-- `outils/verifier.py` : contrôle automatique des données (`python3 outils/verifier.py`).
-- `outils/construire.py` : refait le site à partir des données (`python3 outils/construire.py`).
-- `outils/essayer.js` : 28 contrôles du site (`node outils/essayer.js`).
-- `JOURNAL.md` : avancement et décisions.
+- `site/src/` : textes, style et programme du site. Ne pas modifier `site/index.html` à la main.
+- `outils/mettre-a-jour.py` : une seule commande pour contrôler les données (`verifier.py`), refaire le site (`construire.py`) et l'essayer (`essayer.js`, 36 contrôles).
+- `.github/workflows/controler.yml` : le même contrôle, lancé par GitHub à chaque modification. Il donne le site à télécharger et ne met rien en ligne.
+- `essais/` : quatre idées essayées puis abandonnées.
 
-## Mettre à jour une date
-1. Ouvrir `donnees/faits.csv` avec un tableur, corriger la ligne, sa source, sa page et son année.
-2. Lancer `verifier.py`, puis `construire.py`, puis `essayer.js`. Un texte nouveau sans version arabe arrête la construction : l'ajouter dans `donnees/traductions.csv`.
+```bash
+python3 outils/mettre-a-jour.py
+```
 
 Police : IBM Plex Sans Arabic, licence OFL (`site/src/police/OFL.txt`). Les dessins sont originaux.
 
