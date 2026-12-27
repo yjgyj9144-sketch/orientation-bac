@@ -9,7 +9,7 @@
 <meta name="robots" content="noindex">
 <style>
 *{box-sizing:border-box}
-html{font:16px/1.5 Arial,Helvetica,sans-serif;color:#222;background:#fff;-webkit-text-size-adjust:100%}
+html{font:16px/1.55 Roboto,"Segoe UI",Arial,Helvetica,sans-serif;color:#222;background:#fff;-webkit-text-size-adjust:100%}
 html[lang=ar]{font-family:"Segoe UI",Tahoma,"Noto Sans Arabic","Noto Naskh Arabic",Arial,sans-serif;font-size:18px;line-height:1.7}
 html.fige{overflow:hidden}
 body{margin:0}
@@ -30,21 +30,36 @@ small{font-size:.875rem}
 .gris,small{color:#555}
 .oui{color:#17692c}.pas{color:#9a3412}
 
-#tete{background:#143f6b;color:#fff}
-#tete .in{display:flex;align-items:center;gap:8px 28px;flex-wrap:wrap}
-.in,main{max-width:1180px;margin:0 auto;padding:0 20px}
-main{padding-top:26px;padding-bottom:48px;min-height:60vh}
-#tete a{color:#fff;text-decoration:none}
-.logo{font-size:1.2rem;font-weight:700;padding:14px 0}
-.men{display:flex;gap:26px;margin-inline-start:auto}
-.men a{padding:15px 0 11px;border-bottom:4px solid transparent}
-.men a:hover,.men [aria-current]{border-color:#fff}
-#tete .tous{display:flex;align-items:center;gap:9px;align-self:center;background:#ffe98a;color:#143f6b;font-weight:700;padding:8px 14px;border:2px solid #ffe98a}.tous path{fill:currentColor}
-#tete .tous:hover,#tete .tous[aria-current]{background:#fff;border-color:#fff}
-#langue{background:none;border:0;color:#fff;text-decoration:underline;padding:12px 0}
-#tete :focus-visible{outline-color:#ffc24d}
+html{scroll-padding-top:70px}
+:root{--m:#0a2850;--o:#c4470e}
+.in{max-width:1180px;margin:0 auto;padding-inline:20px}
+main{display:block;min-height:60vh}.corps{padding-top:26px;padding-bottom:48px}
+.haut{background:#fff}.haut .in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.logo{color:var(--m);text-decoration:none}.logo b{display:block;font-size:1.6rem;line-height:1.2}.logo span{color:#46607a;font-size:.93rem}
+#langue{background:#fff;border:2px solid var(--m);color:var(--m);font-weight:700;padding:8px 16px}#langue:hover{background:var(--m);color:#fff}
+#barre{position:sticky;top:0;z-index:5;background:var(--m);color:#fff}#barre .in{display:flex;align-items:center;gap:30px}
+#barre :focus-visible{outline-color:#ffc24d}
+.tous{display:flex;align-items:center;gap:10px;background:var(--o);color:#fff;font-weight:700;text-decoration:none;padding:15px 20px}.tous path{fill:currentColor}.tous:hover,.tous[aria-current]{background:#fff;color:var(--m)}
+.men{display:flex;gap:30px;margin-inline-start:auto}.men a{color:#fff;text-decoration:none;text-transform:uppercase;font-size:.9rem;font-weight:700;padding:17px 0 13px;border-bottom:4px solid transparent}
+.men a:hover,.men [aria-current]{color:#ffab73;border-color:#ffab73}
+#ouvreur{display:none}
 .vieux{background:#fff3d6;color:#222;margin:0;padding:10px 20px;text-align:center}
-#pied{background:#eef1f4;font-size:.93rem}#pied .in{padding:20px}#pied p{margin:0 0 4px}
+#pied{background:var(--m);color:#fff}#pied .in{display:grid;grid-template-columns:1.2fr 1fr 1.2fr;gap:40px;padding-block:36px}#pied h2{margin:0 0 14px;font-size:1.16rem}#pied h2::after,.tit::after{content:"";display:block;width:56px;height:3px;background:#ffab73;margin-top:9px}#pied a{color:#fff}#pied li{padding:4px 0}#pied p{margin:0 0 10px;color:#dfe8f2}
+.tit{color:var(--m);font-size:1.5rem}.tit::after{background:var(--o)}
+
+/* accueil */
+.vues{position:relative;background:var(--m)}.vues ul{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.vues ul::-webkit-scrollbar{display:none}
+.vues li{position:relative;flex:none;width:100%;height:420px;scroll-snap-align:start;background:var(--m);overflow:hidden}
+.vues img,.chiffres img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.vues li::after{content:"";position:absolute;inset:0;background:rgba(6,22,46,.62)}
+.vues .in{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-inline:80px}
+.vues h1,.vues h2{color:#fff;font-size:2.9rem;line-height:1.2;margin:0 0 12px}.vues p{color:#fff;font-size:1.25rem;margin:0 0 24px}.vues .bt{padding:14px 28px;font-size:1.06rem}
+.vues button{position:absolute;z-index:2;top:50%;width:50px;height:50px;margin-top:-25px;background:rgba(6,22,46,.75);color:#fff;border:0}.vues button:hover{background:var(--o)}
+.vues button::before{content:"";position:absolute;inset:0;margin:auto;width:12px;height:12px;border:solid #fff;border-width:3px 0 0 3px;transform:translateX(3px) rotate(-45deg)}
+.vues [data-v="-1"]{inset-inline-start:16px}.vues [data-v="1"]{inset-inline-end:16px}.vues [data-v="1"]::before,[dir=rtl] .vues [data-v="-1"]::before{transform:translateX(-3px) rotate(135deg)}[dir=rtl] .vues [data-v="1"]::before{transform:translateX(3px) rotate(-45deg)}
+.alerte{border-bottom:1px solid #d5dde5;margin-bottom:28px}.alerte .bt{align-self:center;margin-inline-start:auto;flex:none}.alerte .in{display:flex;gap:20px;align-items:stretch}.alerte .in>div{padding-block:14px}.alerte svg{flex:none;box-sizing:content-box;padding:0 22px;height:auto;background:var(--o)}.alerte path{fill:#fff}
+.alerte h2{margin:0 0 4px;font-size:1.06rem;color:var(--m)}.alerte ul{display:flex;flex-wrap:wrap;gap:4px 0}.alerte li{padding-inline-end:28px}.alerte a{font-weight:700}.alerte .date{font-size:1rem}
+.chiffres{position:relative;background:var(--m);margin-block:0 8px;overflow:hidden}.chiffres::before{content:"";position:absolute;inset:0;z-index:1;background:rgba(8,32,66,.86)}
+.chiffres ul{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding-block:52px}.chiffres a{display:block;color:#fff;text-decoration:none;text-align:center;font-size:1.1rem}.chiffres b{display:block;font-size:3.4rem;line-height:1.1;font-weight:400}.chiffres b::after{content:"";display:block;width:70px;height:3px;background:#ffab73;margin:8px auto 10px}.chiffres a:hover span{text-decoration:underline}
 
 .outils{display:flex;gap:18px;align-items:flex-end;margin-bottom:24px}
 .champ{display:block}.champ>span{display:block;margin-bottom:4px;font-size:.93rem}
@@ -60,7 +75,7 @@ main{padding-top:26px;padding-bottom:48px;min-height:60vh}
 .doms a:hover b{text-decoration:underline}
 
 .fil{font-size:.93rem;margin-bottom:14px}
-h1{color:#143f6b}h1 b{color:#143f6b}.bande h1{color:#fff}
+h1{color:var(--m)}h1 b{color:var(--m)}.bande h1{color:#fff}
 .tetiere{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:end;margin-bottom:26px}
 .tetiere .champ{max-width:360px}
 .tetiere>div{padding-bottom:2px}
@@ -118,8 +133,8 @@ p.gris{margin-top:10px;font-size:.93rem}
 .compare td small,.compare td strong{display:block}
 .fiche.deux button{grid-template-columns:240px 1fr 90px}
 .actes{margin:18px 0 0;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
-.bt{background:#0a55a3;color:#fff;border:0;border-radius:0;padding:12px 20px;font-weight:700}
-.bt:hover{background:#06386c}
+.bt{background:var(--o);color:#fff;border:0;border-radius:0;padding:12px 20px;font-weight:700}
+.bt:hover{background:#9c360a}
 .lien{background:none;border:0;padding:8px 0;text-decoration:underline}
 .cote button{display:block;width:100%;background:none;border:0;padding:0}
 .carte{width:100%;height:auto}
@@ -132,8 +147,24 @@ p.gris{margin-top:10px;font-size:.93rem}
 .relief .vise circle:not(.zone){fill:#ffb400;stroke:#222}.relief text.vise{font-size:18px;stroke-width:6px}.relief a{cursor:pointer}.relief ellipse{fill:#000;fill-opacity:.28}.relief line{stroke:#7a1026;stroke-width:2.2;stroke-linecap:round}.relief text{font-weight:700;pointer-events:none}
 .c3a{text-align:center;margin:4px 0 10px;color:#46607a;font-size:.93rem}
 
-.villesP{display:grid;grid-template-columns:minmax(0,460px) 1fr;gap:40px;align-items:start}
-.noms{columns:4 210px;column-gap:28px}.villesP .noms{columns:3 170px}
+.atlas{background:var(--m);color:#fff;margin-top:48px;padding-block:8px 40px}.atlas .tit{color:#fff}.atlas .tit::after{background:#ffab73}
+.at3[data-c=""],.atd [data-c=""]{--d:#c4122f;--t:#fff}
+.at3{display:grid;grid-template-columns:220px minmax(0,1fr) 330px;gap:34px;align-items:start;margin-top:22px}
+.atd .champ{display:none}.atd button{width:100%;text-align:start;border:0;padding:9px 14px;margin-bottom:4px;background:var(--d);color:#fff;font-weight:700;font-size:1rem}.atd button:hover{text-decoration:underline}.atd [aria-pressed=true]{background:#fff;color:var(--d);box-shadow:inset 0 0 0 3px var(--d)}
+.at3 .relief path.so{fill:#f2f7fc;stroke:#8fb0d6}.at3 .relief path.mu{fill:#8fb0d6;stroke:#8fb0d6}.at3 .carte circle:not(.zone){fill:var(--d)}.at3 .relief line{stroke:var(--d)}.at3 .relief .vise circle:not(.zone){fill:#ffb400}
+.relief g[data-i]{transition:opacity .4s}.relief .rien{opacity:0}
+.atlas .relief text{fill:#fff;stroke:var(--m);stroke-width:4.5px}.atlas .c3a,.atlas small{color:#dfe8f2}
+.atv h3{margin:0 0 10px;font-size:1.3rem;padding-bottom:8px;border-bottom:3px solid #ffab73}.atv h3:focus{outline:0}.atv h3 small{font-weight:400;margin-inline-start:6px}
+.atn{columns:2;column-gap:20px}.atn button{display:flex;justify-content:space-between;gap:8px;width:100%;padding:4px 0;border:0;background:none;text-align:start;color:#0a55a3;text-decoration:underline}.atn button:hover{text-decoration-thickness:2px}.atlas .atn button{color:#fff}
+.atl{margin-bottom:16px}.atl a{display:block;background:#fff;color:#222;text-decoration:none;padding:9px 12px;margin-bottom:5px;border-inline-start:7px solid var(--d)}.atl b{color:var(--d)}.atl a:hover span{text-decoration:underline}.corps .atl a{border:1px solid #cfd5da;border-inline-start:7px solid var(--d)}
+.rech{background:var(--m);color:#fff}.rech .outils{margin:0 auto;padding-block:18px 22px}.rech select,.rech input{color:#222;border-color:#fff}
+
+/* dates d'inscription */
+.cal{--col:minmax(0,1.15fr) 250px minmax(0,1.5fr)}.cam{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);position:sticky;top:54px;z-index:2;background:#fff;border-bottom:3px solid var(--m);padding-block:8px}
+.cam{grid-template-columns:var(--col)}.cam span{grid-column:1/3}.cam ol{display:grid;grid-template-columns:repeat(var(--nb),1fr)}.cam li{font-size:.86rem;font-weight:700;color:var(--m);overflow:hidden;padding-inline-start:4px}
+.cal1>li{display:grid;grid-template-columns:var(--col);border-bottom:1px solid #d5dde5}.cal1 a{color:#222;text-decoration:none;padding:9px 14px 9px 0;padding-inline:0 14px}.cal1 a b{color:var(--d)}.cal1 a:hover span{text-decoration:underline}.cal1 p{margin:0;padding:8px 0}.cal1 .date{font-size:1rem}.cal1 small{display:block;color:#46607a}
+.axe{position:relative;min-height:38px;background:repeating-linear-gradient(to right,#d5dde5 0 1px,transparent 1px calc(100%/var(--nb)))}[dir=rtl] .axe{background:repeating-linear-gradient(to left,#d5dde5 0 1px,transparent 1px calc(100%/var(--nb)))}.axe i{position:absolute;top:50%;height:16px;margin-top:-8px;min-width:7px;background:var(--d)}.cal1 li:hover .axe{background-color:var(--t)}
+.noms{columns:4 210px;column-gap:28px}
 .noms.longs{columns:2 340px}.noms li{padding:5px 0;break-inside:avoid}
 .texte{max-width:46em}.texte ul{list-style:disc;padding-inline-start:20px}
 .defile{position:relative;overflow-x:auto}.compare thead th{background:var(--d);border-color:var(--d)}.compare thead a{color:#fff;font-size:1.2rem}.compare thead .lien{color:#fff}.compare tbody th{color:#46607a}.compare{border-collapse:collapse;min-width:100%}
@@ -167,17 +198,22 @@ details{border-bottom:1px solid #cfd5da}summary{padding:12px 0;cursor:pointer;fo
 .coef li{display:flex;gap:14px;padding:4px 0}.lp li{display:flex;justify-content:space-between;gap:14px;border-bottom:1px solid #cfd5da;padding:9px 0}
 #papier{display:none}
 
-@media(max-width:1000px){.men{gap:16px}.blocs.trois{columns:2}}
-@media(max-width:900px){.doms{grid-template-columns:repeat(3,1fr)}.page,.villesP,.tetiere{grid-template-columns:1fr;gap:20px}.tetiere img{order:-1;max-height:180px}.bande{gap:0}.cote{max-width:360px}}
+@media(max-width:1000px){.men{gap:16px}#barre .in{gap:14px}.men a{font-size:.84rem}.tous{padding-inline:14px}.blocs.trois{columns:2}}
+@media(max-width:900px){.doms{grid-template-columns:repeat(3,1fr)}.page,.at3,.tetiere{grid-template-columns:1fr;gap:20px}.atd .champ{display:block}.atd ul{display:none}.at3 .c3{max-width:520px;margin-inline:auto}.tetiere img{order:-1;max-height:180px}.bande{gap:0}.cote{max-width:360px}
+#barre .in{flex-wrap:wrap;gap:0;padding-inline:0}.tous{flex:1;justify-content:center;padding:13px 10px}#ouvreur{display:block;flex:none;min-width:110px;background:none;border:0;color:#fff;font-weight:700;padding:13px 16px}#ouvreur::after{content:"";display:inline-block;width:8px;height:8px;border:solid currentColor;border-width:0 3px 3px 0;margin-inline-start:10px;transform:translateY(-3px) rotate(45deg)}#ouvreur[aria-expanded=true]::after{transform:translateY(2px) rotate(-135deg)}
+.men{display:none;width:100%;margin:0}.men.ouvert{display:block}.men a{display:block;padding:13px 16px;border:0;border-top:1px solid #35507a;text-transform:none;font-size:1rem}}
 @media(max-width:680px){
-h1{font-size:1.4rem}.in,main{padding-inline:14px}main{padding-top:18px}
-#tete .in{gap:0 12px}.logo{flex:1;padding:10px 0;font-size:1.1rem}.men{order:3;width:100%;margin:0;justify-content:space-between;gap:0 8px;flex-wrap:wrap}#tete .tous{order:9;width:100%;justify-content:center;padding:9px;margin-block:8px 10px}.blocs,.blocs.trois{columns:1}summary .val{float:none;display:block}.men a{padding:8px 0 7px}
+h1{font-size:1.4rem}.in{padding-inline:14px}.corps{padding-top:18px}
+.haut .in{padding-block:9px}.logo b{font-size:1.25rem}.logo span{font-size:.8rem;line-height:1.3;display:block}#langue{padding:6px 12px}
+.vues li{height:330px}.vues .in{padding-inline:58px}.vues h1,.vues h2{font-size:1.8rem}.vues p{font-size:1.06rem;margin-bottom:18px}.vues button{width:42px;height:42px;margin-top:-21px}.vues [data-v="-1"]{inset-inline-start:6px}.vues [data-v="1"]{inset-inline-end:6px}
+.alerte .in{align-items:stretch;gap:14px;padding-inline-start:0}.alerte svg{padding:0 12px;height:auto;width:28px}.alerte .in>div{padding-block:10px}.alerte ul{display:block}.alerte li{padding:2px 0}.alerte .in{flex-wrap:wrap}.alerte .in>div{flex:1;min-width:0}.alerte .bt{margin:0 14px 14px;flex:1 0 80%;text-align:center}
+.chiffres ul{grid-template-columns:1fr 1fr;padding-block:32px}.chiffres b{font-size:2.5rem}#pied .in{grid-template-columns:1fr;gap:24px}.blocs,.blocs.trois{columns:1}summary .val{float:none;display:block}
 .outils{flex-direction:column;align-items:stretch;gap:12px}.outils .champ:not(.large){width:auto}
-.doms{grid-template-columns:1fr 1fr;gap:18px 12px}.doms b{font-size:1rem;padding:9px 10px 2px}.doms span{padding:0 10px 10px}
+.doms{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px 12px}.doms b{font-size:1rem;padding:9px 10px 2px}.doms span{padding:0 10px 10px}
 .ecoles .th{display:none}.ecoles ul{border-top:3px solid var(--d)}.ecoles a{display:block;padding:12px 0}.ecoles a>span{display:inline}.ecoles .qui{display:block!important}.ecoles .di{display:none!important}.ecoles .du::before{content:" – "}.ecoles .se{display:block!important}.ecoles i{display:inline}.ecoles .se:not(:has(i)){display:none!important}
 .fiche button,.fiche li>div,.fiche.deux button{grid-template-columns:104px 1fr;gap:2px 12px}.fiche .l{grid-column:2;justify-self:start;margin-top:6px}
 dialog{width:100vw;height:100%;max-height:100%;margin:0}.duo,dl>div{grid-template-columns:1fr;gap:4px}.route>li{grid-template-columns:1fr}.qd{padding:12px 14px}.qd h2{margin:0 0 2px}.qd h2 span{font-size:1.7rem}.route>li:not(:last-child) .qd::after{display:none}.quoi{padding:4px 14px 14px}.quoi dl>div{grid-template-columns:1fr;gap:1px}.bande>div{padding:18px 16px}.bande h1{font-size:1.35rem}.bande h1 b{font-size:2.1rem}.ruban li{grid-template-columns:1fr}.ruban small{grid-column:1}.calc div{flex-wrap:wrap}
-.noms,.villesP .noms{columns:2}.noms.longs{columns:1}
+.noms{columns:2}.cam{display:block;padding-block:6px;top:50px}.cam span{display:none}.cam li{font-size:.66rem;padding-inline-start:2px}.cal1>li{display:block;padding:10px 0}.cal1 a{display:block;padding:0}.cal1 p{padding:3px 0 6px}.axe{min-height:20px}.axe i{height:12px;margin-top:-6px}.doms li,.doms a{min-width:0}.doms b{overflow-wrap:anywhere;hyphens:auto}.noms.longs{columns:1}
 .tab th,.tab td{padding:7px 6px;overflow-wrap:anywhere}.tab td,.tab thead th{white-space:nowrap}.tab tbody th{font-weight:400}
 h1,h2,.ecoles a,.fiche .v,.fiche .c{overflow-wrap:anywhere}
 }
@@ -188,6 +224,7 @@ h1,h2,.ecoles a,.fiche .v,.fiche .c{overflow-wrap:anywhere}
 <body>
 <a class="saut" href="#/"></a>
 <header id="tete"></header>
+<div id="barre"></div>
 <main id="contenu" tabindex="-1"></main>
 <footer id="pied"></footer>
 <dialog id="fen" aria-labelledby="tf"></dialog>
@@ -205,7 +242,7 @@ const T = {
   ecole: ['École', 'المدرسة'], pasEnc: ['Dernière session. Dates de {0} : pas encore connues', 'آخر دورة. تواريخ {0}: غير معروفة بعد'], seuilsN: ['Seuils approximatifs.', 'عتبات تقريبية.'], fSeuil: ['Seuil', 'العتبة'], etAutres: ['et {0} autres', 'و{0} أخرى'], orientC: ['pour un élève de l’Oriental', 'لتلميذ من جهة الشرق'], inscr: ['Inscription', 'التسجيل'], cliquez: ['Cliquez sur une école pour voir ses informations.', 'انقر على مدرسة لترى معلوماتها.'], compare: ['Comparer mes écoles', 'مقارنة مدارسي'], retirer: ['Retirer', 'حذف'], photosS: ['Les photos illustrent les domaines. Elles ne montrent pas les écoles.', 'الصور توضح المجالات فقط، ولا تظهر المدارس.'],
   vCarte: ['Voir la carte', 'عرض الخريطة'], vPlus: ['Voir le détail', 'عرض التفاصيل'], vSpe: ['Voir les spécialités', 'عرض التخصصات'], vBac: ['Voir les conditions', 'عرض الشروط'], vSeuils: ['Voir les seuils', 'عرض العتبات'], vCalc: ['Calculer ma moyenne', 'حساب معدلي'], vIns: ['Dates et papiers', 'التواريخ والوثائق'],
   accueil: ['Accueil', 'الرئيسية'], resultats: ['Résultats', 'النتائج'], rien: ['Aucune école trouvée. Essayez un autre mot.', 'لا توجد نتيجة. جرب كلمة أخرى.'],
-  parVille: ['Les écoles par ville', 'المدارس حسب المدينة'], parVilleS: ['Cliquez sur une ville.', 'انقر على مدينة.'], villeH: ['Étudier à {0}', 'الدراسة في {0}'], villeS: ['Écoles de ce site présentes dans cette ville. Il peut en exister d’autres.', 'مدارس هذا الموقع الموجودة في هذه المدينة. قد توجد مدارس أخرى.'],
+  parVille: ['Les écoles par ville', 'المدارس حسب المدينة'], villeH: ['Étudier à {0}', 'الدراسة في {0}'], villeS: ['Écoles de ce site présentes dans cette ville. Il peut en exister d’autres.', 'مدارس هذا الموقع الموجودة في هذه المدينة. قد توجد مدارس أخرى.'],
   ok: ['Votre bac est accepté', 'شعبتك مقبولة'], okSp: ['Votre bac est accepté dans certaines spécialités', 'شعبتك مقبولة في بعض التخصصات'], non: ['Votre bac n’est pas cité', 'شعبتك غير مذكورة'], sansB: ['Possible sans le bac', 'ممكن بدون بكالوريا'],
   fCarte: ['Lieu', 'المكان'], fEtudes: ['Les études', 'الدراسة'], fBac: ['Conditions', 'الشروط'], fSeuils: ['Derniers seuils', 'آخر العتبات'], fSpe: ['Spécialités', 'التخصصات'], fSel: ['Sélection', 'الانتقاء'], fIns: ['S’inscrire', 'التسجيل'], fSrc: ['Sources', 'المصادر'],
   ouvrir: ['Ouvrir', 'فتح'], fermer: ['Fermer', 'إغلاق'], suivant: ['Suivant : {0}', 'التالي: {0}'], autres: ['Dans le même domaine', 'في المجال نفسه'], imprimer: ['Imprimer la fiche', 'طباعة البطاقة'],
@@ -219,6 +256,11 @@ const T = {
   dIns: ['Inscription au concours', 'الترشيح'], dPre: ['Liste des présélectionnés', 'لائحة المنتقين'], dConv: ['Convocation', 'الاستدعاء'], dConf: ['Confirmation', 'تأكيد الترشيح'], dEcr: ['Épreuve écrite', 'الاختبار الكتابي'], dOral: ['Oral', 'الاختبار الشفوي'], dRes: ['Résultats', 'النتائج'], dInsD: ['Dépôt du dossier à l’école', 'إيداع الملف بالمدرسة'], dAme: ['Dernier jour pour améliorer son choix', 'آخر أجل لتحسين الاختيار'], dAtt: ['Fin de la liste d’attente', 'نهاية لائحة الانتظار'], dPap: ['Dernier jour du dossier papier', 'آخر أجل للملف الورقي'], dOuv: ['Ouverture des inscriptions', 'انطلاق التسجيل'], dClo: ['Dernier jour pour s’inscrire', 'آخر أجل للتسجيل'],
   nTous: ['Toutes les écoles', 'كل المدارس'], tousS: ['{0} écoles sur ce site. Cliquez sur une école pour voir ses détails.', '{0} مدرسة في هذا الموقع. اضغط على مدرسة لترى تفاصيلها.'], cherL: ['Chercher dans la liste', 'ابحث في اللائحة'],
   c3: ['Faites glisser la carte pour la tourner.', 'اسحب الخريطة لتدويرها.'], c3h: ['Plus l’épingle est haute, plus la ville a d’écoles.', 'كلما كان الدبوس أعلى، كان عدد المدارس في المدينة أكبر.'],
+  nDat: ['Dates', 'التواريخ'], datesT: ['Quand s’inscrire ?', 'متى أسجل؟'], datesV: ['Voir toutes les dates d’inscription', 'عرض كل تواريخ التسجيل'], sansD: ['Dates pas trouvées dans nos sources', 'تواريخ لم نجدها في مصادرنا'],
+  atS: ['Choisissez un domaine : la carte garde seulement les villes qui ont ces écoles.', 'اختر مجالا: تحتفظ الخريطة فقط بالمدن التي توجد فيها مدارسه.'], tousDo: ['Tous les domaines', 'كل المجالات'], retV: ['Toutes les villes', 'كل المدن'], heroP: ['Les écoles, les conditions, les dates.', 'المدارس والشروط والتواريخ.'],
+  nonOff: ['Après le bac au Maroc. Site non officiel.', 'ما بعد البكالوريا في المغرب. موقع غير رسمي.'], menu: ['Menu', 'القائمة'], h1c: ['Que faire après le bac ?', 'ماذا بعد البكالوريا؟'], choixD: ['Choisissez un domaine', 'اختر مجالا'], voirEc: ['Voir les écoles', 'عرض المدارس'],
+  vuePrec: ['Image précédente', 'الصورة السابقة'], vueSuiv: ['Image suivante', 'الصورة التالية'], alerte: ['Dernière session : ces inscriptions ont fermé avant les résultats du bac', 'آخر دورة: أغلق التسجيل هنا قبل نتائج البكالوريا'],
+  cEc: ['écoles', 'مدرسة'], cMe: ['métiers', 'مهنة'], cVi: ['villes', 'مدينة'], cPr: ['établissements privés', 'مؤسسة خاصة'], liens: ['Liens utiles', 'روابط مفيدة'], info: ['Informations', 'معلومات'],
   parc: ['Votre parcours, du bac au métier', 'مسارك من البكالوريا إلى المهنة'], e1: ['Votre bac', 'شعبتك'], e2: ['L’inscription', 'الترشيح'], e3: ['La sélection', 'الانتقاء'], e4: ['Les études', 'الدراسة'], e5: ['Le diplôme et le métier', 'الدبلوم والمهنة'], ouE: ['Où étudier', 'أين تدرس'],
   monBacQ: ['Votre bac est-il accepté ?', 'هل شعبتك مقبولة؟'], choisir: ['Choisissez votre série', 'اختر شعبتك'], vSer: ['Voir toutes les séries', 'عرض كل الشعب'], ecritLe: ['Écrit : {0}', 'الكتابي: {0}'], oralLe: ['Oral : {0}', 'الشفوي: {0}'], apI: ['après un cycle ingénieur', 'بعد سلك المهندسين'], plusD: ['Plusieurs dates', 'عدة تواريخ'], dateNC: ['Date pas trouvée', 'التاريخ غير متوفر'], vSel: ['Voir le détail de la sélection', 'عرض تفاصيل الانتقاء'],
   periode: ['Période', 'الفترة'], datesP: ['Voir toutes les dates et les papiers', 'عرض كل التواريخ والوثائق'], hSeu: ['Seuils des écoles', 'عتبات الانتقاء'], vSeuT: ['Voir les seuils de toutes les écoles', 'عرض عتبات كل المدارس'],
@@ -321,37 +363,41 @@ function carte(l, { noms: N = false, lien = false } = {}) {
 let PAPIER = false, VUE3 = false;
 const TERRE = D.carte[2].match(/-?\d+(?:\.\d+)? -?\d+(?:\.\d+)?/g).map(p => p.split(' ').map(Number));
 const SENS = Math.sign(TERRE.reduce((a, p, i) => { const q = TERRE[(i + 1) % TERRE.length]; return a + p[0] * q[1] - q[0] * p[1]; }, 0));
-function relief(l, { lien = false, fen = false, noms = true } = {}) {
+function relief(l, { at = false, fen = false, noms = true } = {}) {
   if (PAPIER) return carte(l, { noms });
   const dessin = '<svg class="carte relief" viewBox="0 0 400 350" aria-hidden="true" focusable="false"></svg>';
-  return `<div class="c3" data-l="${esc(JSON.stringify(l.map(([v, n]) => [v, lien ? n : 0])))}"${lien ? ' data-lien' : ''}>${fen ? `<button type="button" class="carteB" data-f="carte" aria-haspopup="dialog" aria-label="${t('vCarte')}">${dessin}</button>` : dessin}<p class="c3a">${t('c3')}${lien ? `<br>${t('c3h')}` : ''}</p></div>`;
+  return `<div class="c3" data-l="${esc(JSON.stringify(l.map(([v, n]) => [v, at ? n : 0])))}"${at ? ' data-at' : ''}>${fen ? `<button type="button" class="carteB" data-f="carte" aria-haspopup="dialog" aria-label="${t('vCarte')}">${dessin}</button>` : dessin}<p class="c3a">${t('c3')}${at ? `<br>${t('c3h')}` : ''}</p></div>`;
 }
 function monter(zone) {
   zone.querySelectorAll('.c3:not([data-ok])').forEach(boite => {
     boite.dataset.ok = 1;
-    const svg = boite.querySelector('.relief'), lien = 'lien' in boite.dataset, REPOS = [-10, 48], E = 24;
-    const pts = JSON.parse(boite.dataset.l).map(([v, n]) => ({ v, n, x: D.V[v][1], y: D.V[v][2], z: n ? 8 + 4 * n : 22, nom: nomV(v) }));
+    const svg = boite.querySelector('.relief'), at = 'at' in boite.dataset, REPOS = [-10, 48], E = 24;
+    const pts = JSON.parse(boite.dataset.l).map(([v, n]) => ({ v, n, x: D.V[v][1], y: D.V[v][2], z: n ? 8 + 4 * n : 22, haut: n ? 8 + 4 * n : 22, off: false, nom: nomV(v) }));
     let [lacet, pente] = REPOS, prevu = 0, ordre = '', tetes = [], vise = -1;
-    svg.innerHTML = `<path class="om"/><path class="mu"/><path class="m1"/><path class="m2"/><path class="so"/><g class="ep">${pts.map((p, i) => { const g = `<ellipse rx="4" ry="2.4"/><line/><circle class="zone" r="13"/><circle r="${pts.length > 20 ? 5 : 6.5}"/>`; return lien ? `<a href="#/ville/${encodeURIComponent(p.v)}" tabindex="-1" data-i="${i}">${g}</a>` : `<g data-i="${i}">${g}</g>`; }).join('')}</g><g class="no">${pts.map(p => `<text text-anchor="middle">${esc(p.nom)}</text>`).join('')}</g>`;
+    svg.innerHTML = `<path class="om"/><path class="mu"/><path class="m1"/><path class="m2"/><path class="so"/><g class="ep">${pts.map((p, i) => { const g = `<ellipse rx="4" ry="2.4"/><line/><circle class="zone" r="13"/><circle r="${pts.length > 20 ? 5 : 6.5}"/>`; return `<g data-i="${i}">${g}</g>`; }).join('')}</g><g class="no">${pts.map(p => `<text text-anchor="middle">${esc(p.nom)}</text>`).join('')}</g>`;
     const [om, mu, m1, m2, so] = svg.querySelectorAll('path'), ep = svg.querySelector('.ep'), no = [...svg.querySelectorAll('text')], G = pts.map((p, i) => ep.querySelector(`[data-i="${i}"]`));
     const att = (e, o) => { for (const c in o) e.setAttribute(c, o[c]); };
     const tracer = () => {
       prevu = 0; const a = lacet * Math.PI / 180, b = pente * Math.PI / 180, c = Math.cos(a), s = Math.sin(a), cb = Math.cos(b), sb = Math.sin(b);
       const brut = (x, y, z) => [(x - 200) * c - (y - 200) * s, ((x - 200) * s + (y - 200) * c) * cb - z * sb];
-      const H = TERRE.map(p => brut(p[0], p[1], E)), B = TERRE.map(p => brut(p[0], p[1], 0)), T = pts.map(p => brut(p.x, p.y, E + p.z));
-      const X = [...H, ...B, ...T].map(p => p[0]), Y = [...H, ...B, ...T.map(p => [0, p[1] - 14])].map(p => p[1]), x0 = Math.min(...X), x1 = Math.max(...X), y0 = Math.min(...Y), y1 = Math.max(...Y);
+      const H = TERRE.map(p => brut(p[0], p[1], E)), B = TERRE.map(p => brut(p[0], p[1], 0)), T = pts.map(p => brut(p.x, p.y, E + p.z)), haut = pts.map(p => brut(p.x, p.y, E + p.haut));
+      const X = [...H, ...B, ...haut].map(p => p[0]), Y = [...H, ...B, ...haut.map(p => [0, p[1] - 14])].map(p => p[1]), x0 = Math.min(...X), x1 = Math.max(...X), y0 = Math.min(...Y), y1 = Math.max(...Y);
       const k0 = Math.min(372 / (x1 - x0), 326 / (y1 - y0), 1.1), F = p => [200 + (p[0] - (x0 + x1) / 2) * k0, 173 + (p[1] - (y0 + y1) / 2) * k0], ch = p => p.map(q => q.map(z => z.toFixed(1)).join(' ')).join('L');
       const h = H.map(F), ba = B.map(F), murs = ['', '', ''];
       h.forEach((p, i) => { const j = (i + 1) % h.length, dx = h[j][0] - p[0], dy = (h[j][1] - p[1]) / cb, L = Math.hypot(dx, dy) || 1; if (dx * SENS >= 0) return; const m = 'M' + ch([p, h[j], ba[j], ba[i]]) + 'Z', lum = dy * SENS / L; murs[0] += m; if (lum < .35) murs[1] += m; if (lum < -.45) murs[2] += m; });
       om.setAttribute('d', 'M' + ch(ba.map(p => [p[0] + 5, p[1] + 9])) + 'Z'); mu.setAttribute('d', murs[0]); m1.setAttribute('d', murs[1]); m2.setAttribute('d', murs[2]); so.setAttribute('d', 'M' + ch(h) + 'Z');
-      const P = pts.map((p, i) => ({ i, pied: F(brut(p.x, p.y, E)), tete: F(T[i]) })); tetes = P.map(p => p.tete);
+      const P = pts.map((p, i) => ({ i, pied: F(brut(p.x, p.y, E)), tete: F(T[i]) }));
+      /* deux têtes ne se cachent jamais : l'épingle penche un peu, son pied reste sur la ville */
+      const V = P.filter(p => !pts[p.i].off), ec = pts.length > 20 ? 11 : 14; for (let n = 0, bou = true; n < 40 && bou; n++) { bou = false; for (let i = 1; i < V.length; i++) for (let j = 0; j < i; j++) { const p = V[i].tete, q = V[j].tete; let dx = p[0] - q[0], dy = p[1] - q[1], d = Math.hypot(dx, dy); if (d >= ec - .1) continue; if (d < .5) { dx = 1; dy = 0; d = 1; } const m = (ec - Math.min(d, ec)) / 2 / d || .5; p[0] += dx * m; p[1] += dy * m * .6; q[0] -= dx * m; q[1] -= dy * m * .6; bou = true; } }
+      tetes = P.map(p => p.tete);
       P.forEach(({ i, pied, tete }) => { const [el, li, zo, ro] = G[i].children; att(el, { cx: pied[0].toFixed(1), cy: pied[1].toFixed(1) }); att(li, { x1: pied[0].toFixed(1), y1: pied[1].toFixed(1), x2: tete[0].toFixed(1), y2: tete[1].toFixed(1) }); [zo, ro].forEach(z => att(z, { cx: tete[0].toFixed(1), cy: tete[1].toFixed(1) })); });
       const suite = [...P].sort((p, q) => p.pied[1] - q.pied[1]).map(p => p.i); if (suite.join() !== ordre) { ordre = suite.join(); suite.forEach(i => ep.appendChild(G[i])); }
       /* un nom s'affiche seulement s'il ne touche ni une épingle ni un autre nom */
-      const occ = P.map(({ tete: q }) => [q[0] - 7, q[1] - 7, q[0] + 7, q[1] + 7]);
-      [...P].sort((p, q) => (q.i === vise) - (p.i === vise) || pts[q.i].n - pts[p.i].n || p.i - q.i).forEach(({ i, tete: q }) => {
-        const L = pts[i].nom.length * (k() ? 7.8 : 8.5) + 4, w = L / 2 + 9, l = [[q[0], q[1] - 17], [q[0] - w, q[1]], [q[0] + w, q[1]], [q[0] - w + 3, q[1] - 11], [q[0] + w - 3, q[1] - 11], [q[0] - w + 3, q[1] + 12], [q[0] + w - 3, q[1] + 12]].map(z => [z, [z[0] - L / 2, z[1] - 9, z[0] + L / 2, z[1] + 9]]).find(([, r]) => r[0] > 1 && r[2] < 399 && r[1] > 0 && r[3] < 349 && (i === vise || !occ.some(o => o[0] < r[2] && o[2] > r[0] && o[1] < r[3] && o[3] > r[1])));
-        no[i].classList.toggle('vise', i === vise); if (l) { occ.push(l[1]); att(no[i], { x: l[0][0].toFixed(1), y: (l[0][1] + 5).toFixed(1), visibility: 'visible' }); } else no[i].setAttribute('visibility', 'hidden');
+      const vus = P.filter(p => !pts[p.i].off), fort = i => i === vise || (at && pts[i].v === AT.v); P.forEach(p => { if (pts[p.i].off) no[p.i].setAttribute('visibility', 'hidden'); G[p.i].classList.toggle('vise', fort(p.i)); });
+      const occ = vus.map(({ tete: q }) => [q[0] - 7, q[1] - 7, q[0] + 7, q[1] + 7]);
+      [...vus].sort((p, q) => fort(q.i) - fort(p.i) || pts[q.i].n - pts[p.i].n || p.i - q.i).forEach(({ i, tete: q }) => {
+        const L = pts[i].nom.length * (k() ? 7.8 : 8.5) + 4, w = L / 2 + 9, l = [[q[0], q[1] - 17], [q[0] - w, q[1]], [q[0] + w, q[1]], [q[0] - w + 3, q[1] - 11], [q[0] + w - 3, q[1] - 11], [q[0] - w + 3, q[1] + 12], [q[0] + w - 3, q[1] + 12]].map(z => [z, [z[0] - L / 2, z[1] - 9, z[0] + L / 2, z[1] + 9]]).find(([, r]) => r[0] > 1 && r[2] < 399 && r[1] > 0 && r[3] < 349 && (fort(i) || !occ.some(o => o[0] < r[2] && o[2] > r[0] && o[1] < r[3] && o[3] > r[1])));
+        no[i].classList.toggle('vise', fort(i)); if (l) { occ.push(l[1]); att(no[i], { x: l[0][0].toFixed(1), y: (l[0][1] + 5).toFixed(1), visibility: 'visible' }); } else no[i].setAttribute('visibility', 'hidden');
       });
     };
     const redessiner = () => { if (!prevu) prevu = requestAnimationFrame(tracer); }, borne = (z, a, b) => Math.max(a, Math.min(b, z)), aller = (l, p) => { lacet = borne(l, -75, 75); pente = borne(p, 15, 66); redessiner(); };
@@ -360,10 +406,16 @@ function monter(zone) {
     svg.addEventListener('pointerdown', e => { if (e.button) return; bouge = false; pris = [e.clientX, e.clientY, lacet, pente]; });
     svg.addEventListener('pointermove', e => { if (!pris) return; const dx = e.clientX - pris[0], dy = e.clientY - pris[1]; if (!bouge && Math.hypot(dx, dy) < 5) return; if (!bouge) { bouge = true; svg.setPointerCapture(e.pointerId); } aller(pris[2] - dx * .35, e.pointerType === 'touch' ? pris[3] : pris[3] - dy * .25); });
     /* des villes voisines se touchent : le clic et le survol prennent l'épingle la plus proche, jamais celle du dessus */
-    const proche = e => { const r = svg.getBoundingClientRect(), X = (e.clientX - r.left) * 400 / r.width, Y = (e.clientY - r.top) * 350 / r.height; let i = -1, m = 17; tetes.forEach((q, j) => { const z = Math.hypot(q[0] - X, q[1] - Y); if (z < m) { m = z; i = j; } }); return i; };
-    svg.addEventListener('pointermove', e => { if (pris || e.pointerType === 'touch') return; const i = proche(e); if (i !== vise) { if (G[vise]) G[vise].classList.remove('vise'); vise = i; if (G[i]) G[i].classList.add('vise'); redessiner(); } });
+    const proche = e => { const r = svg.getBoundingClientRect(), X = (e.clientX - r.left) * 400 / r.width, Y = (e.clientY - r.top) * 350 / r.height; let i = -1, m = 17; tetes.forEach((q, j) => { if (pts[j].off) return; const z = Math.hypot(q[0] - X, q[1] - Y); if (z < m) { m = z; i = j; } }); return i; };
+    svg.addEventListener('pointermove', e => { if (pris || e.pointerType === 'touch') return; const i = proche(e); if (i !== vise) { vise = i; redessiner(); } });
     ['pointerup', 'pointercancel'].forEach(n => svg.addEventListener(n, () => { pris = null; })); svg.addEventListener('dragstart', e => e.preventDefault());
-    boite.addEventListener('click', e => { if (bouge) { e.preventDefault(); e.stopPropagation(); bouge = false; } else if (lien && svg.contains(e.target)) { e.preventDefault(); const i = vise >= 0 ? vise : proche(e); if (i >= 0) location.hash = G[i].getAttribute('href').slice(1); } }, true);
+    boite.addEventListener('click', e => { if (bouge) { e.preventDefault(); e.stopPropagation(); bouge = false; } else if (at && svg.contains(e.target)) { const i = proche(e); if (i >= 0) atVille(pts[i].v, true); } }, true);
+    /* un domaine choisi : les épingles montent ou descendent jusqu'au nombre d'écoles de ce domaine */
+    boite.regler = () => {
+      const de = pts.map(p => p.z), vers = pts.map(p => { const n = dansAt(p.v).length; p.n = n; p.off = !n; return n ? 8 + 4 * n : 0; }), t0 = performance.now(); vise = -1; G.forEach((g, i) => g.classList.toggle('rien', pts[i].off));
+      const pas = u => { if (!svg.isConnected) return; const z = doux ? Math.max(0, Math.min(1, (u - t0) / 550)) : 1; pts.forEach((p, i) => { p.z = de[i] + (vers[i] - de[i]) * (1 - (1 - z) ** 3); }); tracer(); if (z < 1) requestAnimationFrame(pas); }; requestAnimationFrame(pas);
+    };
+    if (at) { pts.forEach(p => { p.n = dansAt(p.v).length; p.off = !p.n; p.z = p.n ? 8 + 4 * p.n : 0; }); G.forEach((g, i) => g.classList.toggle('rien', pts[i].off)); }
     tracer();
     if (doux && !VUE3 && 'IntersectionObserver' in window) { const o = new IntersectionObserver(l => { if (l.some(z => z.isIntersecting)) { o.disconnect(); VUE3 = true; glisser(38, REPOS[0], 1100); } }, { threshold: .5 }); o.observe(svg); }
   });
@@ -502,17 +554,30 @@ const VILLES = Object.keys(D.V).filter(v => dansVille(v).length);
 const choixBac = q0 => `<label class="champ"><span>${t(q0 ? 'monBacQ' : 'monBac')}</span><select id="bac"><option value="">${t(q0 ? 'choisir' : 'tousBacs')}</option>${[['gens', c => !c.startsWith('PRO-')], ['pros', c => c.startsWith('PRO-')]].map(([g, q]) => `<optgroup label="${t(g)}">${Object.keys(S).filter(q).map(c => `<option value="${c}"${c === BAC ? ' selected' : ''}>${esc(bi(S[c]))}</option>`).join('')}</optgroup>`).join('')}</select></label>`;
 const nombre = d => d.n < 10 ? compte('ecoles', d.l.filter(i => accepte(i) !== false).length) : d.n === 10 ? compte('etabs', D.PV.R.length + D.PV.U.length + D.PV.E.length) : bi(T.minhaty);
 const doms = () => `<ul class="doms">${DOMS.map((d, n) => `<li data-c="${d.c}"><a href="#/${d.r}">${photo(d.c, n < 4)}<b>${esc(bi(d.nom))}</b><span>${nombre(d)}</span></a></li>`).join('')}</ul>`;
-const villesP = () => `<div class="villesP"><div>${relief(VILLES.map(v => [v, dansVille(v).length]), { lien: true })}</div><ul class="noms">${VILLES.map(v => [nomV(v), v]).sort((a, b) => a[0].localeCompare(b[0], k() ? 'ar' : 'fr')).map(([n, v]) => `<li><a href="#/ville/${encodeURIComponent(v)}">${esc(n)}</a> (${dansVille(v).length})</li>`).join('')}</ul></div>`;
+/* les écoles sur la carte : un domaine, une ville, les écoles ; tout reste sur la même page */
+let AT = { d: -1, v: '' };
+const dansAt = v => dansVille(v).filter(i => AT.d < 0 || F[i].dom === AT.d), DAT = DOMS.slice(0, 10).filter(d => d.l.some(i => F[i].v.length));
+const atlasV = () => { if (AT.v) { const l = dansAt(AT.v); return `<h3 tabindex="-1">${esc(nomV(AT.v))} <small>${compte('ecoles', l.length)}</small></h3><ul class="atl">${l.map(i => `<li data-c="${DOMS[F[i].dom].c}"><a href="#/ecole/${i}">${sig(i) ? `<b>${enTete(i)}</b> ` : ''}<span>${esc(nom(i))}</span></a></li>`).join('')}</ul><button type="button" class="bt" data-av="">${t('retV')}</button>`; }
+  const l = VILLES.filter(v => dansAt(v).length).map(v => [nomV(v), v]).sort((a, b) => a[0].localeCompare(b[0], k() ? 'ar' : 'fr')); return `<h3 tabindex="-1">${compte('villes', l.length)}</h3><ul class="atn">${l.map(([n, v]) => `<li><button type="button" data-av="${esc(v)}">${esc(n)} <small>${dansAt(v).length}</small></button></li>`).join('')}</ul>`; };
+const atlas = () => `<div class="at3" data-c="${AT.d < 0 ? '' : DOMS[AT.d].c}"><div class="atd"><label class="champ"><span>${t('choixD')}</span><select id="atd"><option value="-1">${t('tousDo')}</option>${DAT.map(d => `<option value="${d.n}"${d.n === AT.d ? ' selected' : ''}>${esc(bi(d.nom))}</option>`).join('')}</select></label><ul>${[{ n: -1, c: '', nom: T.tousDo }, ...DAT].map(d => `<li data-c="${d.c}"><button type="button" data-ad="${d.n}" aria-pressed="${d.n === AT.d}">${esc(bi(d.nom))}</button></li>`).join('')}</ul></div><div>${relief(VILLES.map(v => [v, dansVille(v).length]), { at: true })}</div><div class="atv">${atlasV()}</div></div>`;
+const atDomaine = n => { AT.d = n; if (AT.v && !dansAt(AT.v).length) AT.v = ''; const z = document.querySelector('.at3'); z.dataset.c = n < 0 ? '' : DOMS[n].c; z.querySelectorAll('[data-ad]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.ad === n)); $('atd').value = n; z.querySelector('.atv').innerHTML = atlasV(); z.querySelector('.c3').regler(); };
+const atVille = (v, carte) => { const de = AT.v; AT.v = v; const z = document.querySelector('.at3'), p = z.querySelector('.atv'); p.innerHTML = atlasV(); z.querySelector('.c3').regler(); const h = (!v && [...p.querySelectorAll('[data-av]')].find(b => b.dataset.av === de)) || p.querySelector('h3'); h.focus({ preventScroll: true }); if (h.getBoundingClientRect().bottom > innerHeight - 60 || h.getBoundingClientRect().top < 60) h.scrollIntoView({ block: carte ? 'center' : 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); };
+/* les dates d'inscription sur une ligne de temps : une ligne par école, dans l'ordre des dates limites */
+const calendrier = () => { const L = TOUTES.flatMap(i => ruban(F[i]).filter(z => z[2] === 'dIns' || z[2] === 'dClo').map(([a, b, , e]) => ({ i, e, a: b ? a : '', b: b || a }))).sort((p, q) => p.b.slice(5) < q.b.slice(5) ? -1 : p.b.slice(5) > q.b.slice(5) ? 1 : 0), mo = L.flatMap(z => [z.a || z.b, z.b]).map(z => +z.slice(5, 7)), m0 = Math.min(...mo), nb = Math.max(...mo) - m0 + 1, MC = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'],
+  /* la barre commence le matin de l'ouverture et finit le soir de la date limite */
+  pos = (z, fin) => (+z.slice(5, 7) - m0 + (+z.slice(8) - (fin ? 0 : 1)) / new Date(+z.slice(0, 4), +z.slice(5, 7), 0).getDate()) / nb * 100, sans = TOUTES.filter(i => !L.some(z => z.i === i));
+  return `<div class="cal" style="--nb:${nb}"><div class="cam" aria-hidden="true"><span></span><ol>${Array.from({ length: nb }, (_, j) => `<li>${k() ? MOIS[m0 - 1 + j][1] : MC[m0 - 1 + j]}</li>`).join('')}</ol></div><ol class="cal1">${L.map(({ i, e, a, b }) => `<li data-c="${DOMS[F[i].dom].c}"><a href="#/ecole/${i}/ins">${sig(i) ? `<b>${enTete(i)}</b> ` : ''}<span>${esc(nom(i))}</span></a><p><b class="date">${a ? periode(a, b) : t('jusqu', jour(b))}</b>${marque(e)}${prec(e)}</p><div class="axe" aria-hidden="true"><i style="${a ? `inset-inline-start:${pos(a).toFixed(2)}%;width:${(pos(b, 1) - pos(a)).toFixed(2)}%` : `inset-inline-start:calc(${pos(b, 1).toFixed(2)}% - 7px)`}"></i></div></li>`).join('')}</ol></div>${sans.length ? `<h2>${t('sansD')}</h2><ul class="noms longs">${sans.map(i => `<li><a href="#/ecole/${i}">${esc(tit(i))}</a></li>`).join('')}</ul>` : ''}`; };
 /* « Ma liste » : les écoles gardées, côte à côte */
 const comparer = l => `<div class="defile" tabindex="0" role="region" aria-label="${t('compare')}"><table class="compare"><thead><tr><td></td>${l.map(i => `<th scope="col" data-c="${DOMS[F[i].dom].c}"><a href="#/ecole/${i}">${enTete(i) || esc(nom(i))}</a><button type="button" class="lien" data-r="${i}">${t('retirer')}<span class="vh"> ${esc(tit(i))}</span></button></th>`).join('')}</tr></thead><tbody>${['fCarte', 'duree', 'diplome', 'bacs', 'fSeuils', 'fSel', 'inscr'].map(c => `<tr><th scope="row">${t(c)}</th>${l.map(i => { const z = lignes(i).find(y => y[1] === c); return `<td>${z ? z[2] : '–'}</td>`; }).join('')}</tr>`).join('')}</tbody></table></div>`;
 
 const pages = {
-  accueil: () => [t('h1'), `<h1 tabindex="-1">${t('h1')}</h1><div class="outils"><label class="champ large"><span>${t('cher')}</span><input id="q" type="search" placeholder="${t('cherEx')}" autocomplete="off"></label>${choixBac()}</div><div id="liste">${accueilBas()}</div>`],
+  accueil: () => [t('h1'), `${vues()}<div class="rech"><div class="in outils"><label class="champ large"><span>${t('cher')}</span><input id="q" type="search" placeholder="${t('cherEx')}" autocomplete="off"></label>${choixBac()}</div></div>${alerte()}<div id="liste">${accueilBas()}</div>`, 1],
   domaine: d => [bi(d.nom), `<div data-c="${d.c}">${fil()}<div class="tetiere bande"><div><h1 tabindex="-1">${esc(bi(d.nom))}</h1>${d.n < 10 ? `<p>${t('cliquez')}</p>${choixBac()}` : ''}</div>${photo(d.c, 1)}</div>${d.n < 10 ? `${ecoles(d.l)}${metDom(d.n).length ? `<h2>${t('mDom')}</h2>${metiers(metDom(d.n))}` : ''}` : d.n === 10 ? prive(d) : aides(d)}</div>`],
   tous: () => [t('nTous'), `<h1 tabindex="-1">${t('nTous')}</h1><p class="chapo">${t('tousS', TOUTES.length)}</p><div class="outils"><label class="champ large"><span>${t('cherL')}</span><input id="qe" type="search" placeholder="${t('cherEx')}" autocomplete="off"></label></div><div class="blocs" id="tous">${tous('')}</div>`],
   metiers: () => [t('nMet'), `<h1 tabindex="-1">${t('nMet')}</h1><p class="chapo">${t('hMetS')}</p><div class="blocs trois">${DOMS.slice(0, 10).filter(d => metDom(d.n).length).map(d => bloc(d, '', metDom(d.n).map(m => `<li><a href="#/metier/${m}"><span>${esc(bi(M[m].n))}</span></a></li>`).join(''))).join('')}</div>`],
   metier: m => { const e = M[m], n = F[e.e[0]].dom; return [bi(e.n), `${fil(['#/metiers', t('nMet')])}<h1 tabindex="-1">${esc(bi(e.n))}</h1><p class="chapo">${esc(bi(e.t))}</p><h2>${t('mEc')}</h2>${ecoles(e.e)}<h2>${t('mAu')}</h2>${metiers(metDom(n).filter(z => z !== m))}`]; },
-  villes: () => [t('nVil'), `<h1 tabindex="-1">${t('nVil')}</h1><p>${t('parVilleS')}</p>${villesP()}`],
+  villes: () => [t('nVil'), `<h1 tabindex="-1">${t('nVil')}</h1><p>${t('atS')}</p>${atlas()}`],
+  dates: () => [t('datesT'), `<h1 tabindex="-1">${t('datesT')}</h1><p class="note">${t('pasEnc', PROCH)}</p>${calendrier()}`],
   ville: v => [t('villeH', nomV(v)), `${fil(['#/villes', t('nVil')])}<h1 tabindex="-1">${esc(t('villeH', nomV(v)))}</h1><p>${t('villeS')}</p><div class="outils">${choixBac()}</div>${ecoles(dansVille(v))}`],
   liste: () => [t('nLis'), `<h1 tabindex="-1">${t('nLis')}</h1>${LISTE.length ? `<p>${t('lisS')}</p>${comparer(LISTE)}` : `<p>${t('lisV')}</p><p><a class="bt" href="#/ecoles">${t('nTous')}</a></p>`}`],
   ecole: i => { const d = F[i], m = DOMS[d.dom], g = LISTE.includes(i); return [tit(i), `<div data-c="${m.c}">${fil(['#/' + m.r, bi(m.nom)])}<div class="tetiere bande"><div><h1 tabindex="-1">${sig(i) ? `<b>${enTete(i)}</b> ` : ''}${esc(nom(i))}</h1><p class="chapo">${esc(bi(d.pr))}</p><p class="actes"><button type="button" class="bt" id="garder" aria-pressed="${g}">${t(g ? 'garde' : 'garder')}</button><button type="button" class="lien" id="impr">${t('imprimer')}</button><button type="button" class="lien" data-f="src" aria-haspopup="dialog">${t('fSrc')}</button></p></div>${photo(m.c, 1)}</div>
@@ -521,7 +586,15 @@ const pages = {
   seuils: () => [t('hSeu'), `${fil()}<h1 tabindex="-1">${t('hSeu')}</h1><p>${t('seuilsS')}</p>${TOUTES.filter(i => F[i].se).map(i => { const z = seuilT(i); return `<div data-c="${DOMS[F[i].dom].c}">${plier(`<span>${sig(i) ? `<b>${enTete(i)}</b> ` : ''}${esc(nom(i))}</span>${z ? ` <span class="val"><b class="imp">${z[0]}</b> <small>(${z[1]})</small></span>` : ''}`, tabSeuils(i) + `<a href="#/ecole/${i}">${t('ouvrir')}</a>`)}</div>`; }).join('')}`],
   apropos: () => [t('apropos'), `<div class="texte"><h1 tabindex="-1">${t('apropos')}</h1>${T.ap[k()].map(p => `<p>${fin(p).replace('{0}', PROCH)}</p>`).join('')}<p>${D.relu ? t('relu', jour(D.relu, 1)) : t('reluN')}</p><h2>${t('credits')}</h2><p>${t('photosS')}</p><ul>${Object.values(D.PH).map(p => `<li>${esc(p[1 + k()])}${k() ? ': ' : '\u00a0: '}<bdi lang="en">${esc(p[3])}</bdi>, <a href="${esc(p[5])}" target="_blank" rel="noopener noreferrer"><bdi lang="en">${esc(p[4])}</bdi><span class="vh"> (${t('nouvelle')})</span></a></li>`).join('')}</ul></div>`]
 };
-const accueilBas = () => `${doms()}<h2>${t('hSeu')}</h2><p><a href="#/seuils">${t('vSeuT')}</a></p><h2>${t('parVille')}</h2><p>${t('parVilleS')}</p>${villesP()}`;
+const accueilBas = () => `<div class="in"><h2 class="tit">${t('choixD')}</h2>${doms()}</div><section class="atlas"><div class="in"><h2 class="tit">${t('parVille')}</h2><p>${t('atS')}</p>${atlas()}</div></section>${chiffres()}<div class="in"><h2 class="tit">${t('hSeu')}</h2><p>${t('seuilsS')}</p><p><a class="bt" href="#/seuils">${t('vSeuT')}</a></p></div>`;
+/* grande photo de l'accueil : on fait défiler avec le doigt ou les flèches, rien ne bouge seul */
+const vue = (c, titre, texte, h, bouton) => `<li>${photo(c, 1)}<div class="in">${titre}<p>${texte}</p><a class="bt" href="${h}">${bouton}</a></div></li>`;
+let vueI = {}; /* image demandée : deux clics rapides avancent bien de deux images */
+const vues = () => `<section class="vues"><ul tabindex="-1">${vue('g', `<h1 tabindex="-1">${t('h1c')}</h1>`, t('heroP'), '#/ecoles', t('nTous'))}${[1, 2, 8, 4, 3].map(n => DOMS[n]).map(d => vue(d.c, `<h2>${esc(bi(d.nom))}</h2>`, esc(metDom(d.n).slice(0, 4).map(m => bi(M[m].n)).join(vg())), '#/' + d.r, t('voirEc'))).join('')}</ul><button type="button" data-v="-1" aria-label="${t('vuePrec')}"></button><button type="button" data-v="1" aria-label="${t('vueSuiv')}"></button></section>`;
+/* seulement les avis officiels qui le disent eux-mêmes dans faits.csv */
+const alerte = () => { const l = TOUTES.flatMap(i => f(F[i], 'clôture').filter(e => DATE.test(e[0]) && e[5] === 'A' && /avant les résultats du bac/i.test(e[1])).map(e => [e[0].slice(5), i, e])).sort((a, b) => a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0);
+  return l.length ? `<section class="alerte"><div class="in"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M12 2a2 2 0 0 0-2 2v.6A6.5 6.5 0 0 0 5.5 11v5L3 18.5V20h18v-1.500L18.500 16v-5A6.500 6.500 0 0 0 14 4.600V4a2 2 0 0 0-2-2zM9.500 21a2.500 2.500 0 0 0 5 0z"/></svg><div><h2>${t('alerte')}</h2><ul>${l.map(([, i, e]) => `<li><a href="#/ecole/${i}">${sig(i) ? enTete(i) : esc(nom(i))}</a> <b class="date">${jour(e[0])}</b></li>`).join('')}</ul></div><a class="bt" href="#/dates">${t('datesV')}</a></div></section>` : ''; };
+const chiffres = () => `<section class="chiffres">${photo('u')}<ul class="in">${[[TOUTES.length, 'cEc', 'ecoles'], [Object.keys(M).length, 'cMe', 'metiers'], [VILLES.length, 'cVi', 'villes'], [D.PV.R.length + D.PV.U.length + D.PV.E.length, 'cPr', DOMS[10].r]].map(([n, c, h]) => `<li><a href="#/${h}"><b>${n}</b> <span>${t(c)}</span></a></li>`).join('')}</ul></section>`;
 
 /* ---------- privé, bourse ---------- */
 const PRV = { R: ['prR', p => { const an = (/\d{4}/g[Symbol.match](p[2]) || []).pop(); return an ? t(an > AN ? 'prJ' : 'prV', an) : ''; }], U: ['prU', p => p[3] ? t('prD', (/\d{4}/.exec(p[3]) || [''])[0]) : ''], E: ['prE', p => p[3] ? t('prD', p[3]) : ''] };
@@ -551,11 +624,13 @@ function rendre(foc) {
   const [a, b, w] = lieu(), d = DOMS.find(z => z.r === a), e = a === 'ecole' && F[b], page = e ? 'ecole/' + b : a === 'ville' && D.V[b] ? 'ville/' + b : a === 'metier' && M[b] ? 'metier/' + b : a, cle = page + LG + BAC;
   document.documentElement.lang = k() ? 'ar' : 'fr'; document.documentElement.dir = k() ? 'rtl' : 'ltr';
   if (cle !== ICI) {
-    const [tt, h] = e ? pages.ecole(b) : d ? pages.domaine(d) : a === 'ville' && D.V[b] ? pages.ville(b) : a === 'metier' && M[b] ? pages.metier(b) : a === 'metiers' ? pages.metiers() : a === 'ecoles' ? pages.tous() : a === 'villes' ? pages.villes() : a === 'seuils' ? pages.seuils() : a === 'ma-liste' ? pages.liste() : a === 'a-propos' ? pages.apropos() : pages.accueil(), meme = ICI && ICI.startsWith(page) && ICI.length === cle.length; ICI = cle;
+    const [tt, h, plein] = e ? pages.ecole(b) : d ? pages.domaine(d) : a === 'ville' && D.V[b] ? pages.ville(b) : a === 'metier' && M[b] ? pages.metier(b) : a === 'metiers' ? pages.metiers() : a === 'ecoles' ? pages.tous() : a === 'villes' ? pages.villes() : a === 'dates' ? pages.dates() : a === 'seuils' ? pages.seuils() : a === 'ma-liste' ? pages.liste() : a === 'a-propos' ? pages.apropos() : pages.accueil(), meme = ICI && ICI.startsWith(page) && ICI.length === cle.length; ICI = cle;
     const moins = new Date(Date.now() - 45 * 864e5).toISOString().slice(0, 10), vieux = moins > D.vu;
-    const act = a === 'ecoles' ? 'nTous' : !a || d || e ? 'nDom' : /^metier/.test(a) ? 'nMet' : /^ville/.test(a) ? 'nVil' : a === 'ma-liste' ? 'nLis' : '';
-    $('tete').innerHTML = `<div class="in"><a class="logo" href="#/">${t('nom')}</a><nav class="men" aria-label="${t('navL')}"><a class="tous" href="#/ecoles"${act === 'nTous' ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M2 4h4v4H2zM9 4h13v4H9zM2 10h4v4H2zM9 10h13v4H9zM2 16h4v4H2zM9 16h13v4H9z"/></svg>${t('nTous')}</a>${[['nDom', '#/'], ['nMet', '#/metiers'], ['nVil', '#/villes'], ['nLis', '#/ma-liste']].map(([c, h2]) => `<a href="${h2}"${c === act ? ' aria-current="page"' : ''}>${t(c)}${c === 'nLis' ? `<span id="nl">${LISTE.length ? ` (${LISTE.length})` : ''}</span>` : ''}</a>`).join('')}</nav><button type="button" id="langue" lang="${k() ? 'fr' : 'ar'}">${T.autre[k()]}</button></div>${vieux ? `<p class="vieux">${t('perime', jour(D.vu, 1))}</p>` : ''}`;
-    $('contenu').innerHTML = h; monter($('contenu')); $('pied').innerHTML = `<div class="in"><p>${t('pied')}</p><p>${t('photosS')} <a href="#/a-propos">${t('apropos')}</a></p></div>`; document.querySelector('.saut').textContent = t('saut');
+    const act = a === 'ecoles' ? 'nTous' : !a || d || e ? 'nDom' : /^metier/.test(a) ? 'nMet' : /^ville/.test(a) ? 'nVil' : a === 'ma-liste' ? 'nLis' : a === 'dates' ? 'nDat' : a === 'seuils' ? 'hSeu' : '';
+    const lien = (c, h2) => `<a href="${h2}"${c === act ? ' aria-current="page"' : ''}>${t(c)}${c === 'nLis' ? `<span id="nl">${LISTE.length ? ` (${LISTE.length})` : ''}</span>` : ''}</a>`, MENU = [['nDom', '#/'], ['nMet', '#/metiers'], ['nVil', '#/villes'], ['nDat', '#/dates'], ['hSeu', '#/seuils'], ['nLis', '#/ma-liste']];
+    $('tete').innerHTML = `<div class="haut"><div class="in"><a class="logo" href="#/"><b>${t('nom')}</b><span>${t('nonOff')}</span></a><button type="button" id="langue" lang="${k() ? 'fr' : 'ar'}">${T.autre[k()]}</button></div></div>${vieux ? `<p class="vieux">${t('perime', jour(D.vu, 1))}</p>` : ''}`;
+    $('barre').innerHTML = `<div class="in"><a class="tous" href="#/ecoles"${act === 'nTous' ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M2 4h4v4H2zM9 4h13v4H9zM2 10h4v4H2zM9 10h13v4H9zM2 16h4v4H2zM9 16h13v4H9z"/></svg>${t('nTous')}</a><button type="button" id="ouvreur" aria-expanded="false" aria-controls="men">${t('menu')}</button><nav class="men" id="men" aria-label="${t('navL')}">${MENU.map(z => lien(...z)).join('')}</nav></div>`;
+    $('contenu').innerHTML = plein ? h : `<div class="in corps">${h}</div>`; monter($('contenu')); $('pied').innerHTML = `<div class="in"><div><h2>${t('nom')}</h2><p>${t('pied')}</p></div><div><h2>${t('liens')}</h2><ul>${[['nTous', '#/ecoles'], ...MENU].map(([c, h2]) => `<li><a href="${h2}">${t(c)}</a></li>`).join('')}</ul></div><div><h2>${t('info')}</h2><p>${t('photosS')}</p><p><a href="#/a-propos">${t('apropos')}</a></p></div></div>`; document.querySelector('.saut').textContent = t('saut');
     document.title = (e || d || a ? tt + ' · ' : '') + t('nom'); fermer();
     if (foc && !meme) {
       const r = history.state || {}, q = $('q') || $('qe'); if (r.q && q) { q.value = r.q; filtrer(q); }
@@ -569,7 +644,7 @@ function chercher(q) {
   const m = plat(q).split(/\s+/).filter(Boolean); if (!m.length) { $('liste').innerHTML = accueilBas(); monter($('liste')); return; }
   const ok = l => { const z = plat(l.join(' ')); return m.every(y => z.includes(y)); };
   const l = TOUTES.filter(i => ok(motsDe(i))), ms = Object.keys(M).filter(z => ok(M[z].n));
-  $('liste').innerHTML = `<h2 role="status">${t('resultats')}${k() ? ': ' : '\u00a0: '}${compte('ecoles', l.length)}</h2>${ms.length ? `<h3>${t('nMet')}</h3>${metiers(ms)}` : ''}${l.length ? ecoles(l) : `<p>${t('rien')}</p>`}`;
+  $('liste').innerHTML = `<div class="in"><h2 role="status">${t('resultats')}${k() ? ': ' : '\u00a0: '}${compte('ecoles', l.length)}</h2>${ms.length ? `<h3>${t('nMet')}</h3>${metiers(ms)}` : ''}${l.length ? ecoles(l) : `<p>${t('rien')}</p>`}</div>`;
 }
 const filtrer = n => { if (n.id === 'q') chercher(n.value); else $('tous').innerHTML = tous(n.value); };
 /* avant de quitter une liste, on note l'endroit : le bouton retour y ramène l'élève */
@@ -577,7 +652,12 @@ history.scrollRestoration = 'manual';
 document.addEventListener('click', e => { const z = e.target.closest('a[href^="#/"]'), q = $('q') || $('qe'); if (z) history.replaceState({ ...history.state, y: scrollY, h: z.getAttribute('href'), q: q ? q.value : '' }, ''); }, true);
 document.addEventListener('click', e => {
   const g = s => e.target.closest(s), [a, b, w] = lieu(); let z;
-  if (g('#langue')) { LG = 1 - LG; garder('langue', LG ? 'ar' : 'fr'); rendre(); $('langue').focus(); }
+  if (z = g('[data-v]')) { const u = document.querySelector('.vues ul'), n = u.children.length, sens = document.documentElement.dir === 'rtl' ? -1 : 1, i = vueI.u === u && Date.now() - vueI.t < 900 ? vueI.i : Math.round(Math.abs(u.scrollLeft) / u.clientWidth), v = (i + +z.dataset.v + n) % n;
+    vueI = { u, i: v, t: Date.now() }; u.scrollTo({ left: sens * v * u.clientWidth, behavior: Math.abs(v - i) > 1 || matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }
+  else if (z = g('[data-ad]')) atDomaine(+z.dataset.ad);
+  else if (z = g('[data-av]')) atVille(z.dataset.av);
+  else if (z = g('#ouvreur')) { const o = z.getAttribute('aria-expanded') !== 'true'; z.setAttribute('aria-expanded', o); $('men').classList.toggle('ouvert', o); }
+  else if (g('#langue')) { LG = 1 - LG; garder('langue', LG ? 'ar' : 'fr'); rendre(); $('langue').focus(); }
   else if (z = g('[data-f]')) { const dans = $('fen').open, h = `#/ecole/${b}/${z.dataset.f}`; if (dans) { history.replaceState(history.state, '', h); rendre(); } else { history.pushState({ f: 1 }, '', h); rendre(); } }
   else if (z = g('[data-p]')) { retour = `[data-p="${z.dataset.p}"]`; fenP(z.dataset.p); }
   else if (z = g('[data-a]')) { retour = `[data-a="${z.dataset.a}"]`; fenA(z.dataset.a); }
@@ -588,7 +668,7 @@ document.addEventListener('click', e => {
   else if (g('.saut')) { e.preventDefault(); $('contenu').focus(); }
 });
 document.addEventListener('input', e => {
-  const n = e.target; if (n.id === 'q' || n.id === 'qe') filtrer(n); else if (n.id === 'qp') document.querySelector('.lp').innerHTML = listeP(n.dataset.c, n.value);
+  const n = e.target; if (n.id === 'atd') atDomaine(+n.value); else if (n.id === 'q' || n.id === 'qe') filtrer(n); else if (n.id === 'qp') document.querySelector('.lp').innerHTML = listeP(n.dataset.c, n.value);
   else if (n.id === 'bac') { BAC = n.value; garder('bac', BAC); const q = $('q') && $('q').value; rendre(); if (q) { $('q').value = q; chercher(q); } $('bac').focus(); }
   else if (n.form && n.form.id === 'calc') { const v = s => { s = s.trim().replace(',', '.'); return /^\d{1,2}(\.\d{1,2})?$/.test(s) && +s <= 20 ? +s : null; }, f2 = n.form, a = v(f2.n.value), b = v(f2.r.value), o = f2.querySelector('output'); [f2.n, f2.r].forEach(c => c.setAttribute('aria-invalid', !!c.value && v(c.value) === null)); o.textContent = a !== null && b !== null ? (Math.round((a * 75 + b * 25) + 1e-7) / 100).toFixed(2).replace('.', ',') : (f2.n.value && a === null) || (f2.r.value && b === null) ? t('calcE') : '–'; }
 });
