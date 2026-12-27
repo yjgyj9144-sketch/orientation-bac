@@ -41,10 +41,18 @@ def donnees():
         d = D[p['Formation']]
         d['pr'] = [p['Présentation'], p['التعريف']]
         if p['Diplôme']: d['di'] = [p['Diplôme'], p['الدبلوم']]
-        if p['Spécialités']: d['sp'] = [list(x) for x in zip(p['Spécialités'].split(' / '), p['التخصصات'].split(' / '))]
+        if p['Spécialités'] == '-': d['sans'] = 1  # une seule formation : pas de ligne « Spécialités »
+        elif p['Spécialités']:
+            fr, ar = p['Spécialités'].split(' / '), p['التخصصات'].split(' / ')
+            if len(fr) != len(ar): raise SystemExit(f"presentations.csv, {p['Formation']} : {len(fr)} spécialités en français, {len(ar)} en arabe.")
+            d['sp'] = [list(x) for x in zip(fr, ar)]
+        if p['Source des spécialités']: d['ss'] = [p['Source des spécialités'].split(', '), p['Page des spécialités']]
         if p['Adresse']: d['ad'] = [p['Adresse'], p['العنوان']]
         if p['Durée']: d['du'] = [p['Durée'], p['المدة']]
         d['pg'] = p['Page du guide']
+    for e in lire('est-filieres.csv'):
+        d = D['est']; d.setdefault('es', {}).setdefault(tr(e['Ville']), []).append([tr(e['Filière']), int(e['Places'])])
+        g = d.setdefault('ss', [[e['Source']], '']); g[1] = ', '.join(dict.fromkeys([*filter(None, g[1].split(', ')), e['Page de la source']]))
     for s in lire('seuils.csv'):
         l = D[s['Formation']].setdefault('se', [])
         if not l or l[-1][0] != [s['Pour'], s['الفئة']]: l.append([[s['Pour'], s['الفئة']], []])

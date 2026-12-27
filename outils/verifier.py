@@ -125,6 +125,36 @@ for i, l in lire('places.csv'):
 for f in set(somme) | set(total):
     if somme[f] != total.get(f):
         erreurs.append(f'places.csv, {f} : somme {somme[f]}, total {total.get(f)}')
+
+# Filières des EST : la somme de chaque ville doit égaler le nombre de places de la même ville
+est, note = defaultdict(int), {l['Ville ou filière']: int(l['Places en première année']) for _, l in lire('places.csv') if l['Formation'] == 'est' and not l['Ville ou filière'].startswith('TOTAL')}
+for i, l in lire('est-filieres.csv'):
+    if not re.fullmatch(r'[1-9]\d*', l['Places']) or l['Source'] not in sources or not l['Page de la source']:
+        erreurs.append(f'est-filieres.csv, ligne {i} : nombre, page ou source à corriger')
+    else:
+        est[l['Ville']] += int(l['Places'])
+for v in sorted(set(est) | set(note)):
+    if est.get(v) != note.get(v):
+        erreurs.append(f'est-filieres.csv, {v} : les filières donnent {est.get(v)} places, places.csv en donne {note.get(v)}')
+
+# Présentations : autant de spécialités en arabe qu'en français, source connue
+for i, l in lire('presentations.csv'):
+    if l['Formation'] not in formations:
+        erreurs.append(f"presentations.csv, ligne {i} : formation inconnue « {l['Formation']} »")
+    if len(l['Spécialités'].split(' / ')) != len(l['التخصصات'].split(' / ')) or bool(l['Spécialités']) != bool(l['التخصصات']):
+        erreurs.append(f"presentations.csv, {l['Formation']} : pas le même nombre de spécialités en français et en arabe")
+    for s in filter(None, l['Source des spécialités'].split(', ')):
+        if s not in sources or not l['Page des spécialités']:
+            erreurs.append(f"presentations.csv, {l['Formation']} : source ou page des spécialités à corriger")
+
+# Seuils : une note entre 0 et 20, une année, un nom en arabe
+vus = set()
+for i, l in lire('seuils.csv'):
+    if l['Formation'] not in formations or not re.fullmatch(r'20\d\d', l['Année']) or not re.fullmatch(r'\d{1,2}(,\d+)?', l['Seuil']) or float(l['Seuil'].replace(',', '.')) > 20 or not l['الفئة']:
+        erreurs.append(f'seuils.csv, ligne {i} : formation, année, seuil ou arabe à corriger')
+    if (c := (l['Formation'], l['Année'], l['Pour'])) in vus:
+        erreurs.append(f'seuils.csv, ligne {i} : seuil écrit deux fois')
+    vus.add(c)
 for i, l in faits:
     if l['Champ'] == 'places' and l['Formation'] in total and l['Source'].endswith(l['Formation']) and int(l['Valeur']) != total[l['Formation']]:
         erreurs.append(f"faits.csv, ligne {i} : {l['Valeur']} places, mais {total[l['Formation']]} dans places.csv")

@@ -258,6 +258,14 @@ Date de clôture inconnue pour 20 formations sur 66 : elles sont listées dans `
 - p. 107 à 116 : listes de 2024-2025, alors que la page 4 annonce 2025/2026. Des numéros sont imprimés deux fois.
 - p. 93 et 94 : seuils de sélection indicatifs, souvent vides pour 2025, parfois de 2017 ou 2019. À ne jamais présenter comme une note à atteindre.
 
+## 10 bis. Spécialités : le guide et les avis officiels ne disent pas la même chose
+
+- p. 43, ISITT : le guide donne deux spécialités (hôtellerie et restauration, tourisme). L'avis officiel de 2026 n'en ouvre qu'une : « Administration et management des entreprises touristiques et hôtelières ». Le site suit l'avis de 2026.
+- p. 18, ISSS : le guide donne deux licences, les avis officiels de 2026 en donnent sept. Le site suit les avis.
+- p. 27, sous-officiers de l'armée de terre : le guide sépare « transmissions » et « الإشارة » ; l'avis officiel de 2024 n'a qu'une spécialité, « Transmissions ». Le site suit l'avis de 2024 et le dit.
+- p. 28, sous-officiers de l'air : le guide cite l'enseignement de l'anglais et la cuisine ; l'avis officiel de 2026 ne donne aucune liste de spécialités.
+- p. 32, École royale de l'air : le guide cite le contrôle aérien en licence ; l'avis officiel de 2026 ne cite que le pilotage. Le site suit l'avis.
+
 ## 11. Pages comparées sans erreur trouvée
 
 9, 10, 11, 25, 26, 29, 31, 32, 33, 34, 44, 51, 52, 68, 69 et 88. « Sans erreur trouvée » ne veut pas dire « sans erreur ».

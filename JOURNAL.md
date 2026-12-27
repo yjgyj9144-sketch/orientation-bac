@@ -70,6 +70,8 @@
 - Relecture humaine par une autre personne : pas encore faite.
 
 ## Prochaine action exacte
+- 2026-12-27 : nouveau site sur la branche `nouveau-site`, style approuvé (« Garder ce style »). Spécialités ajoutées : ENCG, EST par ville, ISSS, ISITT, IFTL, forces armées, IAV, IFMBTP, ESITH, IFTSAU, AAT. Il manque ENSA et ENSAM (liste propre à chaque école, sites bloqués par le réseau), ENSC, INAU, ISIC, EDHH, IMSLEC, IRTSEF.
+- Ensuite : réécrire `outils/essayer.js` pour les nouveaux écrans, mettre à jour README et MISE-A-JOUR, puis fusionner dans `main`. Les lignes ci-dessous datent de l'ancien site.
 - ARRÊT de l'étape 5, avant toute mise en ligne. Le commanditaire doit approuver ou demander des modifications avec `site-essai.html` ; il colle son texte « Mes avis » dans la conversation. Traiter chaque « À modifier », chercher toute la famille du défaut, refaire l'essai. Avis donné pour la mise en ligne : attendre la relecture humaine des feuilles 1, 2 et 3 de RELECTURE.xlsx.
 - Quand le classeur revient rempli : corriger chaque « non » et chaque « doute » dans `donnees/`, relancer la commande, puis écrire la date dans « relecture humaine ».
 - Si l'accord de mise en ligne est donné par écrit : suivre MISE-EN-LIGNE.md, partie 3.

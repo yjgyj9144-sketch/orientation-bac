@@ -51,6 +51,13 @@ Sa règle : une petite erreur peut détruire l'avenir d'un élève.
 1. Décrire en 5 lignes le site évident : interdit. 2. Une phrase de tension, propre au Maroc et au PDF. 3. Au moins 15 idées, dont la moitié hors web et école. 4. Trois idées incompatibles. 5. Un essai fonctionnel de chacune, vraies données. 6. Garder celle qui passe : substitution, mémoire (10 s), retrait, usage répété. 7. La tenir partout : erreurs, attentes, écrans vides, partage, impression.
 Concept, nom, forme, visuel et technologies sont libres.
 
+## Le site actuel (consignes du commanditaire, 2026-12-27 : elles passent avant les sections plus anciennes)
+- « Garder ce style » : portail simple, Arial, tableaux, traits, une photo réelle par domaine. Ne plus changer l'apparence.
+- « Ne pas compliquer le site » : d'abord les domaines ou les écoles, puis un clic, puis une ligne par information (lieu, durée, diplôme, spécialités, bac, seuils, sélection, inscription). Le détail s'ouvre dans une fenêtre. Textes très courts.
+- Seuils : ne pas afficher leur source à côté ; dire seulement qu'ils sont approximatifs.
+- Pas de dessins, pas de cartes arrondies, pas de dégradés, rien qui rappelle un style « IA ».
+- Seulement l'entrée après le bac : jamais les concours ouverts avec un DEUG, un DUT, un BTS ou une licence.
+
 ## Exigence visuelle (ajout du commanditaire, 2026-12-25)
 Interfaces de très haute qualité, simples à utiliser par l'élève, qui reflètent le contexte de chaque domaine. Son exemple, donné comme simple idée à dépasser : un médecin pour la santé. Le travail sera jugé par des développeurs de très haut niveau.
 - L'image informe : elle montre le travail réel et la diversité des métiers d'un domaine, pas un seul métier prestigieux ni un cliché.
