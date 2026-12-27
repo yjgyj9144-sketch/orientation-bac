@@ -46,13 +46,16 @@ def donnees():
             fr, ar = p['Spécialités'].split(' / '), p['التخصصات'].split(' / ')
             if len(fr) != len(ar): raise SystemExit(f"presentations.csv, {p['Formation']} : {len(fr)} spécialités en français, {len(ar)} en arabe.")
             d['sp'] = [list(x) for x in zip(fr, ar)]
-        if p['Source des spécialités']: d['ss'] = [p['Source des spécialités'].split(', '), p['Page des spécialités']]
+        if p['Source des spécialités']: d['ss'] = [p['Source des spécialités'].split(', '), p['Page des spécialités'].strip('-')]
         if p['Adresse']: d['ad'] = [p['Adresse'], p['العنوان']]
         if p['Durée']: d['du'] = [p['Durée'], p['المدة']]
         d['pg'] = p['Page du guide']
     for e in lire('est-filieres.csv'):
         d = D['est']; d.setdefault('es', {}).setdefault(tr(e['Ville']), []).append([tr(e['Filière']), int(e['Places'])])
         g = d.setdefault('ss', [[e['Source']], '']); g[1] = ', '.join(dict.fromkeys([*filter(None, g[1].split(', ')), e['Page de la source']]))
+    for e in lire('ingenieurs-filieres.csv'):
+        D[e['Formation']].setdefault('es', {}).setdefault(tr(e['Ville']), []).append([tr(e['Filière'])])
+        if e['Liste'] != 'Complète' and e['Ville'] not in D[e['Formation']].setdefault('inc', []): D[e['Formation']]['inc'].append(e['Ville'])
     for s in lire('seuils.csv'):
         l = D[s['Formation']].setdefault('se', [])
         if not l or l[-1][0] != [s['Pour'], s['الفئة']]: l.append([[s['Pour'], s['الفئة']], []])
@@ -105,7 +108,7 @@ def donnees():
              'U': [[p['Établissement'], vl(p['Ville']), p['Université'], p["Année d'effet"], p['Page du guide']] for p in lire('prive-universites-autorisees.csv')],
              'E': [[p['École'] or p['Sigle'], vl(p['Ville']), p['Sigle'] if p['École'] else '', p["Date d'autorisation"][:4], p['Page du guide']] for p in lire('prive-ecoles-autorisees.csv')]}
     utiles = {x[3] for d in [*D.values(), *aide.values()] for v in d['f'].values() for x in v} | {'presse-reconnaissance', 'guide-2026'}
-    utiles |= {x[3] for d in [*D.values(), *aide.values()] for x in d.get('pc', []) + d.get('pl', [])} | {g[1] for d in D.values() for g in d.get('co', {}).values()} | {b[7] for b in bts} | {c[7] for c in cpge}
+    utiles |= {x[3] for d in [*D.values(), *aide.values()] for x in d.get('pc', []) + d.get('pl', [])} | {g[1] for d in D.values() for g in d.get('co', {}).values()} | {b[7] for b in bts} | {c[7] for c in cpge} | {x for d in D.values() if 'ss' in d for x in d['ss'][0]}
     src = {s['Identifiant']: [s['Titre'], s['Adresse de la copie lue (site privé)'], s['Année'], s['Nature'], s['Émetteur'], s['Émetteur en arabe'], s['Numéro'], s['Date de la note'], s['Second site']] for s in lire('sources.csv') if s['Identifiant'] in utiles}
     bac = {a: [[e['Début'], e['Fin'], certain(e), e['Adresse de la page']] for e in lire('calendrier-bac.csv') if e['Année'] == a] for a in (an, proch)}
     if len(bac[an]) != 4: raise FichierAbime(f'calendrier-bac.csv : il faut quatre lignes pour {an} (examen, résultats, rattrapage, résultats du rattrapage)')

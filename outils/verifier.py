@@ -137,6 +137,16 @@ for v in sorted(set(est) | set(note)):
     if est.get(v) != note.get(v):
         erreurs.append(f'est-filieres.csv, {v} : les filières donnent {est.get(v)} places, places.csv en donne {note.get(v)}')
 
+# Filières des ENSA et des ENSAM : une liste pour chaque ville de la note officielle, sans ville en trop ni filière écrite deux fois
+ing = defaultdict(list)
+for i, l in lire('ingenieurs-filieres.csv'):
+    if l['Filière'] in ing[l['Formation'], l['Ville']] or not l['Filière'] or not re.match(r'https?://', l['Adresse de la page']) or not date(l['Lu le']) or l['Liste'] not in ('Complète', 'Incomplète'):
+        erreurs.append(f'ingenieurs-filieres.csv, ligne {i} : filière en double, adresse, date ou « Complète / Incomplète » à corriger')
+    ing[l['Formation'], l['Ville']].append(l['Filière'])
+villes_note = {(l['Formation'], l['Ville ou filière']) for _, l in lire('places.csv') if l['Formation'] in ('ensa', 'ensam') and not l['Ville ou filière'].startswith('TOTAL')}
+for f, v in sorted(villes_note ^ set(ing)):
+    erreurs.append(f'ingenieurs-filieres.csv, {f} {v} : ville absente de la note officielle ou sans filière')
+
 # Présentations : autant de spécialités en arabe qu'en français, source connue
 for i, l in lire('presentations.csv'):
     if l['Formation'] not in formations:

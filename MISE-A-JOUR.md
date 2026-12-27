@@ -79,6 +79,10 @@ Ajouter les quatre lignes de 2028 dans `calendrier-bac.csv`. Si elles ne sont pa
 | `calendrier-bac.csv` | Examens et résultats du bac |
 | `pieces.csv` | Pièces à fournir |
 | `places.csv`, `licence-education-places.csv` | Places par ville et par filière |
+| `est-filieres.csv` | Filières et places de chaque EST, d'après la note officielle |
+| `ingenieurs-filieres.csv` | Filières de chaque ENSA et de chaque ENSAM, d'après le site de l'école. Dans la dernière colonne, `Incomplète` affiche « Liste incomplète » aux élèves |
+| `presentations.csv` | Texte de présentation, diplôme et spécialités de chaque école, séparées par ` / `. Un tiret `-` cache la ligne « Spécialités » |
+| `seuils.csv` | Seuils approximatifs des années passées |
 | `coefficients.csv` | Poids de chaque série dans la présélection |
 | `bts-oriental.csv`, `cpge-oriental.csv`, `ispits-oriental.csv`, `ofppt-oriental.csv` | Spécialités et villes pour l'Oriental |
 | `prive-*.csv` | Enseignement supérieur privé, d'après le guide |
