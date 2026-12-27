@@ -53,7 +53,9 @@ Concept, nom, forme, visuel et technologies sont libres.
 
 ## Le site actuel (consignes du commanditaire, 2026-12-27 : elles passent avant les sections plus anciennes)
 - « Garder ce style » : portail simple, Arial, tableaux, traits, une photo réelle par domaine. Ne plus changer l'apparence.
-- « Ne pas compliquer le site » : d'abord les domaines ou les écoles, puis un clic, puis la page de l'école avec les six cadres du guide, dans le même ordre (objectifs, formation et diplôme, conditions, candidature, accès, adresses). Le PDF est la base : ne plus chercher sur Internet sans demande. Le détail s'ouvre dans une fenêtre. Textes très courts.
+- « Ne pas compliquer le site » : d'abord les domaines ou les écoles, puis un clic, puis la page de l'école. Elle suit le parcours de l'élève en cinq étapes datées (votre bac, l'inscription, la sélection, les études, le diplôme et le métier), avec la carte à côté. Le détail s'ouvre dans une fenêtre. Textes très courts.
+- « Tu dois être créatif, c'est pas la peine de faire le même contenu du PDF exact » : le PDF donne les informations, pas la présentation. « Avec la vérification des données avec les sites officiels toujours » : chaque donnée est comparée à l'avis officiel quand on l'a ; l'avis l'emporte ; sinon « à confirmer ».
+- « Demander toujours le point de vue du groupe des ingénieurs » : avant chaque livraison, le jury ci-dessous relit les écrans et les défauts sont corrigés. Dire honnêtement que c'est une relecture faite par l'assistant, pas par de vraies personnes.
 - Montrer un exemple, attendre l'accord, puis continuer. Quand une aide du commanditaire est nécessaire, la demander en arabe simple.
 - Seuils : ne pas afficher leur source à côté ; dire seulement qu'ils sont approximatifs.
 - Pas de dessins, pas de cartes arrondies, pas de dégradés, rien qui rappelle un style « IA ».

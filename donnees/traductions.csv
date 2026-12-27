@@ -11,7 +11,7 @@ L'élève classe seulement les écoles de sa zone;;يرتب التلميذ مد�
 Présélection, puis test TAFEM;;انتقاء أولي ثم اختبار TAFEM
 Un choix obtenu annule tous les choix classés après lui;;الاختيار المحصل عليه يلغي كل الاختيارات المرتبة بعده
 Pour améliorer son choix : cliquer sur « تحسين الاختيار » et déposer son dossier dans l'école déjà obtenue;;لتحسين الاختيار: الضغط على « تحسين الاختيار » وإيداع الملف في المدرسة المحصل عليها
-Sans classement, la plateforme applique son propre ordre;;إذا لم يرتب التلميذ اختياراته، تطبق المنصة ترتيبها الخاص
+Sans classement, la plateforme applique son propre ordre;Classez vos choix. Sinon, la plateforme les classe dans son propre ordre;يجب ترتيب الاختيارات، وإلا طبقت المنصة ترتيبها الخاص
 Élève inscrit en terminale, ou bachelier de l'année précédente;;تلميذ مسجل بالسنة الثانية بكالوريا، أو حاصل على البكالوريا في السنة السابقة
 Il n'est pas nécessaire d'avoir déjà ses résultats du bac;;لا يشترط أن تكون نتائج البكالوريا قد ظهرت
 Première année;;السنة الأولى
@@ -97,7 +97,6 @@ Année du concours ou deux années précédentes;;سنة المباراة أو �
 En 2026 : bac 2024, 2025 ou 2026;;في 2026: بكالوريا 2024 أو 2025 أو 2026
 Au 31 décembre;;إلى غاية 31 دجنبر
 Année du concours;;سنة المباراة
-Bac 2026;;بكالوريا 2026
 Avant les résultats du bac;;قبل نتائج البكالوريا
 Mention assez bien à la première session, célibataire, code Massar demandé;;ميزة مستحسن في الدورة الأولى، عازب، رمز مسار مطلوب
 Mention assez bien à la première session;;ميزة مستحسن في الدورة الأولى
@@ -105,7 +104,7 @@ Pour le cycle ingénieur : être orienté vers les classes préparatoires MPSI;;
 Année du concours, ou année précédente pour le pilotage;;سنة المباراة، أو السنة السابقة بالنسبة للطيران
 Très bonne acuité visuelle exigée;;تُشترط حدة بصر جيدة جدا
 S'inscrire aussi sur recrutement.far.ma;;يجب التسجيل أيضا في recrutement.far.ma
-"Au 16 août 2024, dans l'avis de 2024 ; le guide dit à la date du concours";;إلى غاية 16 غشت 2024 في إعلان 2024؛ والدليل يقول في تاريخ المباراة
+"Au 16 août 2024, dans l'avis de 2024 ; le guide dit à la date du concours";"Au 16 août 2024, dans l'avis de 2024 ; une autre source dit à la date du concours";إلى غاية 16 غشت 2024 في إعلان 2024؛ ومصدر آخر يقول في تاريخ المباراة
 Avis de 2024 : pas d'avis plus récent trouvé;;إعلان 2024: لم نجد إعلانا أحدث منه
 Trois spécialités, par ordre de priorité;;ثلاثة تخصصات مرتبة حسب الأولوية
 Au 16 août 2026;;إلى غاية 16 غشت 2026
@@ -154,7 +153,6 @@ La plateforme peut en ajouter 3;;يمكن للمنصة إضافة 3 اختيار
 Un code secret est nécessaire, à demander avant la candidature à son lycée ou à la direction provinciale;;يلزم قن سري، يُطلب قبل الترشيح من الثانوية أو من المديرية الإقليمية
 30 places par classe;;30 مقعدا في كل قسم
 26 spécialités sur 31 réservent au moins la moitié des places aux bacs généraux;;26 تخصصا من أصل 31 يخصص نصف المقاعد على الأقل للبكالوريا العامة
-"Détail dans bts-oriental.csv ; 27 sur 30 en 2025";27 sur 30 en 2025;27 من أصل 30 في 2025
 En liste d'attente, se présenter au centre le jour fixé : un absent perd son droit;;في لائحة الانتظار، يجب الحضور إلى المركز في اليوم المحدد: من تغيب يفقد حقه
 48 heures ensuite pour déposer l'original du bac;;بعد ذلك 48 ساعة لإيداع أصل البكالوريا
 Un absent perd son droit;;من تغيب يفقد حقه
@@ -186,7 +184,6 @@ Topographie 33, électromécanique et systèmes automatisés 33;;الطبوغر�
 Sur dossier, sans épreuve pour les bacheliers;;بناء على الملف، دون اختبار لحاملي البكالوريا
 Au début de la formation;;عند بداية التكوين
 DH, non remboursables;;درهم، لا تُسترجع
-Le guide donne aussi www.ifmeree.ma, qui est faux;;الدليل يذكر أيضا www.ifmeree.ma وهو خطأ
 Avis de 2024;;إعلان 2024
 Technicien, au début de la formation;;التقني، عند بداية التكوين
 Technicien : niveau terminale, bac non exigé;;التقني: مستوى السنة الثانية بكالوريا، والبكالوريا غير مطلوبة
@@ -203,15 +200,15 @@ Date prévisionnelle;;تاريخ مرتقب
 "DH ; 100 DH en 2026 selon un site privé";;درهم؛ 100 درهم في 2026 حسب موقع خاص
 Au 1er septembre;;إلى غاية فاتح شتنبر
 L'année de candidature;;سنة الترشيح
-Le guide donne une seule taille, sans distinguer femmes et hommes;;يذكر الدليل قامة واحدة دون التمييز بين النساء والرجال
+Le guide donne une seule taille, sans distinguer femmes et hommes;Une seule taille trouvée, sans distinguer femmes et hommes;وجدنا قامة واحدة دون التمييز بين النساء والرجال
 Vue d'au moins 7/10 sans correction;;حدة البصر 7/10 على الأقل دون تصحيح
 Internat et bourse;;داخلية ومنحة
-"Au début de l'année d'études ; la page 74 dit 30 ans";;عند بداية السنة الدراسية؛ والصفحة 74 تقول 30 سنة
+"Au début de l'année d'études ; la page 74 dit 30 ans";"Au début de l'année d'études ; la même source dit ailleurs 30 ans";عند بداية السنة الدراسية؛ والمصدر نفسه يذكر 30 سنة في موضع آخر
 Entraînement sportif;;التدريب الرياضي
 Moins de 7/20;;أقل من 7/20
 Avant 15 h. Avis de 2024;;قبل الساعة 15:00. إعلان 2024
 Dossier papier à déposer à Salé : un dossier envoyé par la poste est rejeté;;ملف ورقي يودع بسلا: كل ملف يرسل بالبريد يُرفض
-Avis de 2024. Le guide, plus récent, dit le contraire : à vérifier auprès de l'institut;;إعلان 2024. الدليل الأحدث يقول العكس: يجب التحقق لدى المعهد
+Avis de 2024. Le guide, plus récent, dit le contraire : à vérifier auprès de l'institut;Une source plus récente, non officielle, dit le contraire : à vérifier auprès de l'institut;مصدر أحدث غير رسمي يقول العكس: يجب التحقق لدى المعهد
 Plus de 12/20 dans les matières principales, pour la technologie du sport;;أكثر من 12/20 في المواد الأساسية، بالنسبة لتكنولوجيا الرياضة
 Avant 16 h, en ligne et dossier papier;;قبل الساعة 16:00، عبر الإنترنت مع ملف ورقي
 Le dossier papier doit arriver avant la clôture, sinon la candidature est rejetée;;يجب أن يصل الملف الورقي قبل الإغلاق، وإلا رُفض الترشيح
@@ -244,14 +241,14 @@ Bac du secondaire ou bac de l'enseignement traditionnel (« atiq »);;بكالو
 Aucune série demandée : niveau deuxième année du bac;;لا تُشترط أي شعبة: مستوى السنة الثانية بكالوريا
 Bac professionnel : « professionnel industriel » seulement, liste non donnée;;البكالوريا المهنية: « الصناعية » فقط، واللائحة غير مذكورة
 Technicien spécialisé. « Bac scientifique, technique ou professionnel »;;التقني المتخصص. « بكالوريا علمية أو تقنية أو مهنية »
-"Selon la filière ; le guide ne donne pas les séries";;حسب المسلك؛ الدليل لا يذكر الشعب
+"Selon la filière ; le guide ne donne pas les séries";"Selon la filière ; séries non trouvées dans nos sources";حسب المسلك؛ لم نجد الشعب في مصادرنا
 Technicien spécialisé. Aucune série demandée;;التقني المتخصص. لا تُشترط أي شعبة
 « Bac scientifique ou technique » : liste exacte non donnée;;« بكالوريا علمية أو تقنية »: اللائحة الدقيقة غير مذكورة
-"Selon la spécialité ; le guide ne dit pas lesquelles";;حسب التخصص؛ الدليل لا يذكر الشعب
+"Selon la spécialité ; le guide ne dit pas lesquelles";"Selon la spécialité ; séries non trouvées dans nos sources";حسب التخصص؛ لم نجد الشعب في مصادرنا
 « Bac scientifique ou technique industriel » : liste exacte non donnée;;« بكالوريا علمية أو تقنية صناعية »: اللائحة الدقيقة غير مذكورة
 Gestion des entreprises agricoles;;تسيير المقاولات الفلاحية
 Hydraulique rurale et irrigation;;الهيدروليك القروي والري
-Le guide cite les sciences mathématiques A, pas les B;;يذكر الدليل العلوم الرياضية (أ) دون (ب)
+Le guide cite les sciences mathématiques A, pas les B;Nos sources citent les sciences mathématiques A, pas les B : à vérifier;مصادرنا تذكر العلوم الرياضية (أ) دون (ب): يجب التحقق
 Économie et gestion comptable : seulement pour la commercialisation;;الاقتصاد والتدبير المحاسباتي: للتسويق فقط
 Technicien spécialisé. « Bac scientifique, sciences et techniques ou professionnel agricole »;;التقني المتخصص. « بكالوريا علمية أو علوم وتقنيات أو مهنية فلاحية »
 Entraînement sportif. « Bac scientifique » : liste exacte non donnée. Toutes les séries pour les sportifs de haut niveau;;التدريب الرياضي. « بكالوريا علمية »: اللائحة الدقيقة غير مذكورة. كل الشعب للرياضيين من المستوى العالي
@@ -572,10 +569,9 @@ Sur dossier. Épreuve écrite ou orale possible en plus pour 7 spécialités;;ا
 Culture générale (en arabe ou en français), dessin, couleurs et formes, puis entretien avec un dossier artistique;;الثقافة العامة (بالعربية أو الفرنسية)، الرسم، الألوان والأشكال، ثم مقابلة مع ملف فني
 En septembre, dans l'avis de 2025;;في شهر شتنبر، حسب إعلان 2025
 Sur dossier : moyennes des deux années du bac, puis notes du bac dans les matières qui comptent;;بناء على الملف: معدلا سنتي البكالوريا ثم نقط البكالوريا في المواد المؤهلة
-Aucune épreuve prévue dans la note ni dans le guide du candidat;;لا تنص المذكرة ولا دليل المترشح على أي اختبار
+Aucune épreuve prévue dans la note ni dans le guide du candidat;Aucune épreuve prévue dans la note officielle ni dans le guide officiel du candidat;لا تنص المذكرة الرسمية ولا دليل المترشح الرسمي على أي اختبار
 Trois filières au plus, à classer avec leurs centres;;ثلاثة مسالك على الأكثر، تُرتب مع مراكزها
 Les SVT ne comptent pas dans la note de sélection;;مادة علوم الحياة والأرض لا تُحتسب في نقطة الانتقاء
-La ligne « sciences de la vie et de la Terre » est vide pour toutes les filières;;خانة « علوم الحياة والأرض » فارغة بالنسبة لكل المسالك
 Les matières qui pèsent le plus, avec leur coefficient;;المواد الأكثر وزنا مع معاملاتها
 MPSI : maths 4, physique-chimie 3. PCSI : physique-chimie 4, maths 3. TSI : maths 3, physique-chimie 2, sciences de l'ingénieur 2. ECS : maths 4, français 2, deuxième langue 2. ECT : maths 2,5, français 1,5;;MPSI: الرياضيات 4، الفيزياء والكيمياء 3. PCSI: الفيزياء والكيمياء 4، الرياضيات 3. TSI: الرياضيات 3، الفيزياء والكيمياء 2، علوم المهندس 2. ECS: الرياضيات 4، الفرنسية 2، اللغة الحية الثانية 2. ECT: الرياضيات 2,5، الفرنسية 1,5
 Dès les résultats du bac, vérifier ses notes dans son espace de candidature;;فور إعلان نتائج البكالوريا، يجب التأكد من النقط في فضاء الترشيح
@@ -788,3 +784,55 @@ Ingénierie des matériaux et qualité;;هندسة المواد والجودة
 Ingénierie automobile et aéronautique;;هندسة السيارات والطيران
 Ingénierie numérique en data science, intelligence artificielle et santé digitale;;الهندسة الرقمية في علم البيانات والذكاء الاصطناعي والصحة الرقمية
 Ingénierie des systèmes énergétiques et environnement;;هندسة الأنظمة الطاقية والبيئة
+La moyenne du bac compte pour la présélection, puis pour le classement;;يعتمد معدل البكالوريا في الانتقاء الأولي ثم في الترتيب
+Présélection sur la moyenne du bac, puis concours;;انتقاء أولي حسب معدل البكالوريا، ثم مباراة
+Présélection sur dossier, visite médicale, course, écrit, puis oral;;انتقاء أولي للملفات، فحص طبي، جري، اختبارات كتابية، ثم اختبار شفوي
+Course : 800 m pour les filles, 1 000 m pour les garçons;;الجري: 800 متر للإناث و1000 متر للذكور
+Présélection sur dossier, visite médicale, tests psychologiques et sportifs;;انتقاء أولي للملفات، فحص طبي، ثم اختبارات سيكولوجية ورياضية
+Présélection sur dossier, écrit, oral et course de 1 500 m;;انتقاء أولي للملفات، اختبار كتابي، اختبار شفوي، وجري 1500 متر
+"Écrit en arabe, 1 h, coefficient 2 ; oral de culture générale, 15 min, coefficient 4 ; course, coefficient 1";;الكتابي بالعربية: ساعة، المعامل 2؛ الشفوي في الثقافة العامة: 15 دقيقة، المعامل 4؛ الجري: المعامل 1
+Présélection sur les notes du bac, puis écrit;;انتقاء أولي حسب نقط البكالوريا، ثم اختبار كتابي
+QCM de 50 questions (50 min, 60 %), puis dessin et expression artistique (60 min, 40 %);;أسئلة متعددة الاختيارات من 50 سؤالا (50 دقيقة، 60%)، ثم الرسم والتعبير الفني (60 دقيقة، 40%)
+Présélection sur la moyenne du bac, écrit, puis oral;;انتقاء أولي حسب معدل البكالوريا، اختبار كتابي، ثم اختبار شفوي
+Écrit : une synthèse (1 h), puis un commentaire de statistiques, de cartes ou de graphiques (1 h);;الكتابي: تلخيص (ساعة)، ثم تحليل إحصائيات أو خرائط أو مبيانات (ساعة)
+Présélection sur dossier, écrit, puis oral;;انتقاء أولي للملفات، اختبار كتابي، ثم اختبار شفوي
+Présélection, récitation du Coran, puis écrit;;انتقاء أولي، اختبار في حفظ القرآن، ثم اختبار كتابي
+Écrit : culture islamique, arabe, français, anglais ou espagnol (2 h chacun);;الكتابي: الثقافة الإسلامية والعربية والفرنسية والإنجليزية أو الإسبانية (ساعتان لكل مادة)
+Récitation du Coran, puis écrit;;اختبار شفوي في حفظ القرآن، ثم اختبار كتابي
+Écrit : sciences du Coran et hadith (3 h), arabe (3 h), culture générale (2 h);;الكتابي: علوم القرآن والحديث (3 ساعات)، العربية (3 ساعات)، الثقافة العامة (ساعتان)
+Présélection sur la moyenne du bac, puis écrit;;انتقاء أولي حسب معدل البكالوريا، ثم اختبار كتابي
+Écrit : mathématiques et physique;;الكتابي: الرياضيات والفيزياء
+Présélection sur dossier, écrit, test physique, puis oral;;انتقاء أولي للملفات، اختبار كتابي، اختبار بدني، ثم اختبار شفوي
+Sélection sur dossier et sur les notes du bac;;انتقاء حسب الملف ونقط البكالوريا
+Les notes en sciences, en français et en anglais comptent aussi;;تحتسب أيضا نقط المواد العلمية والفرنسية والإنجليزية
+Écrit, puis oral;;اختبار كتابي، ثم اختبار شفوي
+Sélection sur la moyenne du bac;;انتقاء حسب معدل البكالوريا
+Au niveau technicien : sélection, puis concours;;في مستوى التقني: انتقاء ثم مباراة
+Présélection sur dossier, puis écrit;;انتقاء أولي للملفات، ثم اختبار كتابي
+Présélection, puis oral;;انتقاء أولي، ثم اختبار شفوي
+Présélection, épreuve physique, écrit, puis oral;;انتقاء أولي، اختبار بدني، اختبار كتابي، ثم اختبار شفوي
+Présélection, puis concours;;انتقاء أولي، ثم مباراة
+"Écrit : sujet général (2 h), sujet de la filière en français (2 h), anglais ou espagnol (1 h) ; oral : présenter un projet";;الكتابي: موضوع عام (ساعتان)، موضوع التخصص بالفرنسية (ساعتان)، الإنجليزية أو الإسبانية (ساعة)؛ الشفوي: تقديم مشروع
+"Écrit : culture générale, français, anglais (1 h) ; oral en français et en anglais";;الكتابي: الثقافة العامة والفرنسية والإنجليزية (ساعة)؛ الشفوي بالفرنسية والإنجليزية
+Bac sciences agronomiques ou bac pro agricole : directement à l'oral;;بكالوريا العلوم الزراعية أو المهنية الفلاحية: مباشرة إلى الاختبار الشفوي
+Pour l'entraînement sportif, épreuves sportives avant l'écrit;;بالنسبة للتدريب الرياضي، اختبارات رياضية قبل الكتابي
+Présélection, visite médicale, tests physiques et psychotechniques, puis oral;;انتقاء أولي، فحص طبي، اختبارات بدنية ونفسية، ثم اختبار شفوي
+Présélection, visite médicale, tests physiques, psychotechniques et propres aux équipages, puis oral;;انتقاء أولي، فحص طبي، اختبارات بدنية ونفسية واختبارات خاصة بالأطقم، ثم اختبار شفوي
+Sélection sur les notes du bac;;انتقاء حسب نقط البكالوريا
+Au niveau technicien : tests de connaissances, tests psychotechniques et entretien;;في مستوى التقني: اختبارات معرفية واختبارات سيكوتقنية ومقابلة
+Présélection, écrit, puis oral;;انتقاء أولي، اختبار كتابي، ثم اختبار شفوي
+"Présélection sur les notes des deux années du bac et sur trois modèles de calligraphie ou d’ornement ; écrit : calligraphie arabe";;الانتقاء الأولي حسب نقط سنتي البكالوريا وثلاثة نماذج من الخط أو الزخرفة؛ الكتابي: الخط العربي
+Épreuve physique en plus pour l’entraînement sportif et la technologie du sport;;اختبار بدني إضافي بالنسبة للتدريب الرياضي وتكنولوجيا الرياضة
+Écrit : culture générale et sportive, connaissances scientifiques, langues;;الكتابي: الثقافة العامة والرياضية، المعارف العلمية، اللغات
+Concours en arabe, en français ou en anglais, au choix. Écrit : connaissances et culture;;تجرى المباراة بالعربية أو الفرنسية أو الإنجليزية حسب الاختيار. الكتابي: المعلومات والثقافة
+Échouer à une seule épreuve élimine. Admission définitive après un stage de terrain d’au moins 15 jours;;الرسوب في اختبار واحد يعتبر إقصاء. القبول النهائي بعد تدريب ميداني لا يقل عن 15 يوما
+"Écrit : culture générale et santé publique, 2 h, coefficient 2 ; oral : coefficient 1";;الكتابي: الثقافة العامة والصحة العامة، ساعتان، المعامل 2؛ الشفوي: المعامل 1
+La présélection se fait sur la moyenne du bac;;يتم الانتقاء الأولي حسب معدل البكالوريا
+Présélection sur dossier, puis oral;;انتقاء أولي للملفات، ثم اختبار شفوي
+Présélection, écrit, puis entretien;;انتقاء أولي، اختبار كتابي، ثم مقابلة
+La note de l’examen national compte. Écrit : mathématiques, physique-chimie, SVT;;تحتسب نقطة الامتحان الوطني. الكتابي: الرياضيات، الفيزياء والكيمياء، علوم الحياة والأرض
+"Notes qui comptent : français au régional ; mathématiques, physique-chimie et SVT au national";;النقط المحتسبة: الفرنسية في الجهوي؛ الرياضيات والعلوم الفيزيائية وعلوم الحياة والأرض في الوطني
+En 2026 : bac 2026;;في 2026: بكالوريا 2026
+"Deux sites privés donnent le 22 juillet 2026 ; le guide parle d'un oral, pas d'un écrit : à vérifier";Deux sites privés donnent le 22 juillet 2026, sans dire si c'est l'oral : à vérifier;موقعان خاصان يذكران 22 يوليوز 2026 دون توضيح هل هو الشفوي: يجب التحقق
+Plusieurs adresses du site d'inscription circulent : demandez la bonne à l'institut;;تتداول عدة عناوين لموقع التسجيل: اسأل المعهد عن العنوان الصحيح
+Quatre adresses différentes selon les sources, aucune vérifiée;;أربعة عناوين مختلفة حسب المصادر، ولا واحد منها مؤكد
