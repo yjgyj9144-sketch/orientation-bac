@@ -47,7 +47,7 @@ main{padding-top:26px;padding-bottom:48px;min-height:60vh}
 .doms a:hover b{text-decoration:underline;color:#0a55a3}
 
 .fil{font-size:.93rem;margin-bottom:14px}
-.tetiere{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:end;margin-bottom:26px}
+.tetiere{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;margin-bottom:26px}
 .tetiere .champ{max-width:360px}
 .tetiere>div{padding-bottom:2px}
 
@@ -61,14 +61,20 @@ main{padding-top:26px;padding-bottom:48px;min-height:60vh}
 p.gris{margin-top:10px;font-size:.93rem}
 .ecoles i{display:none;font-style:normal}
 
-.page{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:40px;align-items:start}
-.page h2{margin-top:10px}
-.route{border-bottom:1px solid #9aa9b6}
-.route>li{display:grid;grid-template-columns:210px minmax(0,1fr);border:1px solid #9aa9b6;border-bottom:0}
-.qd{background:#143f6b;color:#fff;padding:16px}.qd h2{margin:0 0 6px;font-size:1.12rem}.qd h2 span{display:block;font-size:1.7rem;line-height:1.1}.qd p{margin:0;font-size:.95rem}.qd small{display:block;color:#dbe6f0}
-.route>li+li .qd{border-top:1px solid #6f8ba6}
-.quoi{padding:12px 18px 14px;min-width:0}.quoi>:last-child{margin-bottom:0}.quoi dl{margin-bottom:6px}.quoi dl>div{grid-template-columns:130px minmax(0,1fr);padding:8px 0}.quoi dl>div:last-child{border-bottom:0}.quoi dd small{display:block}.quoi dd{min-width:0}.quoi .lien{padding:4px 0;text-align:start}.quoi .champ{max-width:340px;margin-bottom:8px}
-.lm li{padding:2px 0}
+.route>li{border-top:1px solid #b9c4ce;padding:26px 0 28px}
+.ph{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:baseline}
+.ph h2{display:grid;grid-template-columns:230px minmax(0,1fr);gap:0 28px;margin:0;font-size:1.85rem;line-height:1.3;font-weight:400}
+.ph h2:only-child{flex:1}.ph .site{display:inline;padding:0;overflow-wrap:anywhere}.ph h2 b{color:#143f6b}.ph h2 .nc{font-size:.95rem}
+.ph .champ{flex:0 1 420px}.ph .champ>span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.ph select{height:auto;border:0;border-bottom:2px solid #143f6b;font-size:1.6rem;padding:4px 0;color:#0a55a3}
+.det{margin-inline-start:258px;margin-top:8px}.det>:last-child{margin-bottom:0}.det p{margin-bottom:6px}
+.suite{font-size:1.3rem;color:#555}.grand{font-size:1.3rem;font-weight:700}.grand .nc{font-weight:400}.grand small{display:block;font-weight:400;font-size:1rem}
+.det dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px 32px;margin:14px 0}
+.det dl>div{display:block;border:0;padding:0}.det dt{font-weight:400;color:#555;font-size:.93rem}.det dd small{display:block}
+.det .pts{margin:12px 0}.det .lien{margin-top:4px}
+.etu{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:36px}.ou2{margin-top:-50px}.villes.sites{margin:0 0 14px}.villes.deux{columns:2 220px;column-gap:28px}.villes.sites li{display:block;border:0;padding:0 0 9px;break-inside:avoid}.villes.sites span{display:block;font-weight:700}.villes.sites a .vh{display:inline}.etu dl{grid-template-columns:1fr}
+.ans{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));margin:18px 0 22px}.ans li{border-top:5px solid #143f6b;border-inline-start:2px solid #143f6b;padding:7px 0 0 5px;font-size:.93rem;font-variant-numeric:tabular-nums}
+.ans li:last-child{border-top-color:transparent}
 .carteB{display:block;width:100%;max-width:330px;margin:0 auto 12px;background:none;border:0;padding:0}.villes a{overflow-wrap:anywhere;text-align:end}
 h1 b{color:#143f6b}
 .chapo{font-size:1.06rem;max-width:46em}
@@ -126,7 +132,7 @@ details{border-bottom:1px solid #cfd5da}summary{padding:12px 0;cursor:pointer;fo
 .coef li{display:flex;gap:14px;padding:4px 0}.lp li{display:flex;justify-content:space-between;gap:14px;border-bottom:1px solid #cfd5da;padding:9px 0}
 #papier{display:none}
 
-@media(max-width:900px){.doms{grid-template-columns:repeat(3,1fr)}.page,.villesP,.tetiere{grid-template-columns:1fr;gap:20px}.tetiere img{order:-1;max-height:180px}.cote{max-width:360px}}
+@media(max-width:900px){.doms{grid-template-columns:repeat(3,1fr)}.villesP,.tetiere,.etu{grid-template-columns:1fr;gap:20px}.tetiere img{order:-1;max-height:180px}.cote{max-width:360px}}
 @media(max-width:680px){
 h1{font-size:1.4rem}.in,main{padding-inline:14px}main{padding-top:18px}
 #tete .in{gap:0 12px}.logo{flex:1;padding:10px 0;font-size:1.1rem}.men{order:3;width:100%;margin:0;justify-content:space-between;gap:8px}.men a{padding:8px 0 7px}
@@ -134,7 +140,7 @@ h1{font-size:1.4rem}.in,main{padding-inline:14px}main{padding-top:18px}
 .doms{grid-template-columns:1fr 1fr;gap:18px 12px}.doms b{font-size:1rem;margin-top:6px}
 .ecoles .th{display:none}.ecoles ul{border-top:3px solid #143f6b}.ecoles a{display:block;padding:12px 0}.ecoles a>span{display:inline}.ecoles .qui{display:block!important}.ecoles .di{display:none!important}.ecoles .du::before{content:" – "}.ecoles .se{display:block!important}.ecoles i{display:inline}.ecoles .se:not(:has(i)){display:none!important}
 .fiche button,.fiche li>div,.fiche.deux button{grid-template-columns:104px 1fr;gap:2px 12px}.fiche .l{grid-column:2;text-align:start}
-dialog{width:100vw;height:100%;max-height:100%;margin:0}.duo,dl>div{grid-template-columns:1fr;gap:4px}.route>li{grid-template-columns:1fr}.qd{padding:10px 14px}.qd h2{margin:0}.qd h2 span{display:inline;font-size:inherit}.quoi{padding:8px 14px 12px}.quoi dl>div{grid-template-columns:104px minmax(0,1fr);gap:12px}.ruban li{grid-template-columns:1fr}.ruban small{grid-column:1}.calc div{flex-wrap:wrap}
+dialog{width:100vw;height:100%;max-height:100%;margin:0}.duo,dl>div{grid-template-columns:1fr;gap:4px}.route>li{padding:20px 0 22px}.ph h2{display:block;font-size:1.5rem}.ph .site{display:inline-block}.ph .champ{flex:1 1 100%}.ph select{font-size:1.25rem}.ph select,.ph .champ{max-width:100%}.det{margin-inline-start:0}.det dl{grid-template-columns:1fr;gap:12px}.ou2{margin-top:0}.grand,.suite{font-size:1.12rem}.ans li{font-size:.8rem;padding-inline-start:3px}.ruban li{grid-template-columns:1fr}.ruban small{grid-column:1}.calc div{flex-wrap:wrap}
 .noms,.villesP .noms{columns:2}.noms.longs{columns:1}
 .tab th,.tab td{padding:7px 6px;overflow-wrap:anywhere}.tab td,.tab thead th{white-space:nowrap}.tab tbody th{font-weight:400}
 h1,h2,.ecoles a,.fiche .v,.fiche .c{overflow-wrap:anywhere}

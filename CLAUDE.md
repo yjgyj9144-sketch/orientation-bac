@@ -52,8 +52,8 @@ Sa règle : une petite erreur peut détruire l'avenir d'un élève.
 Concept, nom, forme, visuel et technologies sont libres.
 
 ## Le site actuel (consignes du commanditaire, 2026-12-27 : elles passent avant les sections plus anciennes)
-- « Garder ce style » : portail simple, Arial, tableaux, traits, une photo réelle par domaine. Ne plus changer l'apparence.
-- « Ne pas compliquer le site » : d'abord les domaines ou les écoles, puis un clic, puis la page de l'école. Elle suit le parcours de l'élève en cinq étapes datées (votre bac, l'inscription, la sélection, les études, le diplôme et le métier), avec la carte à côté. Le détail s'ouvre dans une fenêtre. Textes très courts.
+- « Garder ce style » : portail simple, Arial, tableaux, traits, une photo réelle par domaine. La page d'une école a été réécrite ensuite, à sa demande (« être créative »).
+- « Ne pas compliquer le site » : d'abord les domaines ou les écoles, puis un clic, puis la page de l'école. Elle se lit comme six phrases que l'élève peut dire : « J'ai… Je m'inscris… Je passe… J'étudie… J'obtiens… Je peux devenir… ». Le verbe à gauche, la réponse en grand à droite, le détail dessous. Pas de cases sombres (refusées par le commanditaire). Une date passée s'écrit « En 2026 : … », suivie de « En 2027 : dates pas encore connues ». Le détail s'ouvre dans une fenêtre. Textes très courts.
 - « Tu dois être créatif, c'est pas la peine de faire le même contenu du PDF exact » : le PDF donne les informations, pas la présentation. « Avec la vérification des données avec les sites officiels toujours » : chaque donnée est comparée à l'avis officiel quand on l'a ; l'avis l'emporte ; sinon « à confirmer ».
 - « Demander toujours le point de vue du groupe des ingénieurs » : avant chaque livraison, le jury ci-dessous relit les écrans et les défauts sont corrigés. Dire honnêtement que c'est une relecture faite par l'assistant, pas par de vraies personnes.
 - Montrer un exemple, attendre l'accord, puis continuer. Quand une aide du commanditaire est nécessaire, la demander en arabe simple.
