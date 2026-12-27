@@ -10,7 +10,7 @@
 <style>
 *{box-sizing:border-box}
 html{font:16px/1.5 Arial,Helvetica,sans-serif;color:#222;background:#fff;-webkit-text-size-adjust:100%}
-html[lang=ar]{font-family:"Noto Naskh Arabic","Segoe UI",Tahoma,Arial,sans-serif;font-size:17px;line-height:1.7}
+html[lang=ar]{font-family:"Segoe UI",Tahoma,"Noto Sans Arabic","Noto Naskh Arabic",Arial,sans-serif;font-size:18px;line-height:1.7}
 html.fige{overflow:hidden}
 body{margin:0}
 a,.lien,.l{color:#0a55a3}
@@ -52,41 +52,52 @@ main{padding-top:26px;padding-bottom:48px;min-height:60vh}
 .doms{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 20px}
 .doms a{display:block;color:#222;text-decoration:none}
 .doms img,.tetiere img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:#ddd}
-.doms b{display:block;font-size:1.1rem;line-height:1.3;margin-top:9px}
-.doms span{color:#555;font-size:.93rem}
-.doms a:hover b{text-decoration:underline;color:#0a55a3}
+.doms li{display:flex}.doms a{display:flex;flex-direction:column;width:100%;background:var(--d);color:#fff}
+.doms b{display:block;font-size:1.12rem;line-height:1.3;padding:12px 14px 2px}
+.doms span{color:#fff;font-size:.93rem;padding:0 14px 12px}
+.doms a:hover b{text-decoration:underline}
 
 .fil{font-size:.93rem;margin-bottom:14px}
-.tetiere{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;margin-bottom:26px}
+h1 b{color:#143f6b}
+.tetiere{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:end;margin-bottom:26px}
 .tetiere .champ{max-width:360px}
 .tetiere>div{padding-bottom:2px}
 
 .ecoles .th,.ecoles a{display:grid;grid-template-columns:minmax(0,2.5fr) minmax(0,1.5fr) minmax(0,.75fr) minmax(0,1.5fr) minmax(0,1.15fr);gap:16px;padding:13px 12px}
-.ecoles .th{background:#143f6b;color:#fff;font-weight:700;margin:0;font-size:.93rem;padding-block:9px}
+.ecoles .th{background:var(--d);color:#fff;font-weight:700;margin:0;font-size:.93rem;padding-block:9px}
 .ecoles li{border-bottom:1px solid #cfd5da}
 .ecoles a{color:#222;text-decoration:none}
-.ecoles a:hover{background:#eef4fa}
-.ecoles .qui b{color:#0a55a3;font-size:1.05rem}.ecoles a:hover .qui b{text-decoration:underline}
+.ecoles a:hover{background:var(--t)}
+.ecoles .qui b{color:var(--d);font-size:1.05rem}.ecoles a:hover .qui b{text-decoration:underline}
+.ecoles .se b{color:var(--d);font-size:1.05rem}.ecoles small{color:#46607a}.ecoles .ou{color:#46607a}
 .ecoles em{display:block;font-style:normal;font-size:.9rem}
 p.gris{margin-top:10px;font-size:.93rem}
 .ecoles i{display:none;font-style:normal}
 
-.route>li{border-top:1px solid #b9c4ce;padding:26px 0 28px}
-.ph{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:baseline}
-.ph h2{display:grid;grid-template-columns:230px minmax(0,1fr);gap:0 28px;margin:0;font-size:1.85rem;line-height:1.3;font-weight:400}
-.ph h2:only-child{flex:1}.ph .site{display:inline;padding:0;overflow-wrap:anywhere}.ph h2 b{color:#143f6b}.ph h2 .nc{font-size:.95rem}
-.ph .champ{flex:0 1 420px}.ph .champ>span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.ph select{height:auto;border:0;border-bottom:2px solid #143f6b;font-size:1.6rem;padding:4px 0;color:#0a55a3}
-.det{margin-inline-start:258px;margin-top:8px}.det>:last-child{margin-bottom:0}.det p{margin-bottom:6px}
-.suite{font-size:1.3rem;color:#555}.grand{font-size:1.3rem;font-weight:700}.grand .nc{font-weight:400}.grand small{display:block;font-weight:400;font-size:1rem}
-.det dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px 32px;margin:14px 0}
-.det dl>div{display:block;border:0;padding:0}.det dt{font-weight:400;color:#555;font-size:.93rem}.det dd small{display:block}
-.det .pts{margin:12px 0}.det .lien{margin-top:4px}
-.etu{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:36px}.ou2{margin-top:-50px}.villes.sites{margin:0 0 14px}.villes.deux{columns:2 220px;column-gap:28px}.villes.sites li{display:block;border:0;padding:0 0 9px;break-inside:avoid}.villes.sites span{display:block;font-weight:700}.villes.sites a .vh{display:inline}.etu dl{grid-template-columns:1fr}
-.ans{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));margin:18px 0 22px}.ans li{border-top:5px solid #143f6b;border-inline-start:2px solid #143f6b;padding:7px 0 0 5px;font-size:.93rem;font-variant-numeric:tabular-nums}
-.ans li:last-child{border-top-color:transparent}
+/* une couleur par domaine : --d couleur vive, --t fond clair. L'échéance est rouge, la remarque bleu-gris. */
+:root{--d:#1257b0;--t:#e8f0fa}
+[data-c=g]{--d:#1257b0;--t:#e8f0fa}[data-c=s]{--d:#006e60;--t:#e2f3f0}[data-c=b]{--d:#a54706;--t:#fcefe4}[data-c=m]{--d:#4b6b1f;--t:#eef4e2}[data-c=a]{--d:#a3195b;--t:#fae8f0}[data-c=c]{--d:#5b3fa0;--t:#eeeaf8}[data-c=u]{--d:#0a6c8e;--t:#e3f1f6}[data-c=p]{--d:#8a5300;--t:#f9f0dd}[data-c=f]{--d:#28712d;--t:#e7f4e8}[data-c=j]{--d:#b33a08;--t:#fdeee6}[data-c=r]{--d:#3d5a80;--t:#e9eef5}[data-c=h]{--d:#7a5c00;--t:#f7f1da}
+.imp{color:var(--d);font-size:1.16rem;line-height:1.35}.date{color:#c4122f;font-size:1.16rem;line-height:1.35}
+.bande{background:var(--d);color:#fff;gap:0;align-items:stretch}
+.bande>div{padding:26px 32px;align-self:center}.bande .bt{background:#fff;color:var(--d)}.bande .bt:hover{background:#ffe98a;color:#222}.bande .lien{color:#fff}.bande .champ select{color:#222}
+.bande h1{font-size:1.65rem}.bande h1 b{display:block;color:#ffe98a;font-size:2.6rem;line-height:1.15}.bande img{height:100%}
+.page{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:36px;align-items:start}
+.page h2{margin-top:10px}.page>section>h2{color:var(--d);font-size:1.45rem}
+.route>li{display:grid;grid-template-columns:230px minmax(0,1fr);margin-bottom:12px;border:2px solid var(--d)}
+.qd{position:relative;background:var(--d);color:#fff;padding:16px 18px}
+.route>li:not(:last-child) .qd::after{content:"";position:absolute;z-index:1;bottom:-14px;inset-inline-start:26px;border:14px solid transparent;border-bottom:0;border-top-color:var(--d)}
+.qd h2{margin:0 0 8px;font-size:1.25rem}.qd h2{display:flex;align-items:center;gap:12px}.qd h2 span{flex:none;font-size:2.3rem;line-height:1}
+.qd p{margin:0;font-size:1.16rem;font-weight:700;color:#ffe98a;line-height:1.35}.qd small{display:block;color:#fff;font-weight:400;font-size:.93rem;margin-top:4px}
+.quoi{padding:6px 20px 16px;min-width:0}.quoi>:last-child{margin-bottom:0}.quoi>.champ{max-width:380px;margin:10px 0 8px}.quoi>.champ>span{font-weight:700;font-size:1rem}.quoi .champ select{border:2px solid var(--d)}
+.quoi dl{margin-bottom:6px}.quoi dl>div{grid-template-columns:140px minmax(0,1fr);padding:11px 0;border-color:#d5dde5}.quoi dl>div:last-child{border-bottom:0}.quoi dt{color:#46607a}.quoi dd small{display:block}.quoi dd{min-width:0}
+.quoi small,.quoi .nc,.quoi .gris,.ou2 small{color:#46607a}
+.quoi .site{font-size:1.16rem;padding:0}.quoi .pts{list-style:none;padding:0}.quoi .pts li{background:var(--t);padding:9px 14px;margin-bottom:6px}
+.quoi strong.oui,.quoi strong.pas{display:inline-block;margin-top:8px;padding:7px 14px;font-size:1.1rem;color:#fff;background:#17692c}.quoi strong.pas{background:#9a3412}
+.quoi .lien{display:inline-block;margin-top:8px;padding:8px 14px;border:2px solid var(--d);color:var(--d);background:#fff;font-weight:700;text-decoration:none;text-align:start}.quoi .lien:hover{background:var(--d);color:#fff}
+[data-c] .carte path{fill:var(--t);stroke:var(--d)}
+[data-c] .noms a,[data-c] .villes a{color:var(--d)}
+.lm li{padding:2px 0}
 .carteB{display:block;width:100%;max-width:330px;margin:0 auto 12px;background:none;border:0;padding:0}.villes a{overflow-wrap:anywhere;text-align:end}
-h1 b{color:#143f6b}
 .chapo{font-size:1.06rem;max-width:46em}
 .fiche{border-top:3px solid #143f6b;margin-top:18px}
 .fiche li{border-bottom:1px solid #cfd5da}
@@ -119,11 +130,12 @@ h1 b{color:#143f6b}
 dialog{border:0;border-radius:0;padding:0;width:min(780px,100vw);max-width:100vw;max-height:88vh;color:#222}
 dialog[open]{display:flex;flex-direction:column}
 dialog::backdrop{background:rgba(0,0,0,.6)}
-.hf{display:flex;justify-content:space-between;align-items:center;gap:16px;background:#143f6b;color:#fff;padding:12px 20px}
+.hf{display:flex;justify-content:space-between;align-items:center;gap:16px;background:var(--d);color:#fff;padding:12px 20px}
 .hf p{margin:0;font-size:.93rem}.hf h2{margin:0;font-size:1.2rem}
-.hf .x{background:#fff;color:#143f6b;border:0;border-radius:0;padding:9px 14px;font-weight:700}
+.hf .x{background:#fff;color:var(--d);border:0;border-radius:0;padding:9px 14px;font-weight:700}
 .cf{overflow:auto;padding:20px;flex:1}
 .pf{border-top:1px solid #cfd5da;padding:10px 20px;text-align:end}.pf button{background:none;border:0;color:#0a55a3;text-decoration:underline;padding:8px 0}
+.cf h3{color:var(--d)}.cf dt{color:#46607a}.cf small,.cf .nc,.cf .gris{color:#46607a}.cf .tab thead th{background:var(--d);color:#fff}.cf .calc output{color:var(--d)}
 .note{background:#fff3d6;padding:10px 14px}
 dl{margin:0 0 14px}dl>div{display:grid;grid-template-columns:170px 1fr;gap:16px;border-bottom:1px solid #cfd5da;padding:10px 0}
 dt{font-weight:700}dd{margin:0}dd small,.pts small,.sites small{display:block}
@@ -142,15 +154,15 @@ details{border-bottom:1px solid #cfd5da}summary{padding:12px 0;cursor:pointer;fo
 .coef li{display:flex;gap:14px;padding:4px 0}.lp li{display:flex;justify-content:space-between;gap:14px;border-bottom:1px solid #cfd5da;padding:9px 0}
 #papier{display:none}
 
-@media(max-width:900px){.doms{grid-template-columns:repeat(3,1fr)}.villesP,.tetiere,.etu{grid-template-columns:1fr;gap:20px}.tetiere img{order:-1;max-height:180px}.cote{max-width:360px}}
+@media(max-width:900px){.doms{grid-template-columns:repeat(3,1fr)}.page,.villesP,.tetiere{grid-template-columns:1fr;gap:20px}.tetiere img{order:-1;max-height:180px}.bande{gap:0}.cote{max-width:360px}}
 @media(max-width:680px){
 h1{font-size:1.4rem}.in,main{padding-inline:14px}main{padding-top:18px}
 #tete .in{gap:0 12px}.logo{flex:1;padding:10px 0;font-size:1.1rem}.men{order:3;width:100%;margin:0;justify-content:space-between;gap:8px}.men a{padding:8px 0 7px}
 .outils{flex-direction:column;align-items:stretch;gap:12px}.outils .champ:not(.large){width:auto}
-.doms{grid-template-columns:1fr 1fr;gap:18px 12px}.doms b{font-size:1rem;margin-top:6px}
-.ecoles .th{display:none}.ecoles ul{border-top:3px solid #143f6b}.ecoles a{display:block;padding:12px 0}.ecoles a>span{display:inline}.ecoles .qui{display:block!important}.ecoles .di{display:none!important}.ecoles .du::before{content:" – "}.ecoles .se{display:block!important}.ecoles i{display:inline}.ecoles .se:not(:has(i)){display:none!important}
+.doms{grid-template-columns:1fr 1fr;gap:18px 12px}.doms b{font-size:1rem;padding:9px 10px 2px}.doms span{padding:0 10px 10px}
+.ecoles .th{display:none}.ecoles ul{border-top:3px solid var(--d)}.ecoles a{display:block;padding:12px 0}.ecoles a>span{display:inline}.ecoles .qui{display:block!important}.ecoles .di{display:none!important}.ecoles .du::before{content:" – "}.ecoles .se{display:block!important}.ecoles i{display:inline}.ecoles .se:not(:has(i)){display:none!important}
 .fiche button,.fiche li>div,.fiche.deux button{grid-template-columns:104px 1fr;gap:2px 12px}.fiche .l{grid-column:2;text-align:start}
-dialog{width:100vw;height:100%;max-height:100%;margin:0}.duo,dl>div{grid-template-columns:1fr;gap:4px}.route>li{padding:20px 0 22px}.ph h2{display:block;font-size:1.5rem}.ph .site{display:inline-block}.ph .champ{flex:1 1 100%}.ph select{font-size:1.25rem}.ph select,.ph .champ{max-width:100%}.det{margin-inline-start:0}.det dl{grid-template-columns:1fr;gap:12px}.ou2{margin-top:0}.grand,.suite{font-size:1.12rem}.ans li{font-size:.8rem;padding-inline-start:3px}.ruban li{grid-template-columns:1fr}.ruban small{grid-column:1}.calc div{flex-wrap:wrap}
+dialog{width:100vw;height:100%;max-height:100%;margin:0}.duo,dl>div{grid-template-columns:1fr;gap:4px}.route>li{grid-template-columns:1fr}.qd{padding:12px 14px}.qd h2{margin:0 0 2px}.qd h2 span{font-size:1.7rem}.route>li:not(:last-child) .qd::after{display:none}.quoi{padding:4px 14px 14px}.quoi dl>div{grid-template-columns:1fr;gap:1px}.bande>div{padding:18px 16px}.bande h1{font-size:1.35rem}.bande h1 b{font-size:2.1rem}.ruban li{grid-template-columns:1fr}.ruban small{grid-column:1}.calc div{flex-wrap:wrap}
 .noms,.villesP .noms{columns:2}.noms.longs{columns:1}
 .tab th,.tab td{padding:7px 6px;overflow-wrap:anywhere}.tab td,.tab thead th{white-space:nowrap}.tab tbody th{font-weight:400}
 h1,h2,.ecoles a,.fiche .v,.fiche .c{overflow-wrap:anywhere}
@@ -192,7 +204,7 @@ const T = {
   site: ['Site d’inscription', 'موقع التسجيل'], siteNon: ['Site non trouvé', 'الموقع غير متوفر'], nouvelle: ['nouvelle fenêtre', 'نافذة جديدة'], dates: ['Les dates', 'التواريخ'], datesS: ['Dernière session connue. Pour {0}, attendez la note officielle.', 'آخر دورة معروفة. بالنسبة إلى {0}، انتظر المذكرة الرسمية.'], datesS2: ['Vérifiez toujours la date sur le site officiel.', 'تحقق دائما من التاريخ في الموقع الرسمي.'], datesNon: ['Dates pas trouvées dans nos sources.', 'لم نجد التواريخ في مصادرنا.'], jusqu: ['Jusqu’au {0}', 'إلى غاية {0}'], frais: ['Frais de dossier', 'مصاريف الملف'], choix: ['Nombre de choix', 'عدد الاختيارات'], papiers: ['Papiers à préparer', 'الوثائق المطلوبة'], apres: ['Après les résultats', 'بعد النتائج'], qui: ['Qui peut s’inscrire', 'من يمكنه التسجيل'],
   dIns: ['Inscription au concours', 'الترشيح'], dPre: ['Liste des présélectionnés', 'لائحة المنتقين'], dConv: ['Convocation', 'الاستدعاء'], dConf: ['Confirmation', 'التأكيد'], dEcr: ['Épreuve écrite', 'الاختبار الكتابي'], dOral: ['Oral', 'الاختبار الشفوي'], dRes: ['Résultats', 'النتائج'], dInsD: ['Dépôt du dossier à l’école', 'إيداع الملف بالمدرسة'], dAme: ['Dernier jour pour améliorer son choix', 'آخر أجل لتحسين الاختيار'], dAtt: ['Fin de la liste d’attente', 'نهاية لائحة الانتظار'], dPap: ['Dernier jour du dossier papier', 'آخر أجل للملف الورقي'], dOuv: ['Ouverture des inscriptions', 'انطلاق التسجيل'], dClo: ['Dernier jour pour s’inscrire', 'آخر أجل للتسجيل'],
   parc: ['Votre parcours, du bac au métier', 'مسارك من البكالوريا إلى المهنة'], parcS: ['Années calculées pour un bac {0}, sans redoublement.', 'سنوات محسوبة لبكالوريا {0} دون تكرار.'], e1: ['Votre bac', 'شعبتك'], e2: ['L’inscription', 'الترشيح'], e3: ['La sélection', 'الانتقاء'], e4: ['Les études', 'الدراسة'], e5: ['Le diplôme et le métier', 'الدبلوم والمهنة'], ouE: ['Où étudier', 'أين تدرس'],
-  bacA: ['Bac {0}', 'بكالوريا {0}'], monBacQ: ['Votre bac est-il accepté ?', 'هل شعبتك مقبولة؟'], choisir: ['Choisissez votre série', 'اختر شعبتك'], vSer: ['Voir toutes les séries', 'عرض كل الشعب'], ecritLe: ['Écrit : {0}', 'الكتابي: {0}'], oralLe: ['Oral : {0}', 'الشفوي: {0}'], apI: ['Ingénieur : après un cycle ingénieur.', 'مهندس: بعد سلك المهندسين.'], enAn: ['En {0} :', 'في {0}:'], datesPas: ['dates pas encore connues', 'التواريخ غير معروفة بعد'], ecritJ: ['écrit le {0}', 'الاختبار الكتابي يوم {0}'], oralJ: ['oral le {0}', 'الاختبار الشفوي يوم {0}'], ecritP: ['écrit, plusieurs dates', 'الاختبار الكتابي، عدة تواريخ'], oralP: ['oral, plusieurs dates', 'الاختبار الشفوي، عدة تواريخ'], jAi: ['J’ai', 'عندي'], unBac: ['un bac', 'بكالوريا'], unBacT: ['un bac, toutes séries', 'بكالوريا من أي شعبة'], leNiv: ['le niveau bac', 'مستوى البكالوريا'], bacNiv: ['un bac ou le niveau bac', 'بكالوريا أو مستوى البكالوريا'], leBac: ['Le bac', 'البكالوريا'], pasOb: ['n’est pas obligatoire', 'غير إجبارية'], jeMi: ['Je m’inscris', 'أسجل'], jeMi0: ['Je m’inscris :', 'أسجل:'], sur: ['sur', 'في'], siteNon0: ['site d’inscription pas trouvé', 'لم نجد موقع التسجيل'], selNon: ['Sélection :', 'الانتقاء:'], jEntre: ['J’entre', 'ألتحق'], sansC: ['sans concours', 'بدون مباراة'], onCh: ['On me choisit', 'يتم انتقائي'], inconnu0: ['méthode pas trouvée dans nos sources', 'لم نجد الطريقة في مصادرنا'], jePasse: ['Je passe', 'ينتظرني'], jePasseF: ['Je passe', 'تنتظرني'], jEtudie: ['J’étudie', 'أدرس'], aV: ['à {0}', 'في {0}'], dansV: ['dans {0}', 'في {0}'], jObt: ['J’obtiens', 'أحصل على'], finE: ['À la fin :', 'في النهاية:'], dipNon: ['diplôme pas trouvé dans nos sources', 'لم نجد اسم الدبلوم في مصادرنا'], jeDev: ['Je peux devenir', 'مهنة ممكنة:'], jeDevs: ['Je peux devenir', 'مهن ممكنة:'], ou: [' ou ', ' أو '], totS: ['Au plus tôt en {0}, sans redoublement.', 'في {0} على أقرب تقدير، دون تكرار.'], plusD: ['Plusieurs dates', 'عدة تواريخ'], dateNC: ['Date pas trouvée', 'التاريخ غير متوفر'], deA: ['De {0} à {1}', 'من {0} إلى {1}'], tot: ['Au plus tôt en {0}', 'في {0} على أقرب تقدير'], vSel: ['Voir le détail de la sélection', 'عرض تفاصيل الانتقاء'],
+  bacA: ['Bac {0}', 'بكالوريا {0}'], monBacQ: ['Votre bac est-il accepté ?', 'هل شعبتك مقبولة؟'], choisir: ['Choisissez votre série', 'اختر شعبتك'], vSer: ['Voir toutes les séries', 'عرض كل الشعب'], ecritLe: ['Écrit : {0}', 'الكتابي: {0}'], oralLe: ['Oral : {0}', 'الشفوي: {0}'], apI: ['après un cycle ingénieur', 'بعد سلك المهندسين'], plusD: ['Plusieurs dates', 'عدة تواريخ'], dateNC: ['Date pas trouvée', 'التاريخ غير متوفر'], deA: ['De {0} à {1}', 'من {0} إلى {1}'], tot: ['Au plus tôt en {0}', 'في {0} على أقرب تقدير'], vSel: ['Voir le détail de la sélection', 'عرض تفاصيل الانتقاء'],
   periode: ['Période', 'الفترة'], datesP: ['Voir toutes les dates et les papiers', 'عرض كل التواريخ والوثائق'], hSeu: ['Seuils des écoles', 'عتبات الانتقاء'], vSeuT: ['Voir les seuils de toutes les écoles', 'عرض عتبات كل المدارس'],
   nc: ['à confirmer', 'يجب التأكد'], ncT: ['À confirmer auprès de l’école.', 'يجب التأكد لدى المدرسة.'], avisDe: ['avis de {0}', 'إعلان {0}'],
   speAnc: ['Liste de {0} : à vérifier auprès de l’école.', 'لائحة سنة {0}: يجب التأكد لدى المدرسة.'], speEcole: ['Chaque école publie sa liste sur son site.', 'تنشر كل مدرسة لائحتها في موقعها.'], estSpe: ['Différentes selon la ville', 'تختلف حسب المدينة'], inc: ['Liste incomplète.', 'اللائحة غير كاملة.'],
@@ -226,7 +238,6 @@ const compte = (c, n) => { const [f, a] = T[c]; return k() ? (n === 1 ? a[0] : n
 const plat = s => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u064b-\u0652]/g, '').replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/[’']/g, ' ');
 const jour = iso => { const [a, m, j] = iso.split('-').map(Number); return k() ? `${j} ${MOIS[m - 1][1]} ${a}` : `${j === 1 ? '1er' : j}\u00a0${MOIS[m - 1][0]} ${a}`; };
 const periode = (a, b) => { if (a === b) return jour(a); const j = z => +z.slice(8), pr = z => !k() && j(z) === 1 ? '1er' : j(z), m = z => MOIS[+z.slice(5, 7) - 1][k()], y = b.slice(0, 4), mem = a.slice(0, 7) === b.slice(0, 7), an = a.slice(0, 4) === y ? '' : ' ' + a.slice(0, 4); return k() ? `من ${j(a)}${mem ? '' : ' ' + m(a) + an} إلى ${j(b)} ${m(b)} ${y}` : `du ${pr(a)}${mem ? '' : '\u00a0' + m(a) + an} au ${pr(b)}\u00a0${m(b)} ${y}`; };
-const maj = v => k() ? v : v.charAt(0).toUpperCase() + v.slice(1);
 const DATE = /^\d{4}-\d\d-\d\d$/, vg = () => k() ? '، ' : ', ';
 
 /* ---------- domaines ---------- */
@@ -247,7 +258,8 @@ let VU = [0, 0], SRC = null;
 const vu = e => { VU[e[5] === 'A' ? 0 : 1]++; };
 const marque = e => { vu(e); return e[5] !== 'A' ? ` <span class="nc">${t('nc')}</span>` : e[2] < AN ? ` <span class="nc an">${t('avisDe', e[2])}</span>` : ''; };
 const f = (d, c) => { const l = d.f[c] || []; if (l.length < 2) return l; const m = l.reduce((a, e) => e[2] > a ? e[2] : a, ''); const o = l.filter(e => e[2] === m); return o; };
-const prec = e => e[1] ? `<small>${esc(x(e[1]))}</small>` : '';
+/* l'année de l'avis est déjà dite par marque() : la précision ne la répète pas */
+const prec = e => { let z = e[1] ? x(e[1]) : ''; if (e[5] === 'A' && e[2] < AN) z = z.replace(/(^|\. ?)(Avis de|إعلان) \d{4}\.?$/, ''); return z ? `<small>${esc(z)}</small>` : ''; };
 const ligne = (c, h) => h ? `<div><dt>${t(c)}</dt><dd>${h}</dd></div>` : '';
 const dl = (...l) => { const h = l.join(''); return h ? `<dl>${h}</dl>` : ''; };
 const regles = (d, r) => (d.f['règle'] || []).filter(e => e[6] === r);
@@ -308,7 +320,7 @@ const FEN = {
     const ta = ['hommes', 'femmes'].map((z, n) => (d.f['taille ' + z] || []).slice(-1).map(e => t(n ? 'tF' : 'tH', esc(e[0])) + marque(e))[0]).filter(Boolean).join('<br>');
     const ser = g.length ? (g.length === 1 ? puces(codes(g[0][0])) + marque(g[0]) + prec(g[0]) : g.map(e => `<h4>${esc(x(e[1]) || t('bacs'))}${marque(e)}</h4>${puces(codes(e[0]))}`).join('')) : F[i] ? `<p>${t('serVoir')}</p>` : '';
     const reste = dl(court1 ? ligne('bacs', court1) : '', ligne('anBac', f(d, 'année du bac').map(e => esc(x(e[0])) + marque(e) + prec(e)).join('<br>')), ligne('age', age), ligne('moy', f(d, 'moyenne minimale').map(e => `<bdi dir="ltr">${esc(e[0])}/20</bdi>` + marque(e) + prec(e)).join('<br>')), ligne('taille', ta));
-    if (court1 !== undefined) return reste + ul(regles(d, 'Conditions'));
+    if (court1) return reste + ul(regles(d, 'Conditions'));
     return `${F[i] && d.niveau !== 'Bac' ? `<p class="fort">${t(d.niveau === 'Sans bac' ? 'niveauB' : d.niveau === 'Niveau bac' ? 'niveau' : 'bacOuN')}</p>` : ''}${ser ? `<h3>${t('bacs')}</h3>${ser}` : ''}${reste}${regles(d, 'Conditions').length ? `<h3>${t('autresC')}</h3>${ul(regles(d, 'Conditions'))}` : ''}`; }],
   seuils: ['fSeuils', i => { const d = F[i], tab = d.se ? `<p>${t('seuilsS')}</p>${tabSeuils(i)}` : `<p>${t('seuilNon')}.</p>`;
     return tab + (calculable(d) ? `<form class="calc" id="calc"><h3>${t('calcH')}</h3><p class="gris">${t('calcF')}</p><div><label>${t('nat')}<input name="n" inputmode="decimal" autocomplete="off" maxlength="5"></label><label>${t('reg')}<input name="r" inputmode="decimal" autocomplete="off" maxlength="5"></label><output aria-live="polite">–</output></div></form>` : ''); }],
@@ -318,7 +330,7 @@ const FEN = {
   ins: ['fIns', i => { const d = formation(i), a = (d.f['adresse de candidature'] || []).filter(e => e[0]), ru = ruban(d), q = f(d, 'qui peut déposer'), der = ru.length ? ru.reduce((m, z) => (z[1] || z[0]) > m ? z[1] || z[0] : m, '') : '';
     const sites = a.length ? a.slice(0, 3).map(e => adr(e) + marque(e) + prec(e)).join('') : `<p class="gris">${t('siteNon')}</p>`;
     const pc = d.pc || [], pa = [0, 1, 2].map(m => { const l = pc.filter(p => p[0] === m); return l.length ? `<h4>${t('m' + m)}</h4><ul class="pts">${l.map(p => `<li>${esc(fin(k() ? p[2] : p[1]))}</li>`).join('')}</ul>` : ''; }).join('');
-    return `${q.map(e => `<p class="chapo">${esc(x(e[0]))}.${e[1] ? ' ' + esc(x(e[1])) + '.' : ''}${marque(e)}</p>`).join('')}<h3>${t('site')}</h3><div class="sites">${sites}</div><h3>${t('dates')}</h3>${ru.length ? `<p class="gris">${der.slice(0, 4) < PROCH ? t('datesS', PROCH) : t('datesS2')}</p><ol class="ruban">${ru.map(([a0, b0, n, e, e0]) => `<li><b>${b0 ? periode(a0, b0) : jour(a0)}</b><span>${t(n)}${marque(e)}</span>${prec(e)}${e0 && e0 !== e && e0[1] ? prec(e0) : ''}</li>`).join('')}</ol>` : `<p class="gris">${t('datesNon')}</p>`}${ul(regles(d, 'Dates'))}${dl(ligne('frais', f(d, 'frais de dossier').map(e => nb(e[0]) + '\u00a0' + esc(x(e[1])) + marque(e)).join('<br>')), ligne('choix', f(d, 'nombre de choix').map(e => esc(e[0]) + marque(e) + prec(e)).join('<br>')))}${ul(regles(d, 'Candidature'))}${plier(t('papiers'), pa)}${plier(t('apres'), ul(regles(d, 'Après les résultats')))}`; }],
+    return `${q.map(e => `<p class="chapo">${esc(x(e[0]))}.${e[1] ? ' ' + esc(x(e[1])) + '.' : ''}${marque(e)}</p>`).join('')}<h3>${t('site')}</h3><div class="sites">${sites}</div><h3>${t('dates')}</h3>${ru.length ? `<p class="gris">${der.slice(0, 4) < PROCH ? t('datesS', PROCH) : t('datesS2')}</p><ol class="ruban">${ru.map(([a0, b0, n, e, e0]) => `<li><b class="date">${b0 ? periode(a0, b0) : jour(a0)}</b><span>${t(n)}${marque(e)}</span>${prec(e)}${e0 && e0 !== e && e0[1] && prec(e0) !== prec(e) ? prec(e0) : ''}</li>`).join('')}</ol>` : `<p class="gris">${t('datesNon')}</p>`}${ul(regles(d, 'Dates'))}${dl(ligne('frais', f(d, 'frais de dossier').map(e => nb(e[0]) + '\u00a0' + esc(x(e[1])) + marque(e)).join('<br>')), ligne('choix', f(d, 'nombre de choix').map(e => esc(e[0]) + marque(e) + prec(e)).join('<br>')))}${ul(regles(d, 'Candidature'))}${plier(t('papiers'), pa)}${plier(t('apres'), ul(regles(d, 'Après les résultats')))}`; }],
   src: ['fSrc', i => { const d = formation(i), v = new Map(); const aj = (s, p) => { if (!D.src[s]) return; const g = v.get(s) || v.set(s, new Set()).get(s); if (p) String(p).split(/, | et /).forEach(z => g.add(z)); };
     Object.values(d.f).flat().forEach(e => aj(e[3], e[4])); (d.pc || []).forEach(p => aj(p[3], p[4])); (d.pl || []).forEach(p => aj(p[3], p[4])); if (d.ss) d.ss[0].forEach(s => aj(s, d.ss[1])); if (d.pg) aj('guide-2026', d.pg); if (d.sg) aj('guide-2026', d.sg);
     const off = s => /^(Note|Avis|Guide du candidat|Annexe|Calendrier|Communiqué)/i.test(s[3]) && !/priv/i.test(s[3]);
@@ -374,58 +386,24 @@ const seuilT = i => { const d = F[i]; if (!d.se) return null; const y = d.se.red
 /* ---------- la page d'une école : le parcours de l'élève, en cinq étapes datées ---------- */
 const lienF = (w, c) => `<button type="button" class="lien" data-f="${w}" aria-haspopup="dialog">${t(c)}</button>`;
 /* une date passée est toujours présentée comme celle de la dernière session */
-const enAn = (h, d, l) => { const y = d.slice(0, 4), z = new RegExp('\\s' + y + '$'); return grand(`${t('enAn', y)} ${h.replace(z, '')}${l}`); };
-const marqueD = e => { const m = marque(e); return m.includes('nc an') ? '' : m; };
-const suite = y => !y || y < PROCH ? `<p class="suite">${t('enAn', PROCH)} ${t('datesPas')}</p>` : '';
+const quand = l => { const u = [...new Set(l.map(z => z[0]))], z = l[0]; return !z ? '' : (u.length > 1 ? t('plusD') : t(z[1], jour(z[0]))) + (l.some(y => y[2][5] !== 'A') ? ` (${t('nc')})` : '') + (z[0] < PROCH ? `<small>${t('pasEnc', PROCH)}</small>` : ''); };
 const anneesDe = d => { const l = [...new Set((f(d, 'durée').length ? f(d, 'durée').map(e => e[0]) : [d.du ? d.du[0] : '']))], m = l.length === 1 && /^(\d+) ans?$/.exec(l[0]); return m ? +m[1] : 0; };
-/* la page d'une école : six phrases que l'élève peut dire, du bac au métier.
-   Le verbe à gauche, la réponse à droite. [verbe, réponse, détails] */
-const ART = [[/^présélection|^récitation|^visite|^course|^épreuve/, 'une '], [/^écrit|^oral|^entretien|^concours|^test physique/, 'un '], [/^test TAFEM/, 'le '], [/^tests/, 'des ']];
-const bas = v => v.charAt(0).toLowerCase() + v.slice(1);
-const articles = v => bas(v).split(/(, puis |, )/).map(z => { const a = ART.find(y => y[0].test(z)); return a ? a[1] + z : z; }).join('').replace(' et course ', ' et une course ');
-const gris = c => `<span class="gris">${t(c)}</span>`;
-const ouL = l => l.length < 2 ? l.join('') : l.slice(0, -1).join(vg()) + t('ou') + l[l.length - 1];
-const phBac = i => { const d = F[i], sp = parSp(i), tout = !d.series || (!sp && d.series.length === Object.keys(S).length);
-  return d.niveau === 'Sans bac' ? [t('leBac'), t('pasOb')] : [t('jAi'), t(d.niveau === 'Bac' ? (d.series && tout ? 'unBacT' : 'unBac') : d.niveau === 'Niveau bac' ? 'leNiv' : 'bacNiv'), tout ? '' : choixBac(1)]; };
-const phIns = i => { const a = (F[i].f['adresse de candidature'] || []).filter(e => e[0]).slice(0, 2);
-  return a.length ? [t('jeMi'), `${t('sur')} ${a.map(e => adr(e) + marque(e)).join(vg())}`] : [t('jeMi0'), gris('siteNon0')]; };
-const phSel = i => { const d = F[i], e = f(d, 'épreuves')[0], z = f(d, 'sélection')[0], c = z ? (/%|×/.test(z[0]) ? z[1] || (e ? e[0] : 'Sur dossier') : z[0]) : e ? 'Concours' : '', m = z || e ? marque(z || e) : '';
-  if (i === 'ump') return [t('jEntre'), t('sansC')];
-  if (!c) return [t('selNon'), gris('inconnu0')];
-  if (/^(Sur dossier|Sélection|Moyenne)/.test(c)) return [t('onCh'), esc(k() ? (c === 'Sur dossier' ? t('dossier') : x(c)).replace(/^انتقاء /, '').replace(/^المعدل/, 'حسب المعدل') : bas(fin(c).replace(/^Sélection /, '').replace(/^Moyenne/, 'sur la moyenne'))) + m];
-  return [t(k() && c === 'Concours' ? 'jePasseF' : 'jePasse'), esc(k() ? (c === 'Concours' ? t('concours') : x(c)) : fin(articles(c))) + m]; };
-const phEtu = i => { const d = F[i], du = f(d, 'durée'), v = du.length ? du[0][0] : d.du ? d.du[0] : '', l = d.v.map(z => z[0]), m = du.length ? marque(du[0]) : v ? guide() : '';
-  const n = v === '2 ans' && k() ? 'سنتين' : du.length ? dureeT(v) : d.du ? bas(esc(bi(d.du))) : '', ou = d.or || !l.length ? '' : l.length === 1 ? t('aV', esc(nomV(l[0]))) : t('dansV', k() && l.length === 2 ? 'مدينتين' : compte('villes', l.length));
-  return [t('jEtudie'), [n && n + m, ou].filter(Boolean).join(vg())]; };
-const phDip = i => { const d = F[i]; if (!d.di) return [t('finE'), gris('dipNon')];
-  const m = f(d, 'durée').some(e => e[5] === 'A') ? '' : guide(), v = bi(d.di);
-  if (k()) return [t(/^(ال)?(دبلوم|دكتوراه|إجازة|شهادة)/.test(v) ? 'jObt' : 'finE'), esc(v) + m];
-  const a = [[/^Diplôme /, 'le '], [/^Diplômes /, 'les '], [/^Licence/, 'la '], [/^(Doctorat|Brevet)/, 'le ']].find(y => y[0].test(v));
-  return [t(a ? 'jObt' : 'finE'), esc(a ? a[1] + bas(v).replace(', puis diplôme', ', puis le diplôme').replace(' ou licence', ' ou la licence').replace(' ou diplôme', ' ou le diplôme') : bas(v)) + m]; };
-const phMet = i => { const ms = metDe(i), g = ['fst', 'cpge'].includes(i) && ms.some(m => /^Ingénieur/.test(M[m].n[0]));
-  return ms.length ? [t(ms.length > 1 ? 'jeDevs' : 'jeDev'), ouL(ms.map(m => `<a href="#/metier/${m}">${esc(k() ? bi(M[m].n) : bas(bi(M[m].n)))}</a>`)), '', g ? `<p>${t('apI')}</p>` : ''] : null; };
-const grand = h => h ? `<p class="grand">${h}</p>` : '';
-const PHRASES = [
-  i => { const d = F[i], g = (d.f['séries'] || []).filter(e => e[0]), nl = noms(d.series || []), plus = g.length > 1 || nl.length > 7, p = phBac(i), v = p[2] ? verdict(i, 'strong') : '';
-    const l = d.niveau === 'Sans bac' ? '' : (g.length > 1 || !g.length ? t('serVoir') : esc(court(nl, plus ? 4 : 7)) + marque(g[0]) + (g[0][1] && !plus ? prec(g[0]) : '')) + (plus ? '<br>' + lienF('bac', g.length > 1 ? 'vBac' : 'vSer') : '');
-    return [p[0], p[1], p[2], grand(v) + FEN.bac[1](i, l)]; },
-  i => { const d = F[i], r = ruban(d).filter(z => ['dIns', 'dOuv', 'dClo'].includes(z[2])), a = (d.f['adresse de candidature'] || []).filter(e => e[0] && e[1]).slice(0, 2), y = r.length ? r[r.length - 1][1] || r[r.length - 1][0] : '';
-    return [...phIns(i), '', a.map(e => `<p class="gris">${esc(x(e[1]))}</p>`).join('') + (r.length ? r.map(([a0, b0, n, e]) => enAn(b0 ? periode(a0, b0) : n === 'dClo' ? bas(t('jusqu', jour(a0))) : jour(a0), b0 || a0, marqueD(e) + prec(e))).join('') : `<p>${t('datesNon')}</p>`) + suite(y)
-      + dl(ligne('choix', f(d, 'nombre de choix').map(e => esc(e[0]) + marque(e) + prec(e)).join('<br>')), ligne('frais', f(d, 'frais de dossier').map(e => nb(e[0]) + '\u00a0' + esc(x(e[1])) + marque(e)).join('<br>'))) + ul(regles(d, 'Candidature')) + lienF('ins', 'datesP')]; },
-  i => { const d = F[i], z = seuilT(i), s = f(d, 'sélection'), co = Object.keys(d.co || {}).length, rg = regles(d, 'Sélection'), l = ruban(d).filter(z => z[2] === 'dEcr' || z[2] === 'dOral').map(z => [z[0], z[2] === 'dEcr' ? 'ecritJ' : 'oralJ', z[3]]), ty = [...new Set(l.map(z => z[1]))], jr = y => { const q = l.filter(z => z[1] === y), u = new Set(q.map(z => z[0])).size > 1, nc = q.find(z => z[2][5] !== 'A') || q[0]; return enAn(u ? t(y === 'ecritJ' ? 'ecritP' : 'oralP') : t(y, jour(q[0][0])), q[0][0], marqueD(nc[2])); };
-    return [...phSel(i), '', (l.length ? ty.map(jr).join('') + suite(l[l.length - 1][0]) : '') + s.slice(0, 1).map(e => /%|×/.test(e[0]) || !e[1] ? '' : `<p>${esc(x(e[1]))}</p>`).join('')
-      + dl(ligne('epreuves', f(d, 'épreuves').filter(e => !/^Aucune/.test(e[0])).map(e => esc(x(e[0])) + marque(e) + prec(e)).join('<br>')), ligne('elim', f(d, 'note éliminatoire').map(e => esc(x(e[1])) + marque(e)).join('<br>')), z ? ligne('fSeuils', `${z[0]} ${t('seuilAn', z[1])} <small>${t('seuilsS')}</small>${lienF('seuils', 'vSeuils')}`) : calculable(d) ? ligne('calcH', lienF('seuils', 'vCalc')) : '')
-      + ul(rg.map(e => e[1].length > 90 ? [e[0], '', ...e.slice(2)] : e)) + (co || rg.some(e => e[1].length > 90) || s.some(e => /%|×/.test(e[0])) ? lienF('sel', 'vSel') : '')]; },
-  i => { const d = F[i], n = anneesDe(d), z = lignes(i).find(l => l[1] === 'fSpe'), sans = !f(d, 'durée').length && !d.du;
-    return [...phEtu(i), '', `<div class="etu"><div>${n ? `<ol class="ans" aria-label="${t('deA', PROCH, +PROCH + n)}">${Array.from({ length: n + 1 }, (_, y) => `<li>${+PROCH + y}</li>`).join('')}</ol>` : ''}${villesE(i)}${dl(sans ? ligne('duree', gris('inconnu')) : '', z ? ligne('fSpe', z[2] + (z[0] ? '<br>' + lienF('spe', 'vSpe') : '')) : '', ligne('cout', f(d, 'coût annuel').map(e => nb(e[0]) + '\u00a0' + esc(x(e[1])) + marque(e)).join('<br>')))}${ul(regles(d, 'Présentation'))}</div><div class="ou2">${carteE(i)}</div></div>`]; },
-  i => { const n = anneesDe(F[i]); return [...phDip(i), '', n ? `<p>${t('totS', +PROCH + n)}</p>` : '']; },
-  phMet
+const ETAPES = [
+  ['e1', () => t('bacA', PROCH), i => { const d = F[i], a = accepte(i), g = (d.f['séries'] || []).filter(e => e[0]), nl = noms(d.series || []), plus = g.length > 1 || nl.length > 7;
+    const l = (d.niveau === 'Sans bac' ? t('niveauB') : g.length > 1 || !g.length ? t('serVoir') : esc(court(nl, plus ? 4 : 7)) + marque(g[0]) + (g[0][1] && !plus ? prec(g[0]) : '')) + (d.niveau !== 'Bac' && d.niveau !== 'Sans bac' ? `<br>${t(d.niveau === 'Niveau bac' ? 'niveau' : 'bacOuN')}` : '') + (a === null ? '' : '<br>' + verdict(i, 'strong')) + (plus ? '<br>' + lienF('bac', g.length > 1 ? 'vBac' : 'vSer') : '');
+    return (d.series && (parSp(i) || d.series.length < Object.keys(S).length) ? choixBac(1) : '') + FEN.bac[1](i, l); }],
+  ['e2', i => quand(ruban(F[i]).filter(z => z[2] === 'dIns' || z[2] === 'dClo').map(z => [z[1] || z[0], 'jusqu', z[3]])) || t('dateNC'), i => { const d = F[i], a = (d.f['adresse de candidature'] || []).filter(e => e[0]).slice(0, 2), r = ruban(d).filter(z => ['dIns', 'dOuv', 'dClo'].includes(z[2])), seul = r.length === 1 && r[0][2] === 'dClo';
+    return dl(ligne('site', a.length ? a.map(e => `<div>${adr(e) + marque(e) + prec(e)}</div>`).join('') : `<span class="gris">${t('siteNon')}</span>`), seul && !marque(r[0][3]) && !prec(r[0][3]) ? '' : ligne('periode', r.length ? r.map(([a0, b0, n, e]) => `<b class="date">${b0 ? periode(a0, b0) : n === 'dClo' ? t('jusqu', jour(a0)) : jour(a0)}</b>` + marque(e) + prec(e)).join('<br>') : `<span class="gris">${t('datesNon')}</span>`), ligne('choix', f(d, 'nombre de choix').map(e => esc(e[0]) + marque(e) + prec(e)).join('<br>')), ligne('frais', f(d, 'frais de dossier').map(e => nb(e[0]) + '\u00a0' + esc(x(e[1])) + marque(e)).join('<br>'))) + ul(regles(d, 'Candidature')) + lienF('ins', 'datesP'); }],
+  ['e3', i => { const l = ruban(F[i]).filter(z => z[2] === 'dEcr' || z[2] === 'dOral').map(z => [z[0], z[2] === 'dEcr' ? 'ecritLe' : 'oralLe', z[3]]), p = l.length ? l[0][1] : ''; return quand(l.filter(z => z[1] === p)); }, i => { const d = F[i], z = seuilT(i), s = f(d, 'sélection'), co = Object.keys(d.co || {}).length, rg = regles(d, 'Sélection'), dx = ruban(d).filter(y => y[2] === 'dEcr' || y[2] === 'dOral');
+    return dl(ligne('methode', (selT(i) ? `<b class="imp">${selT(i)}</b>` : `<span class="gris">${t('inconnu')}</span>`) + s.map(e => marque(e) + (/%|×/.test(e[0]) ? '' : prec(e))).slice(0, 1).join('')), new Set(dx.map(y => y[2])).size > 1 ? ligne('dates', dx.map(y => `<b class="date">${t(y[2] === 'dEcr' ? 'ecritLe' : 'oralLe', y[1] ? periode(y[0], y[1]) : jour(y[0]))}</b>${marque(y[3])}`).join('<br>')) : '', ligne('epreuves', f(d, 'épreuves').filter(e => !/^Aucune/.test(e[0])).map(e => esc(x(e[0])) + marque(e) + prec(e)).join('<br>')), ligne('elim', f(d, 'note éliminatoire').map(e => esc(x(e[1])) + marque(e)).join('<br>')), z ? ligne('fSeuils', `<b class="imp">${z[0]}</b> ${t('seuilAn', z[1])} <small>${t('seuilsS')}</small>${lienF('seuils', 'vSeuils')}`) : calculable(d) ? ligne('calcH', lienF('seuils', 'vCalc')) : '') + ul(rg.map(e => e[1].length > 90 ? [e[0], '', ...e.slice(2)] : e)) + (co || rg.some(e => e[1].length > 90) || s.some(e => /%|×/.test(e[0])) ? lienF('sel', 'vSel') : ''); }],
+  ['e4', i => { const n = anneesDe(F[i]); return n ? t('deA', PROCH, +PROCH + n) : ''; }, i => { const d = F[i], du = f(d, 'durée'), z = lignes(i).find(l => l[1] === 'fSpe');
+    return dl(ligne('duree', du.length ? du.map(e => `<b class="imp">${dureeT(e[0])}</b>` + marque(e)).join('<br>') : d.du ? `<b class="imp">${esc(bi(d.du))}</b>` + guide() : `<span class="gris">${t('inconnu')}</span>`), z ? ligne('fSpe', z[2] + (z[0] ? '<br>' + lienF('spe', 'vSpe') : '')) : '', ligne('cout', f(d, 'coût annuel').map(e => nb(e[0]) + '\u00a0' + esc(x(e[1])) + marque(e)).join('<br>'))) + ul(regles(d, 'Présentation')); }],
+  ['e5', i => { const n = anneesDe(F[i]); return n ? t('tot', +PROCH + n) : ''; }, i => { const d = F[i], ms = metDe(i);
+    return dl(ligne('diplome', d.di ? `<b class="imp">${esc(bi(d.di))}</b>` + (f(d, 'durée').some(e => e[5] === 'A') ? '' : guide()) : `<span class="gris">${t('inconnu')}</span>`), ms.length ? ligne('mFi', `<ul class="lm">${ms.map(m => `<li><a href="#/metier/${m}">${esc(bi(M[m].n))}</a>${['fst', 'cpge'].includes(i) && /^Ingénieur/.test(M[m].n[0]) ? ` <small>${t('apI')}</small>` : ''}</li>`).join('')}</ul>`) : ''); }]
 ];
-/* la remarque « à confirmer » se place sous la phrase, avant les détails */
-const parcours = i => `<ol class="route" aria-label="${t('parc')}">${PHRASES.map(g => g(i) && corps(() => { const [v, r, c, h] = g(i); return `<div class="ph"><h2><b>${v}</b> <span>${r}</span></h2>${c || ''}</div>¤<div class="det">${h || ''}</div>`; })).filter(Boolean).map(h => { const m = /^<p class="note">.*?<\/p>/.exec(h), z = m ? h.slice(m[0].length) : h; return `<li>${z.replace('¤', '').replace('<div class="det">', '<div class="det">' + (m ? m[0] : ''))}</li>`; }).join('')}</ol>`;
-const carteE = i => F[i].v.length ? `<button type="button" class="carteB" data-f="carte" aria-haspopup="dialog" aria-label="${t('vCarte')}">${carte(F[i].v, { noms: F[i].v.length < 14 })}</button>` : '';
-const villesE = i => { const d = F[i], w = d.web || {}, l = d.v.map(v => v[0]); if (!l.length) return `<p>${t('pasVille')}</p>`;
-  return `${d.or ? `<p class="note">${t('orient')}</p>` : ''}${l.some(v => w[v]) ? `<ul class="villes sites${l.length > 5 ? ' deux' : ''}">${l.map(v => `<li><span>${esc(nomV(v))}</span>${w[v] ? `<a href="http${D.ht.includes(w[v].split('/')[0]) ? 's' : ''}://${esc(w[v])}" target="_blank" rel="noopener noreferrer">${lat(w[v])}<span class="vh"> (${t('nouvelle')})</span></a>` : ''}</li>`).join('')}</ul>` : l.length > 1 || d.or ? `<p>${l.map(v => esc(nomV(v))).join(vg())}</p>` : ''}${d.ad ? `<p>${esc(bi(d.ad))}</p>` : ''}`; };
+const parcours = i => `<ol class="route">${ETAPES.map(([c, q, g], n) => `<li><div class="qd"><h2><span>${n + 1}</span> ${t(c)}</h2><p>${q(i)}</p></div><div class="quoi">${corps(() => g(i))}</div></li>`).join('')}</ol>`;
+const lieux = i => { const d = F[i], w = d.web || {}, l = d.v.map(v => v[0]); if (!l.length) return `<p>${t('pasVille')}</p>`;
+  return `${d.or ? `<p class="note">${t('orient')}</p>` : ''}<button type="button" class="carteB" data-f="carte" aria-haspopup="dialog" aria-label="${t('vCarte')}">${carte(d.v, { noms: l.length < 14 })}</button><ul class="villes">${l.map(v => `<li><span>${esc(nomV(v))}</span>${w[v] ? `<a href="http${D.ht.includes(w[v].split('/')[0]) ? 's' : ''}://${esc(w[v])}" target="_blank" rel="noopener noreferrer">${lat(w[v])}<span class="vh"> (${t('nouvelle')})</span></a>` : ''}</li>`).join('')}</ul>${d.ad ? `<p>${esc(bi(d.ad))}</p>` : ''}`; };
 
 /* ---------- pages ---------- */
 const photo = (c, tot) => { const p = D.PH[c]; return `<img src="${p[0]}" alt="${esc(p[1 + k()])}" width="900" height="600"${tot ? '' : ' loading="lazy"'} decoding="async">`; };
@@ -434,7 +412,7 @@ let LISTE = (lireL('liste') || '').split(' ').filter(i => F[i]);
 const fil = (...l) => `<nav class="fil" aria-label="${t('navL')}"><a href="#/">${t('nDom')}</a>${l.map(([h, n]) => ` <span aria-hidden="true">/</span> <a href="${h}">${esc(n)}</a>`).join('')}</nav>`;
 const enTete = i => sig(i) ? `${k() ? lat(sig(i)) : esc(sig(i))}` : '';
 const uneEcole = i => { const d = F[i], du = f(d, 'durée')[0], z = seuilT(i);
-  return `<li><a href="#/ecole/${i}"><span class="qui">${sig(i) ? `<b>${enTete(i)}</b> <span>${esc(nom(i))}</span>` : `<b>${esc(nom(i))}</b>`}${verdict(i, 'em')}</span><span class="ou">${d.v.length ? esc(court(d.v.map(v => nomV(v[0])), 2)) : t('variable')}</span><span class="du">${du ? dureeT(du[0]) : d.du ? esc(bi(d.du)) : '–'}</span><span class="di">${d.di ? esc(bi(d.di)) : '–'}</span><span class="se">${z ? `<i>${t('fSeuil')} </i>${z[0]} <small>(${z[1]})</small>` : '–'}</span></a></li>`; };
+  return `<li data-c="${DOMS[d.dom].c}"><a href="#/ecole/${i}"><span class="qui">${sig(i) ? `<b>${enTete(i)}</b> <span>${esc(nom(i))}</span>` : `<b>${esc(nom(i))}</b>`}${verdict(i, 'em')}</span><span class="ou">${d.v.length ? esc(court(d.v.map(v => nomV(v[0])), 2)) : t('variable')}</span><span class="du">${du ? dureeT(du[0]) : d.du ? esc(bi(d.du)) : '–'}</span><span class="di">${d.di ? esc(bi(d.di)) : '–'}</span><span class="se">${z ? `<i>${t('fSeuil')} </i><b>${z[0]}</b> <small>(${z[1]})</small>` : '–'}</span></a></li>`; };
 const ecoles = l => `<div class="ecoles"><p class="th" aria-hidden="true"><span>${t('ecole')}</span><span>${t('ville')}</span><span>${t('duree')}</span><span>${t('diplome')}</span><span>${t('fSeuil')}</span></p><ul>${[...l].sort((a, b) => (accepte(a) === false) - (accepte(b) === false)).map(uneEcole).join('')}</ul>${l.some(i => F[i].se) ? `<p class="gris">${t('seuilsN')}</p>` : ''}</div>`;
 const metiers = l => `<ul class="noms">${l.map(m => `<li><a href="#/metier/${m}">${esc(bi(M[m].n))}</a></li>`).join('')}</ul>`;
 const ORI = ['Oujda', 'Nador', 'Berkane', 'Driouch', 'Jerada', 'Taourirt', 'Guercif', 'Figuig', 'Touissit'];
@@ -442,22 +420,22 @@ const dansVille = v => TOUTES.filter(i => F[i].v.some(z => z[0] === v) && (!F[i]
 const VILLES = Object.keys(D.V).filter(v => dansVille(v).length);
 const choixBac = q0 => `<label class="champ"><span>${t(q0 ? 'monBacQ' : 'monBac')}</span><select id="bac"><option value="">${t(q0 ? 'choisir' : 'tousBacs')}</option>${[['gens', c => !c.startsWith('PRO-')], ['pros', c => c.startsWith('PRO-')]].map(([g, q]) => `<optgroup label="${t(g)}">${Object.keys(S).filter(q).map(c => `<option value="${c}"${c === BAC ? ' selected' : ''}>${esc(bi(S[c]))}</option>`).join('')}</optgroup>`).join('')}</select></label>`;
 const nombre = d => d.n < 10 ? compte('ecoles', d.l.filter(i => accepte(i) !== false).length) : d.n === 10 ? compte('etabs', D.PV.R.length + D.PV.U.length + D.PV.E.length) : bi(T.minhaty);
-const doms = () => `<ul class="doms">${DOMS.map((d, n) => `<li><a href="#/${d.r}">${photo(d.c, n < 4)}<b>${esc(bi(d.nom))}</b><span>${nombre(d)}</span></a></li>`).join('')}</ul>`;
+const doms = () => `<ul class="doms">${DOMS.map((d, n) => `<li data-c="${d.c}"><a href="#/${d.r}">${photo(d.c, n < 4)}<b>${esc(bi(d.nom))}</b><span>${nombre(d)}</span></a></li>`).join('')}</ul>`;
 const villesP = () => `<div class="villesP"><div>${carte(VILLES.map(v => [v, dansVille(v).length]), { noms: true, lien: true })}</div><ul class="noms">${VILLES.map(v => [nomV(v), v]).sort((a, b) => a[0].localeCompare(b[0], k() ? 'ar' : 'fr')).map(([n, v]) => `<li><a href="#/ville/${encodeURIComponent(v)}">${esc(n)}</a> (${dansVille(v).length})</li>`).join('')}</ul></div>`;
 /* « Ma liste » : les écoles gardées, côte à côte */
 const comparer = l => `<div class="defile" tabindex="0" role="region" aria-label="${t('compare')}"><table class="compare"><thead><tr><td></td>${l.map(i => `<th scope="col"><a href="#/ecole/${i}">${enTete(i) || esc(nom(i))}</a><button type="button" class="lien" data-r="${i}">${t('retirer')}<span class="vh"> ${esc(tit(i))}</span></button></th>`).join('')}</tr></thead><tbody>${['fCarte', 'duree', 'diplome', 'bacs', 'fSeuils', 'fSel', 'inscr'].map(c => `<tr><th scope="row">${t(c)}</th>${l.map(i => { const z = lignes(i).find(y => y[1] === c); return `<td>${z ? z[2] : '–'}</td>`; }).join('')}</tr>`).join('')}</tbody></table></div>`;
 
 const pages = {
   accueil: () => [t('h1'), `<h1 tabindex="-1">${t('h1')}</h1><div class="outils"><label class="champ large"><span>${t('cher')}</span><input id="q" type="search" placeholder="${t('cherEx')}" autocomplete="off"></label>${choixBac()}</div><div id="liste">${accueilBas()}</div>`],
-  domaine: d => [bi(d.nom), `${fil()}<div class="tetiere"><div><h1 tabindex="-1">${esc(bi(d.nom))}</h1>${d.n < 10 ? `<p>${t('cliquez')}</p>${choixBac()}` : ''}</div>${photo(d.c, 1)}</div>${d.n < 10 ? `${ecoles(d.l)}${metDom(d.n).length ? `<h2>${t('mDom')}</h2>${metiers(metDom(d.n))}` : ''}` : d.n === 10 ? prive(d) : aides(d)}`],
+  domaine: d => [bi(d.nom), `<div data-c="${d.c}">${fil()}<div class="tetiere bande"><div><h1 tabindex="-1">${esc(bi(d.nom))}</h1>${d.n < 10 ? `<p>${t('cliquez')}</p>${choixBac()}` : ''}</div>${photo(d.c, 1)}</div>${d.n < 10 ? `${ecoles(d.l)}${metDom(d.n).length ? `<h2>${t('mDom')}</h2>${metiers(metDom(d.n))}` : ''}` : d.n === 10 ? prive(d) : aides(d)}</div>`],
   metiers: () => [t('nMet'), `<h1 tabindex="-1">${t('nMet')}</h1><p>${t('hMetS')}</p>${DOMS.slice(0, 10).filter(d => metDom(d.n).length).map(d => `<h2>${esc(bi(d.nom))}</h2>${metiers(metDom(d.n))}`).join('')}`],
   metier: m => { const e = M[m], n = F[e.e[0]].dom; return [bi(e.n), `${fil(['#/metiers', t('nMet')])}<h1 tabindex="-1">${esc(bi(e.n))}</h1><p class="chapo">${esc(bi(e.t))}</p><h2>${t('mEc')}</h2>${ecoles(e.e)}<h2>${t('mAu')}</h2>${metiers(metDom(n).filter(z => z !== m))}`]; },
   villes: () => [t('nVil'), `<h1 tabindex="-1">${t('nVil')}</h1><p>${t('parVilleS')}</p>${villesP()}`],
   ville: v => [t('villeH', nomV(v)), `${fil(['#/villes', t('nVil')])}<h1 tabindex="-1">${esc(t('villeH', nomV(v)))}</h1><p>${t('villeS')}</p><div class="outils">${choixBac()}</div>${ecoles(dansVille(v))}`],
   liste: () => [t('nLis'), `<h1 tabindex="-1">${t('nLis')}</h1>${LISTE.length ? `<p>${t('lisS')}</p>${comparer(LISTE)}` : `<p>${t('lisV')}</p>`}`],
-  ecole: i => { const d = F[i], m = DOMS[d.dom], g = LISTE.includes(i); return [tit(i), `${fil(['#/' + m.r, bi(m.nom)])}<div class="tetiere"><div><h1 tabindex="-1">${sig(i) ? `<b>${enTete(i)}</b> ` : ''}${esc(nom(i))}</h1><p class="chapo">${esc(bi(d.pr))}</p><p class="actes"><button type="button" class="bt" id="garder" aria-pressed="${g}">${t(g ? 'garde' : 'garder')}</button><button type="button" class="lien" id="impr">${t('imprimer')}</button><button type="button" class="lien" data-f="src" aria-haspopup="dialog">${t('fSrc')}</button></p></div>${photo(m.c, 1)}</div>
-${parcours(i)}
-<h2>${t('autres')}</h2><ul class="noms longs">${m.l.filter(j => j !== i).map(j => `<li><a href="#/ecole/${j}">${sig(j) ? `<b>${enTete(j)}</b> ` : ''}${esc(nom(j))}</a></li>`).join('')}</ul>`]; },
+  ecole: i => { const d = F[i], m = DOMS[d.dom], g = LISTE.includes(i); return [tit(i), `<div data-c="${m.c}">${fil(['#/' + m.r, bi(m.nom)])}<div class="tetiere bande"><div><h1 tabindex="-1">${sig(i) ? `<b>${enTete(i)}</b> ` : ''}${esc(nom(i))}</h1><p class="chapo">${esc(bi(d.pr))}</p><p class="actes"><button type="button" class="bt" id="garder" aria-pressed="${g}">${t(g ? 'garde' : 'garder')}</button><button type="button" class="lien" id="impr">${t('imprimer')}</button><button type="button" class="lien" data-f="src" aria-haspopup="dialog">${t('fSrc')}</button></p></div>${photo(m.c, 1)}</div>
+<div class="page"><section><h2>${t('parc')}</h2><p class="gris">${t('parcS', PROCH)}</p>${parcours(i)}</section><section class="ou2"><h2>${t('ouE')}</h2>${corps(() => lieux(i))}</section></div>
+<h2>${t('autres')}</h2><ul class="noms longs">${m.l.filter(j => j !== i).map(j => `<li><a href="#/ecole/${j}">${sig(j) ? `<b>${enTete(j)}</b> ` : ''}${esc(nom(j))}</a></li>`).join('')}</ul></div>`]; },
   seuils: () => [t('hSeu'), `${fil()}<h1 tabindex="-1">${t('hSeu')}</h1><p>${t('seuilsS')}</p>${TOUTES.filter(i => F[i].se).map(i => plier(esc((sig(i) ? sig(i) + ' ' : '') + nom(i)), tabSeuils(i) + `<a href="#/ecole/${i}">${t('ouvrir')}</a>`)).join('')}`],
   apropos: () => [t('apropos'), `<div class="texte"><h1 tabindex="-1">${t('apropos')}</h1>${T.ap[k()].map(p => `<p>${fin(p).replace('{0}', PROCH)}</p>`).join('')}<p>${D.relu ? t('relu', jour(D.relu)) : t('reluN')}</p><h2>${t('credits')}</h2><p>${t('photosS')}</p><ul>${Object.values(D.PH).map(p => `<li>${esc(p[1 + k()])}${k() ? ': ' : '\u00a0: '}<bdi lang="en">${esc(p[3])}</bdi>, <a href="${esc(p[5])}" target="_blank" rel="noopener noreferrer"><bdi lang="en">${esc(p[4])}</bdi><span class="vh"> (${t('nouvelle')})</span></a></li>`).join('')}</ul></div>`]
 };
@@ -474,7 +452,7 @@ const aides = d => rangs(Object.entries(FA).map(([i, a]) => [`data-a="${i}"`, bi
 let retour = null;
 function corps(g) { VU = [0, 0]; let h = g(); if (VU[1] > 1 && !VU[0]) h = `<p class="note">${t('ncT')}</p>` + h.split(` <span class="nc">${t('nc')}</span>`).join(''); return h; }
 function ouvrir(titre, sous, h, suite) {
-  const d = $('fen'); d.innerHTML = `<div class="hf"><div><p>${esc(sous)}</p><h2 id="tf" tabindex="-1">${esc(titre)}</h2></div><button type="button" class="x">${t('fermer')}</button></div><div class="cf">${h}</div>${suite || ''}`;
+  const d = $('fen'), [e0, e1] = lieu(); d.dataset.c = e0 === 'ecole' && F[e1] ? DOMS[F[e1].dom].c : ''; d.innerHTML = `<div class="hf"><div><p>${esc(sous)}</p><h2 id="tf" tabindex="-1">${esc(titre)}</h2></div><button type="button" class="x">${t('fermer')}</button></div><div class="cf">${h}</div>${suite || ''}`;
   if (!d.open) { if (d.showModal) d.showModal(); else d.setAttribute('open', ''); document.documentElement.classList.add('fige'); } $('tf').focus(); d.querySelector('.cf').scrollTop = 0;
 }
 function fermer() { const d = $('fen'); if (d.open) d.close ? d.close() : d.removeAttribute('open'); document.documentElement.classList.remove('fige'); }
