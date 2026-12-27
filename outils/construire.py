@@ -60,10 +60,6 @@ def donnees():
             l = []
             for s in r['Valeur'].split(', '): l += tous if s == 'TOUTES' else pro if s == 'PRO' else [s]
             d['series'] = sorted(set((d['series'] or []) + l), key=tous.index)
-    for l in open(SRC / 'porte-objet.txt', encoding='utf8'):
-        i, o = l.split()
-        if i in D: D[i]['o'] = o
-    assert all('o' in d for d in D.values()), 'formation sans dessin'
     isp = []
     for s in lire('ispits-oriental.csv'):
         l = [x for x in s['Séries admises'].split(', ') if x]

@@ -58,7 +58,7 @@ const CLES = [...'gsbmacupfjrh'];
 const ROUTE = ['grandes-ecoles', 'sante', 'batiment', 'armee', 'arts', 'prepas-bts', 'universite', 'formation-pro', 'agriculture', 'sport', 'prive', 'bourse'];
 const TOUTES = Object.keys(F), DOMS = CLES.map((c, n) => ({ c, n, r: ROUTE[n], nom: n < 10 ? D.DOM[n] : T[n === 10 ? 'dPrive' : 'dAide'], l: n < 10 ? TOUTES.filter(i => F[i].dom === n) : [] }));
 const nom = i => bi(F[i].n), sig = i => F[i].sigle && !/^FM[PD]$/.test(F[i].sigle) ? F[i].sigle : '', tit = i => sig(i) || nom(i);
-const FA = { minhaty: { n: T.minhaty, s: T.minhatyS, o: 'contrat' }, 'logement-universitaire': { n: T.logement, s: T.logementS, o: 'cle' } };
+const FA = { minhaty: { n: T.minhaty, s: T.minhatyS }, 'logement-universitaire': { n: T.logement, s: T.logementS } };
 let BAC = '';
 const accepte = i => !BAC || !F[i].series ? null : F[i].series.includes(BAC);
 

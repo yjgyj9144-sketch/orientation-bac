@@ -128,6 +128,6 @@ h1{font-size:1.4rem}.in,main{padding-inline:14px}main{padding-top:18px}
 dialog{width:100vw;height:100%;max-height:100%;margin:0}.duo,dl>div{grid-template-columns:1fr;gap:4px}.ruban li{grid-template-columns:1fr}.ruban small{grid-column:1}.calc div{flex-wrap:wrap}
 .noms,.villesP .noms{columns:2}
 .tab th,.tab td{padding:7px 6px;overflow-wrap:anywhere}.tab td,.tab thead th{white-space:nowrap}.tab tbody th{font-weight:400}
-h1,.ecoles a,.fiche .v{overflow-wrap:break-word}
+h1,h2,.ecoles a,.fiche .v,.fiche .c{overflow-wrap:anywhere}
 }
 @media print{body>*:not(#papier){display:none!important}#papier{display:block}}
