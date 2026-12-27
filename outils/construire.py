@@ -35,14 +35,27 @@ def donnees():
     D = {}
     for f in lire('formations.csv'):
         D[f['Identifiant']] = {'n': [f['Nom français'], f['Nom arabe']], 'sigle': f['Sigle'], 'niveau': f['Niveau exigé'],
-                               'ou': tr(f['Où']), 'dom': familles.index(dom[f['Domaine']]), 'series': None, 'f': {}}
+                               'dom': familles.index(dom[f['Domaine']]), 'series': None, 'f': {}, 'or': int(f['Villes valables pour'] == 'Oriental'),
+                               'v': [[v, 0] for v in f['Villes sur la carte'].split(', ') if v]}
+    for p in lire('presentations.csv'):
+        d = D[p['Formation']]
+        d['pr'] = [p['Présentation'], p['التعريف']]
+        if p['Diplôme']: d['di'] = [p['Diplôme'], p['الدبلوم']]
+        if p['Spécialités']: d['sp'] = [list(x) for x in zip(p['Spécialités'].split(' / '), p['التخصصات'].split(' / '))]
+        if p['Adresse']: d['ad'] = [p['Adresse'], p['العنوان']]
+        if p['Durée']: d['du'] = [p['Durée'], p['المدة']]
+        d['pg'] = p['Page du guide']
+    for s in lire('seuils.csv'):
+        l = D[s['Formation']].setdefault('se', [])
+        if not l or l[-1][0] != [s['Pour'], s['الفئة']]: l.append([[s['Pour'], s['الفئة']], []])
+        l[-1][1].append([s['Année'], s['Seuil']]); D[s['Formation']]['sg'] = s['Page du guide']
     aide = {'logement-universitaire': {'f': {}}, 'minhaty': {'f': {}}}
     for r in faits:
         i, c = r['Formation'], r['Champ']
         d = D.get(i) or aide.get(i)
         if not d: continue
         d['f'].setdefault(c, []).append([tr(r['Valeur']) if c in TEXTES else r['Valeur'], '' if c == 'durée' else tr(r['Précision']),
-                                         r['Année'], r['Source'], r['Page de la source'], certain(r)])
+                                         r['Année'], r['Source'], r['Page de la source'], certain(r)] + ([r['Rubrique']] if c == 'règle' else []))
         if c == 'séries' and r['Valeur'] and i in D:
             l = []
             for s in r['Valeur'].split(', '): l += tous if s == 'TOUTES' else pro if s == 'PRO' else [s]
@@ -63,6 +76,10 @@ def donnees():
         if p['Ville ou filière'].startswith('TOTAL'): continue
         v = re.split(r' — |, ', p['Ville ou filière'], maxsplit=1)
         D[p['Formation']].setdefault('pl', []).append([tr(v[0]), tr(v[1]) if len(v) > 1 else '', int(p['Places en première année']), p['Source'], p['Page de la source']])
+        x = {'Rabat-Salé': 'Rabat'}.get(v[0], v[0]); l = D[p['Formation']]['v']; n = int(p['Places en première année'])
+        e = next((e for e in l if e[0] == x), None)
+        if e: e[1] += n
+        else: l.append([x, n])
     for c in lire('coefficients.csv'):
         g = D[c['Formation']].setdefault('co', {}).setdefault(tr(c['Groupe de filières']), [{}, c['Source'], []])
         g[0].setdefault(c['Coefficient'], []).append(c['Série du bac'])
@@ -88,48 +105,35 @@ def donnees():
     src = {s['Identifiant']: [s['Titre'], s['Adresse de la copie lue (site privé)'], s['Année'], s['Nature'], s['Émetteur'], s['Émetteur en arabe'], s['Numéro'], s['Date de la note'], s['Second site']] for s in lire('sources.csv') if s['Identifiant'] in utiles}
     bac = {a: [[e['Début'], e['Fin'], certain(e), e['Adresse de la page']] for e in lire('calendrier-bac.csv') if e['Année'] == a] for a in (an, proch)}
     if len(bac[an]) != 4: raise FichierAbime(f'calendrier-bac.csv : il faut quatre lignes pour {an} (examen, résultats, rattrapage, résultats du rattrapage)')
+    k, x0, y0, z, large, haut = map(float, (SRC / 'carte.txt').read_text(encoding='utf8').split('\n')[0].split())
+    villes = {v['Ville']: [v['العربية'], round((float(v['Longitude']) * k - x0) * z + 10), round((-float(v['Latitude']) - y0) * z + 10)] for v in lire('villes.csv')}
+    carte = [int(large), int(haut), (SRC / 'carte.txt').read_text(encoding='utf8').split('\n')[1]]
+    for i, d in D.items():
+        for v in d['v']:
+            if v[0] not in villes: raise FichierAbime(f"villes.csv : il manque la ville « {v[0]} » ({i})")
+    metiers = {m['Identifiant']: {'n': [m['Métier'], m['المهنة']], 't': [m['Ce qu’il fait'], m['ماذا يفعل']], 'e': m['Écoles'].split(', ')} for m in lire('metiers.csv')}
+    for i, m in metiers.items():
+        if set(m['e']) - set(D): raise FichierAbime(f"metiers.csv : école inconnue pour {i}")
+    cles = dict(zip([f[0] for f in familles] + ['Écoles privées', 'Bourse et logement'], 'gsbmacupfjrh'))
+    photos = {cles[p['Domaine']]: ['img/' + p['Fichier'], p['Légende'], p['التعليق'], p['Auteur'], p['Licence'], p['Adresse']] for p in lire('photos.csv')}
+    if len(photos) != 12: raise FichierAbime('photos.csv : il faut une photo pour chacun des 12 domaines')
     if manque:
         print('ERREUR   : textes sans version arabe dans traductions.csv :', *sorted(manque), sep='\n  '); sys.exit(1)
     nb = len(faits) + sum(len(lire(f)) for f in ('pieces.csv', 'places.csv', 'coefficients.csv', 'bts-oriental.csv', 'cpge-oriental.csv', 'licence-education-places.csv', 'ofppt-oriental.csv', 'ispits-oriental.csv'))
     return {'F': D, 'aide': aide, 'S': {k: [s['Nom français'], s['Nom arabe'], s['Famille']] for k, s in series.items() if k in tous},
             'DOM': familles, 'jour': str(date.today()), 'vu': recherche, 'relu': relecture(), 'ht': sites_https(), 'AN': an, 'nf': nb, 'B': bac[an], 'B7': bac[proch],
-            'I': isp, 'BT': bts, 'CP': cpge, 'LE': lic, 'OF': of, 'PV': prive, 'src': src, 'X': textes, 'PR': PROVINCES}
-
-def objets():
-    O = {}
-    for l in open(SRC / 'objets.txt', encoding='utf8'):
-        if l[0] == '#' or not l.strip(): continue
-        n, a, b, plats, traits, fr, ar = l.rstrip('\n').split('|')
-        p = re.split(r'(?:(?<=^)|(?<=>))([012])(?=<)', plats)
-        s = ''.join(f'<g class="p{k}">{x}</g>' for k, x in zip(p[1::2], p[2::2]))
-        O[n] = [f'{s}<g class="t">{traits}</g>', fr, ar]
-    return O
-
-def polices(texte):
-    """Ne garde de la police que les lettres utiles au site (IBM Plex Sans Arabic, licence OFL)."""
-    dossier = SRC / 'police'; css = ''
-    ar = ''.join(sorted({c for c in texte if '\u0600' <= c <= '\u06ff'}))
-    lat = ''.join(chr(c) for c in range(32, 127)) + 'àâçéèêëîïôùûüœÀÂÇÉÈÊËÎÏÔÙÛŒ«»’“”…–—·×→←✓°\u00a0'
-    for graisse, poids in (('Regular', 400), ('SemiBold', 600)):
-        for nom, gl, plage in (('latin', lat, 'U+0-24F,U+2000-2BFF'), ('arabe', ar + ' ،؛؟', 'U+600-6FF,U+FB50-FEFF')):
-            f = dossier / f'plex-{nom}-{poids}.woff2'; cle = dossier / f'plex-{nom}.txt'
-            if not f.exists() or not cle.exists() or cle.read_text(encoding='utf8') != gl:
-                for g, p in (('Regular', 400), ('SemiBold', 600)):
-                    subprocess.run([sys.executable, '-m', 'fontTools.subset', str(dossier / f'IBMPlexSansArabic-{g}.ttf'), '--text=' + gl, '--flavor=woff2',
-                                    '--layout-features=*', f'--output-file={dossier / f"plex-{nom}-{p}.woff2"}'], check=True)
-                cle.write_text(gl, encoding='utf8')
-            css += f"@font-face{{font-family:Plex;font-weight:{poids};font-display:swap;src:url(data:font/woff2;base64,{base64.b64encode(f.read_bytes()).decode()}) format('woff2');unicode-range:{plage}}}\n"
-    return css
+            'V': villes, 'carte': carte, 'M': metiers, 'PH': photos, 'I': isp, 'BT': bts, 'CP': cpge, 'LE': lic, 'OF': of, 'PV': prive, 'src': src, 'X': textes, 'PR': PROVINCES}
 
 def principal():
     j = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     app, css, page = ((SRC / n).read_text(encoding='utf8') for n in ('app.js', 'style.css', 'gabarit.html'))
-    d, o = donnees(), objets()
-    texte = j(d) + j({k: v[1:] for k, v in o.items()}) + app + page
-    app = app.replace('@AN', d['AN'])
-    page = page.replace('/*STYLE*/', polices(texte) + css).replace('/*APP*/', f'const D={j(d)};\nconst O={j(o)};\n' + app)
-    (R / 'site' / 'index.html').write_text(page, encoding='utf8')
-    print(f"site/index.html : {len(page.encode()) // 1024} Ko, {len(gzip.compress(page.encode())) // 1024} Ko compressé ; {len(d['F'])} formations")
+    d = donnees(); app = app.replace('@AN', d['AN'])
+    page = page.replace('/*STYLE*/', css)
+    (R / 'site' / 'index.html').write_text(page.replace('/*APP*/', f'const D={j(d)};\n' + app), encoding='utf8')
+    # version en un seul fichier, photos comprises : elle s'ouvre sans connexion
+    for p in d['PH'].values(): p[0] = 'data:image/webp;base64,' + base64.b64encode((R / 'site' / p[0]).read_bytes()).decode()
+    seul = page.replace('/*APP*/', f'const D={j(d)};\n' + app); (R / 'site' / 'reperes-post-bac.html').write_text(seul, encoding='utf8')
+    print(f"site/index.html construit ; version en un seul fichier : {len(seul.encode()) // 1024} Ko ; {len(d['F'])} formations")
 
 if __name__ == '__main__':
     try: principal()

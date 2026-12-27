@@ -1,0 +1,45 @@
+﻿Identifiant;Métier;المهنة;Ce qu’il fait;ماذا يفعل;Écoles
+medecin;Médecin;طبيب;Il examine les malades, trouve la cause de leur problème et les soigne.;يفحص المرضى ويبحث عن سبب المرض ويعالجهم.;medecine
+infirmier;Infirmier;ممرض;Il donne les soins, surveille les malades et rassure les familles.;يقدم العلاجات ويراقب المرضى ويطمئن العائلات.;ispits, isss
+sage-femme;Sage-femme;قابلة;Elle suit la grossesse et aide la mère pendant la naissance.;تتابع الحمل وتساعد الأم أثناء الولادة.;ispits, isss
+pharmacien;Pharmacien;صيدلي;Il prépare et délivre les médicaments, et conseille les malades.;يحضر الأدوية ويسلمها وينصح المرضى.;pharmacie
+dentiste;Dentiste;طبيب أسنان;Il soigne les dents et les gencives.;يعالج الأسنان واللثة.;dentaire
+laborantin;Technicien de laboratoire;تقني مختبر;Il analyse le sang et d'autres prélèvements pour aider le médecin.;يحلل الدم وعينات أخرى لمساعدة الطبيب.;ispits, isss
+informaticien;Ingénieur en informatique;مهندس في المعلوميات;Il crée des logiciels, des applications et des systèmes sûrs.;يصمم البرامج والتطبيقات والأنظمة الآمنة.;ensa, eniadb, fst, cpge
+mecanicien;Ingénieur en mécanique;مهندس في الميكانيك;Il conçoit des machines et organise leur fabrication.;يصمم الآلات وينظم تصنيعها.;ensam, ensa, fst, cpge
+chimiste;Ingénieur chimiste;مهندس كيميائي;Il fabrique et contrôle des produits : engrais, médicaments, matériaux.;يصنع المواد ويراقبها: الأسمدة والأدوية وغيرها.;ensck, fst, cpge
+gestionnaire;Gestionnaire d'entreprise;مسير مقاولة;Il suit l'argent, les équipes et les projets d'une entreprise.;يتابع أموال المقاولة وفرقها ومشاريعها.;encg, iscae, est, cpge
+comptable;Comptable;محاسب;Il tient les comptes et vérifie les dépenses.;يمسك الحسابات ويراقب المصاريف.;encg, iscae, bts, ofppt
+architecte;Architecte;مهندس معماري;Il dessine les bâtiments et suit leur construction.;يصمم المباني ويتابع بناءها.;ena
+urbaniste;Urbaniste;مختص في التعمير;Il prépare les plans de la ville : routes, quartiers, espaces verts.;يعد تصاميم المدينة: الطرق والأحياء والمساحات الخضراء.;inau, iftsau
+chantier;Technicien de chantier;تقني أوراش البناء;Il suit les travaux d'une route, d'un pont ou d'un immeuble.;يتابع أشغال طريق أو قنطرة أو عمارة.;istp, itsgc, ifmbtp, iftsau
+topographe;Topographe;طوبوغرافي;Il mesure les terrains et prépare les plans.;يقيس الأراضي ويعد التصاميم.;imt, itsgrt
+officier;Officier de l'armée;ضابط في الجيش;Il commande des soldats et prépare des missions.;يقود الجنود ويحضر المهام.;arm, fa-officiers
+pilote;Pilote militaire;طيار عسكري;Il pilote des avions de l'armée de l'air.;يقود طائرات القوات الجوية.;era
+marin;Officier de marine;ضابط في البحرية;Il travaille sur les navires et protège les côtes.;يعمل على السفن ويحمي السواحل.;ern, sof-marine
+gendarme;Gendarme;دركي;Il protège les gens sur les routes et à la campagne.;يحمي الناس في الطرق والبوادي.;gendarmerie
+policier;Policier;شرطي;Il protège les habitants et fait respecter la loi en ville.;يحمي السكان ويسهر على احترام القانون في المدينة.;police
+journaliste;Journaliste;صحفي;Il cherche l'information, la vérifie et la raconte.;يبحث عن الخبر ويتحقق منه وينقله.;isic
+cineaste;Technicien du cinéma;تقني السينما;Il filme, enregistre le son ou monte les images.;يصور أو يسجل الصوت أو يركب الصور.;ismac, ismc, ensad
+designer;Designer graphique;مصمم غرافيكي;Il crée des affiches, des logos et des images pour les écrans.;يصمم الملصقات والشعارات وصور الشاشات.;ensad, inba, esba
+artiste;Artiste peintre;فنان تشكيلي;Il crée des œuvres : dessin, peinture, sculpture.;يبدع أعمالا فنية: الرسم والصباغة والنحت.;inba, esba
+artisan;Artisan d'art;صانع تقليدي;Il travaille le bois, le métal ou la belle écriture arabe.;يشتغل على الخشب أو المعادن أو الخط العربي.;aat
+textile;Technicien du textile;تقني النسيج;Il suit la fabrication des tissus et des vêtements.;يتابع صناعة الأثواب والملابس.;esith-licence, esith-ts
+archeologue;Archéologue;عالم آثار;Il fouille la terre et étudie les traces du passé.;ينقب في الأرض ويدرس آثار الماضي.;insap
+hotellerie;Responsable d'hôtel;مسؤول فندق;Il accueille les clients et organise les équipes de l'hôtel.;يستقبل الزبناء وينظم فرق الفندق.;isitt
+professeur;Professeur;أستاذ;Il explique, fait travailler la classe et aide chaque élève à progresser.;يشرح ويشغل القسم ويساعد كل تلميذ على التقدم.;licence-education, ump
+juriste;Juriste;رجل قانون;Il connaît les lois et conseille les personnes ou les entreprises.;يعرف القوانين وينصح الأشخاص أو المقاولات.;ump
+solaire;Technicien en énergie solaire;تقني الطاقة الشمسية;Il installe et répare les panneaux solaires.;يركب الألواح الشمسية ويصلحها.;ifmeree-ts
+logisticien;Logisticien;مختص في اللوجستيك;Il organise le stockage et le transport des marchandises.;ينظم تخزين البضائع ونقلها.;iftl, ismtl, istp
+electromecanicien;Électromécanicien;كهروميكانيكي;Il installe et répare les machines électriques d'une usine.;يركب الآلات الكهربائية في المصنع ويصلحها.;imt, itsmaer, ofppt
+agronome;Ingénieur agronome;مهندس زراعي;Il aide les agriculteurs à mieux produire et à économiser l'eau.;يساعد الفلاحين على إنتاج أفضل واقتصاد الماء.;iav, enam
+veterinaire;Vétérinaire;طبيب بيطري;Il soigne les animaux et contrôle la viande et le lait.;يعالج الحيوانات ويراقب اللحوم والحليب.;iav
+horticulteur;Technicien horticole;تقني البستنة;Il cultive des légumes, des fruits et des fleurs, souvent sous serre.;يزرع الخضر والفواكه والزهور، غالبا في البيوت المغطاة.;cha, itshm
+forestier;Technicien forestier;تقني المياه والغابات;Il protège la forêt, les animaux sauvages et l'eau.;يحمي الغابة والحيوانات البرية والماء.;irtsef
+entraineur;Entraîneur sportif;مدرب رياضي;Il prépare les séances et fait progresser les sportifs.;يهيئ الحصص ويطور مستوى الرياضيين.;irfcjs, iss-settat, iss-fes
+educateur;Éducateur de jeunes enfants;مربي الطفولة الصغرى;Il s'occupe des petits et les aide à grandir par le jeu.;يعتني بالأطفال الصغار ويساعدهم على النمو عبر اللعب.;irfcjs, licence-education
+kinesitherapeute;Kinésithérapeute;مروض طبي;Il aide un malade ou un blessé à bouger de nouveau.;يساعد المريض أو المصاب على الحركة من جديد.;ispits
+sous-officier;Sous-officier;ضابط صف;Il encadre un groupe de soldats et maîtrise un métier technique.;يؤطر مجموعة من الجنود ويتقن مهنة تقنية.;sof-terre, sof-air, sof-marine, sof-fa
+etudes-islamiques;Spécialiste des études islamiques;مختص في الدراسات الإسلامية;Il étudie le Coran, le hadith et le droit musulman, et peut les enseigner.;يدرس القرآن والحديث والفقه، ويمكنه تدريسها.;edhh, imslec, ump
+technicien-agricole;Technicien agricole;تقني فلاحي;Il suit les cultures et l'irrigation d'une ferme.;يتابع المزروعات والسقي في الضيعة.;itsa-zraib, itsat, itsgrt, itsmaer
+manager-sport;Responsable d'un club sportif;مسؤول ناد رياضي;Il organise un club, ses équipes et ses compétitions.;ينظم النادي وفرقه ومنافساته.;ims-kenitra, iss-settat, iss-fes

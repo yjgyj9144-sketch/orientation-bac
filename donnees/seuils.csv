@@ -1,0 +1,87 @@
+﻿Formation;Année;Pour;الفئة;Seuil;Page du guide
+ena;2023;Oujda;وجدة;13,95;93
+ena;2024;Oujda;وجدة;14,61;93
+ena;2025;Oujda;وجدة;14,69;93
+ena;2023;Rabat;الرباط;14,36;93
+ena;2024;Rabat;الرباط;16,04;93
+ena;2025;Rabat;الرباط;14,92;93
+ena;2023;Fès;فاس;13,48;93
+ena;2024;Fès;فاس;15,22;93
+ena;2025;Fès;فاس;14,80;93
+ena;2023;Tétouan;تطوان;14,45;93
+ena;2024;Tétouan;تطوان;14,98;93
+ena;2025;Tétouan;تطوان;15,16;93
+ena;2023;Marrakech;مراكش;14,18;93
+ena;2024;Marrakech;مراكش;15,20;93
+ena;2025;Marrakech;مراكش;14,36;93
+ena;2023;Agadir;أكادير;14,23;93
+ena;2024;Agadir;أكادير;15,27;93
+medecine;2023;Oujda;وجدة;12;93
+medecine;2024;Oujda;وجدة;13;93
+medecine;2025;Oujda;وجدة;12;93
+dentaire;2023;Rabat;الرباط;12;93
+dentaire;2024;Rabat;الرباط;13;93
+dentaire;2025;Rabat;الرباط;12;93
+pharmacie;2023;Fès;فاس;12;93
+pharmacie;2024;Fès;فاس;13;93
+pharmacie;2025;Fès;فاس;12;93
+enam;2023;Sciences mathématiques A;العلوم الرياضية أ;14,80;93
+enam;2024;Sciences mathématiques A;العلوم الرياضية أ;15,61;93
+enam;2025;Sciences mathématiques A;العلوم الرياضية أ;14,80;93
+enam;2023;Sciences mathématiques B;العلوم الرياضية ب;14,80;93
+enam;2024;Sciences mathématiques B;العلوم الرياضية ب;15,61;93
+enam;2023;SVT;علوم الحياة والأرض;14,80;93
+enam;2024;SVT;علوم الحياة والأرض;15,90;93
+enam;2023;Sciences physiques;العلوم الفيزيائية;14,80;93
+enam;2024;Sciences physiques;العلوم الفيزيائية;16,43;93
+enam;2023;Sciences agronomiques;العلوم الزراعية;12,09;93
+enam;2024;Sciences agronomiques;العلوم الزراعية;12,02;93
+ensam;2022;Sciences mathématiques;العلوم الرياضية;12,90;93
+ensam;2023;Sciences mathématiques;العلوم الرياضية;12,25;93
+ensam;2024;Sciences mathématiques;العلوم الرياضية;12,25;93
+ensam;2022;STE, STM;العلوم والتكنولوجيات الكهربائية والميكانيكية;12,90;93
+ensam;2023;STE, STM;العلوم والتكنولوجيات الكهربائية والميكانيكية;12,25;93
+ensam;2024;STE, STM;العلوم والتكنولوجيات الكهربائية والميكانيكية;12,25;93
+ensam;2022;Sciences physiques;العلوم الفيزيائية;16,50;93
+ensam;2023;Sciences physiques;العلوم الفيزيائية;16,25;93
+ensam;2024;Sciences physiques;العلوم الفيزيائية;16,17;93
+ensam;2022;SVT, bac professionnel;علوم الحياة والأرض، البكالوريا المهنية;16,50;93
+ensam;2023;SVT, bac professionnel;علوم الحياة والأرض، البكالوريا المهنية;17,25;93
+ensam;2024;SVT, bac professionnel;علوم الحياة والأرض، البكالوريا المهنية;16,17;93
+ensa;2023;Sciences mathématiques;العلوم الرياضية;12,00;93
+ensa;2024;Sciences mathématiques;العلوم الرياضية;12,00;93
+ensa;2024;STE, STM;العلوم والتكنولوجيات الكهربائية والميكانيكية;14,40;93
+ensa;2023;Bac professionnel;البكالوريا المهنية;15;93
+ensa;2024;Bac professionnel;البكالوريا المهنية;14,40;93
+ensa;2023;Sciences physiques;العلوم الفيزيائية;14,5;93
+ensa;2024;Sciences physiques;العلوم الفيزيائية;14,40;93
+ensa;2023;SVT;علوم الحياة والأرض;15;93
+ensa;2024;SVT;علوم الحياة والأرض;14,40;93
+encg;2023;Sciences mathématiques;العلوم الرياضية;12,00;94
+encg;2024;Sciences mathématiques;العلوم الرياضية;12,00;94
+encg;2023;Sciences physiques, SVT, agronomiques;العلوم الفيزيائية والحياة والأرض والزراعية;14,00;94
+encg;2024;Sciences physiques, SVT, agronomiques;العلوم الفيزيائية والحياة والأرض والزراعية;14,00;94
+encg;2023;Économie, gestion comptable;العلوم الاقتصادية والتدبير المحاسباتي;12,00;94
+encg;2024;Économie, gestion comptable;العلوم الاقتصادية والتدبير المحاسباتي;12,00;94
+encg;2024;Bac pro commerce, comptabilité, logistique;البكالوريا المهنية: التجارة، المحاسبة، اللوجستيك;14,00;94
+ensck;2023;Sciences mathématiques;العلوم الرياضية;14,5;94
+ensck;2024;Sciences mathématiques;العلوم الرياضية;14,00;94
+ensck;2023;Sciences physiques;العلوم الفيزيائية;16,00;94
+ensck;2024;Sciences physiques;العلوم الفيزيائية;16,00;94
+ensck;2023;SVT;علوم الحياة والأرض;16,5;94
+ensck;2024;SVT;علوم الحياة والأرض;17,00;94
+isitt;2024;Hôtellerie : sciences économiques, management touristique;الفندقة: العلوم الاقتصادية، التدبير السياحي;12;94
+isitt;2025;Hôtellerie : sciences économiques, management touristique;الفندقة: العلوم الاقتصادية، التدبير السياحي;12;94
+isitt;2024;Tourisme : maths, physique, SVT, lettres, sciences humaines;السياحة: الرياضيات، الفيزياء، علوم الحياة، الآداب، العلوم الإنسانية;14;94
+isitt;2025;Tourisme : maths, physique, SVT, lettres, sciences humaines;السياحة: الرياضيات، الفيزياء، علوم الحياة، الآداب، العلوم الإنسانية;14;94
+isitt;2025;Tourisme : sciences économiques, management touristique;السياحة: العلوم الاقتصادية، التدبير السياحي;14;94
+itsgrt;2017;Topographie : maths, physique, SVT, technique;الطوبوغرافيا: الرياضيات، الفيزياء، علوم الحياة، التقنية;14,52;94
+itsgrt;2019;Topographie : maths, physique, SVT, technique;الطوبوغرافيا: الرياضيات، الفيزياء، علوم الحياة، التقنية;15,20;94
+itsgrt;2017;Topographie : agronomie;الطوبوغرافيا: العلوم الزراعية;10;94
+itsgrt;2019;Topographie : agronomie;الطوبوغرافيا: العلوم الزراعية;11;94
+itsgrt;2017;Eau : maths, physique, SVT, technique;تدبير المياه: الرياضيات، الفيزياء، علوم الحياة، التقنية;13,04;94
+itsgrt;2019;Eau : maths, physique, SVT, technique;تدبير المياه: الرياضيات، الفيزياء، علوم الحياة، التقنية;13,50;94
+itsgrt;2017;Eau : agronomie;تدبير المياه: العلوم الزراعية;11;94
+itsgrt;2019;Eau : agronomie;تدبير المياه: العلوم الزراعية;12;94
+istp;2019;Génie civil, Oujda;الهندسة المدنية، وجدة;14,87;94
+istp;2019;Logistique, Oujda;اللوجستيك، وجدة;14,01;94
