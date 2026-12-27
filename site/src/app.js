@@ -20,6 +20,8 @@ const T = {
   methode: ['Méthode', 'الطريقة'], calcul: ['Calcul de la note', 'حساب النقطة'], epreuves: ['Épreuves', 'الاختبارات'], elim: ['Note éliminatoire', 'النقطة الإقصائية'], coef: ['Coefficient de chaque bac', 'معامل كل شعبة'], voirAvis: ['Voir l’avis officiel', 'انظر الإعلان الرسمي'], dossier: ['Sur dossier', 'حسب الملف'], concours: ['Concours', 'مباراة'], libre: ['Accès ouvert', 'ولوج مفتوح'],
   site: ['Site d’inscription', 'موقع التسجيل'], siteNon: ['Site non trouvé', 'الموقع غير متوفر'], nouvelle: ['nouvelle fenêtre', 'نافذة جديدة'], dates: ['Les dates', 'التواريخ'], datesS: ['Dernière session connue. Pour {0}, attendez la note officielle.', 'آخر دورة معروفة. بالنسبة إلى {0}، انتظر المذكرة الرسمية.'], datesS2: ['Vérifiez toujours la date sur le site officiel.', 'تحقق دائما من التاريخ في الموقع الرسمي.'], datesNon: ['Dates pas trouvées dans nos sources.', 'لم نجد التواريخ في مصادرنا.'], jusqu: ['Jusqu’au {0}', 'إلى غاية {0}'], frais: ['Frais de dossier', 'مصاريف الملف'], choix: ['Nombre de choix', 'عدد الاختيارات'], papiers: ['Papiers à préparer', 'الوثائق المطلوبة'], apres: ['Après les résultats', 'بعد النتائج'], qui: ['Qui peut s’inscrire', 'من يمكنه التسجيل'],
   dIns: ['Inscription au concours', 'الترشيح'], dPre: ['Liste des présélectionnés', 'لائحة المنتقين'], dConv: ['Convocation', 'الاستدعاء'], dConf: ['Confirmation', 'التأكيد'], dEcr: ['Épreuve écrite', 'الاختبار الكتابي'], dOral: ['Oral', 'الاختبار الشفوي'], dRes: ['Résultats', 'النتائج'], dInsD: ['Dépôt du dossier à l’école', 'إيداع الملف بالمدرسة'], dAme: ['Dernier jour pour améliorer son choix', 'آخر أجل لتحسين الاختيار'], dAtt: ['Fin de la liste d’attente', 'نهاية لائحة الانتظار'], dPap: ['Dernier jour du dossier papier', 'آخر أجل للملف الورقي'], dOuv: ['Ouverture des inscriptions', 'انطلاق التسجيل'], dClo: ['Dernier jour pour s’inscrire', 'آخر أجل للتسجيل'],
+  oObj: ['Objectifs de la formation', 'أهداف التكوين'], oFor: ['Formation et diplôme', 'التكوين والشهادة'], oCon: ['Conditions de candidature', 'شروط الترشيح'], oCan: ['Candidature', 'إجراءات الترشيح'], oAcc: ['Accès', 'إجراءات الولوج'], oAdr: ['Adresses', 'عناوين المؤسسات'],
+  periode: ['Période', 'الفترة'], datesP: ['Voir toutes les dates et les papiers', 'عرض كل التواريخ والوثائق'], hSeu: ['Seuils des écoles', 'عتبات الانتقاء'], vSeuT: ['Voir les seuils de toutes les écoles', 'عرض عتبات كل المدارس'],
   nc: ['à confirmer', 'يجب التأكد'], ncT: ['À confirmer auprès de l’école.', 'يجب التأكد لدى المدرسة.'], avisDe: ['avis de {0}', 'إعلان {0}'],
   speAnc: ['Liste de {0} : à vérifier auprès de l’école.', 'لائحة سنة {0}: يجب التأكد لدى المدرسة.'], speEcole: ['Chaque école publie sa liste sur son site.', 'تنشر كل مدرسة لائحتها في موقعها.'], estSpe: ['Différentes selon la ville', 'تختلف حسب المدينة'], inc: ['Liste incomplète.', 'اللائحة غير كاملة.'],
   m0: ['Pour le concours', 'للترشيح'], m1: ['Le jour de l’épreuve', 'يوم الاختبار'], m2: ['Pour l’inscription, si admis', 'للتسجيل عند النجاح'],
@@ -86,7 +88,9 @@ function noms(l0) {
   const tp = pro.every(c => r.includes(c)); if (tp) r = r.filter(c => !c.startsWith('PRO-'));
   r.forEach(c => o.push((c.startsWith('PRO-') ? (k() ? 'مهنية: ' : 'Pro\u00a0: ') : '') + bi(S[c]))); if (tp) o.push(k() ? 'كل الشعب المهنية' : 'Tous les bacs professionnels'); return o;
 }
-const puces = l => `<ul class="puces">${noms(l).map(n => `<li>${esc(n)}</li>`).join('')}</ul>`;
+/* les bacs professionnels, souvent nombreux, s'ouvrent au clic */
+const puces = l => { const h = z => `<ul class="puces">${z.map(n => `<li>${esc(n)}</li>`).join('')}</ul>`, c = l.flatMap(codes), pro = c.filter(z => z.startsWith('PRO-')), gen = c.filter(z => !z.startsWith('PRO-'));
+  return pro.length < 4 || !gen.length || pro.length >= Object.keys(S).filter(z => z.startsWith('PRO-')).length ? h(noms(l)) : h(noms(gen)) + plier(`${t('pros')} (${pro.length})`, h(pro.map(z => bi(S[z])))); };
 
 /* ---------- carte du Maroc ---------- */
 function carte(l, { noms: N = false, lien = false } = {}) {
@@ -113,6 +117,8 @@ const ruban = d => { const L = []; const un = (c, n) => { const l = f(d, c).filt
 const calculable = d => (d.f['sélection'] || []).some(e => e[0] === '75 % examen national + 25 % examen régional');
 const formation = i => F[i] || D.aide[i];
 
+const tabSeuils = i => { const l = F[i].se, an = [...new Set(l.flatMap(s => s[1].map(q => q[0])))].sort().reverse();
+  return `<table class="tab"><thead><tr><td></td>${an.map(y => `<th scope="col">${y}</th>`).join('')}</tr></thead><tbody>${l.map(([n, a]) => `<tr><th scope="row">${esc(bi(n))}</th>${an.map(y => { const q = a.find(z => z[0] === y); return `<td>${q ? `<bdi dir="ltr">${q[1]}</bdi>` : '–'}</td>`; }).join('')}</tr>`).join('')}</tbody></table>`; };
 const FEN = {
   carte: ['fCarte', i => { const d = F[i], pl = d.v.some(v => v[1]), l = d.v, vo = f(d, "villes de l'Oriental"), un = l.length === 1;
     if (!l.length) return `<p>${t('pasVille')}</p>`;
@@ -125,8 +131,7 @@ const FEN = {
     const ta = ['hommes', 'femmes'].map((z, n) => (d.f['taille ' + z] || []).slice(-1).map(e => t(n ? 'tF' : 'tH', esc(e[0])) + marque(e))[0]).filter(Boolean).join('<br>');
     const ser = g.length ? (g.length === 1 ? puces(codes(g[0][0])) + marque(g[0]) + prec(g[0]) : g.map(e => `<h4>${esc(x(e[1]) || t('bacs'))}${marque(e)}</h4>${puces(codes(e[0]))}`).join('')) : F[i] ? `<p>${t('serVoir')}</p>` : '';
     return `${F[i] && d.niveau !== 'Bac' ? `<p class="fort">${t(d.niveau === 'Sans bac' ? 'niveauB' : d.niveau === 'Niveau bac' ? 'niveau' : 'bacOuN')}</p>` : ''}${ser ? `<h3>${t('bacs')}</h3>${ser}` : ''}${dl(ligne('anBac', f(d, 'année du bac').map(e => esc(x(e[0])) + marque(e) + prec(e)).join('<br>')), ligne('age', age), ligne('moy', f(d, 'moyenne minimale').map(e => `<bdi dir="ltr">${esc(e[0])}/20</bdi>` + marque(e) + prec(e)).join('<br>')), ligne('taille', ta))}${regles(d, 'Conditions').length ? `<h3>${t('autresC')}</h3>${ul(regles(d, 'Conditions'))}` : ''}`; }],
-  seuils: ['fSeuils', i => { const d = F[i], l = d.se, an = l ? [...new Set(l.flatMap(s => s[1].map(q => q[0])))].sort().reverse() : [];
-    const tab = l ? `<p>${t('seuilsS')}</p><table class="tab"><thead><tr><td></td>${an.map(y => `<th scope="col">${y}</th>`).join('')}</tr></thead><tbody>${l.map(([n, a]) => `<tr><th scope="row">${esc(bi(n))}</th>${an.map(y => { const q = a.find(z => z[0] === y); return `<td>${q ? `<bdi dir="ltr">${q[1]}</bdi>` : '–'}</td>`; }).join('')}</tr>`).join('')}</tbody></table>` : `<p>${t('seuilNon')}.</p>`;
+  seuils: ['fSeuils', i => { const d = F[i], tab = d.se ? `<p>${t('seuilsS')}</p>${tabSeuils(i)}` : `<p>${t('seuilNon')}.</p>`;
     return tab + (calculable(d) ? `<form class="calc" id="calc"><h3>${t('calcH')}</h3><p class="gris">${t('calcF')}</p><div><label>${t('nat')}<input name="n" inputmode="decimal" autocomplete="off" maxlength="5"></label><label>${t('reg')}<input name="r" inputmode="decimal" autocomplete="off" maxlength="5"></label><output aria-live="polite">–</output></div></form>` : ''); }],
   spe: ['fSpe', i => specialites(i)],
   sel: ['fSel', i => { const d = F[i], s = f(d, 'sélection'), e2 = f(d, 'épreuves'), co = d.co || {};
@@ -187,6 +192,21 @@ function lignes(i) {
 }
 const seuilT = i => { const d = F[i]; if (!d.se) return null; const y = d.se.reduce((m, s) => { const z = s[1][s[1].length - 1][0]; return z > m ? z : m; }, ''), v = d.se.flatMap(s => s[1].filter(q => q[0] === y).map(q => q[1])).sort((p, q) => parseFloat(p.replace(',', '.')) - parseFloat(q.replace(',', '.'))), z = n => `<bdi dir="ltr">${n}</bdi>`; return [v[0] === v[v.length - 1] ? z(v[0]) : t('a', z(v[0]), z(v[v.length - 1])), y]; };
 
+/* ---------- la page d'une école : les six cadres du guide, dans le même ordre ---------- */
+const lienF = (w, c) => `<button type="button" class="lien" data-f="${w}" aria-haspopup="dialog">${t(c)}</button>`;
+const bloc = (c, g, cl) => `<section class="bloc${cl ? ' ' + cl : ''}"><h2>${t(c)}</h2><div>${corps(g)}</div></section>`;
+const CADRES = {
+  oObj: i => `<p>${esc(bi(F[i].pr))}</p>`,
+  oFor: i => { const d = F[i], du = f(d, 'durée'), z = lignes(i).find(l => l[1] === 'fSpe');
+    return dl(ligne('duree', du.length ? du.map(e => dureeT(e[0]) + marque(e)).join('<br>') : d.du ? esc(bi(d.du)) + guide() : `<span class="gris">${t('inconnu')}</span>`), ligne('diplome', d.di ? esc(bi(d.di)) + (du.some(e => e[5] === 'A') ? '' : guide()) : `<span class="gris">${t('inconnu')}</span>`), z ? ligne('fSpe', z[2] + (z[0] ? '<br>' + lienF('spe', 'vSpe') : '')) : '', ligne('cout', f(d, 'coût annuel').map(e => nb(e[0]) + '\u00a0' + esc(x(e[1])) + marque(e)).join('<br>'))) + ul(regles(d, 'Présentation')); },
+  oCon: i => { const a = accepte(i); return (a === null ? '' : `<p><strong class="${a ? 'oui' : 'pas'}">${t(a ? 'ok' : 'non')}</strong></p>`) + FEN.bac[1](i); },
+  oCan: i => { const d = F[i], a = (d.f['adresse de candidature'] || []).slice(0, 2), r = ruban(d).filter(z => ['dIns', 'dOuv', 'dClo'].includes(z[2])), der = r.length ? r.reduce((m, z) => (z[1] || z[0]) > m ? z[1] || z[0] : m, '') : '';
+    return dl(ligne('site', a.length ? `<div class="sites">${a.map(e => adr(e) + marque(e) + prec(e)).join('')}</div>` : `<span class="gris">${t('siteNon')}</span>`), ligne('periode', r.length ? r.map(([a0, b0, n, e]) => (b0 ? periode(a0, b0) : (n === 'dClo' ? t('jusqu', jour(a0)) : jour(a0))) + marque(e)).join('<br>') + (der.slice(0, 4) < PROCH ? `<small>${t('datesS', PROCH)}</small>` : '') : `<span class="gris">${t('datesNon')}</span>`), ligne('choix', f(d, 'nombre de choix').map(e => esc(e[0]) + marque(e) + prec(e)).join('<br>')), ligne('frais', f(d, 'frais de dossier').map(e => nb(e[0]) + '\u00a0' + esc(x(e[1])) + marque(e)).join('<br>'))) + ul(regles(d, 'Candidature')) + lienF('ins', 'datesP'); },
+  oAcc: i => { const d = F[i], z = seuilT(i); return FEN.sel[1](i) + (z ? dl(ligne('fSeuils', `${z[0]} ${t('seuilAn', z[1])} <small>${t('approx')}</small>${lienF('seuils', 'vSeuils')}`)) : calculable(d) ? lienF('seuils', 'vCalc') : ''); },
+  oAdr: i => { const d = F[i], w = d.web || {}, l = d.v.map(v => v[0]); if (!l.length) return `<p>${t('pasVille')}</p>`;
+    return `${d.or ? `<p class="note">${t('orient')}</p>` : ''}<button type="button" class="carteB" data-f="carte" aria-haspopup="dialog" aria-label="${t('vCarte')}">${carte(d.v, { noms: l.length < 14 })}</button><ul class="villes">${l.map(v => `<li><span>${esc(nomV(v))}</span>${w[v] ? `<a href="http${D.ht.includes(w[v].split('/')[0]) ? 's' : ''}://${esc(w[v])}" target="_blank" rel="noopener noreferrer">${lat(w[v])}<span class="vh"> (${t('nouvelle')})</span></a>` : ''}</li>`).join('')}</ul>${d.ad ? `<p>${esc(bi(d.ad))}</p>` : ''}`; }
+};
+
 /* ---------- pages ---------- */
 const photo = (c, tot) => { const p = D.PH[c]; return `<img src="${p[0]}" alt="${esc(p[1 + k()])}" width="900" height="600"${tot ? '' : ' loading="lazy"'} decoding="async">`; };
 const M = D.M, metDe = i => Object.keys(M).filter(m => M[m].e.includes(i)), metDom = n => Object.keys(M).filter(m => F[M[m].e[0]].dom === n);
@@ -215,13 +235,13 @@ const pages = {
   villes: () => [t('nVil'), `<h1 tabindex="-1">${t('nVil')}</h1><p>${t('parVilleS')}</p>${villesP()}`],
   ville: v => [t('villeH', nomV(v)), `${fil(['#/villes', t('nVil')])}<h1 tabindex="-1">${esc(t('villeH', nomV(v)))}</h1><p>${t('villeS')}</p><div class="outils">${choixBac()}</div>${ecoles(dansVille(v))}`],
   liste: () => [t('nLis'), `<h1 tabindex="-1">${t('nLis')}</h1>${LISTE.length ? `<p>${t('lisS')}</p>${comparer(LISTE)}` : `<p>${t('lisV')}</p>`}`],
-  ecole: i => { const d = F[i], m = DOMS[d.dom], ms = metDe(i), g = LISTE.includes(i); return [tit(i), `${fil(['#/' + m.r, bi(m.nom)])}<div class="page"><div><h1 tabindex="-1">${sig(i) ? `<b>${enTete(i)}</b> ` : ''}${esc(nom(i))}</h1><p class="chapo">${esc(bi(d.pr))}</p>
-<ul class="fiche">${lignes(i).map(([w, c, v, a]) => { const h = `<span class="c">${t(c)}</span><span class="v">${v}</span>${w ? `<span class="l">${t(a)}</span>` : ''}`; return `<li>${w ? `<button type="button" data-f="${w}" aria-haspopup="dialog">${h}</button>` : `<div>${h}</div>`}</li>`; }).join('')}</ul>
-<p class="actes"><button type="button" class="bt" id="garder" aria-pressed="${g}">${t(g ? 'garde' : 'garder')}</button><button type="button" class="lien" data-f="src" aria-haspopup="dialog">${t('fSrc')}</button><button type="button" class="lien" id="impr">${t('imprimer')}</button></p></div>${d.v.length ? `<div class="cote"><button type="button" data-f="carte" aria-haspopup="dialog" aria-label="${t('vCarte')}">${carte(d.v, { noms: d.v.length < 14 })}</button></div>` : ''}</div>
+  ecole: i => { const d = F[i], m = DOMS[d.dom], ms = metDe(i), g = LISTE.includes(i); return [tit(i), `${fil(['#/' + m.r, bi(m.nom)])}<h1 tabindex="-1">${sig(i) ? `<b>${enTete(i)}</b> ` : ''}${esc(nom(i))}</h1>${bloc('oObj', () => CADRES.oObj(i))}${bloc('oFor', () => CADRES.oFor(i))}<div class="blocs">${['oCon', 'oCan', 'oAcc', 'oAdr'].map(c => bloc(c, () => CADRES[c](i))).join('')}</div>
+<p class="actes"><button type="button" class="bt" id="garder" aria-pressed="${g}">${t(g ? 'garde' : 'garder')}</button><button type="button" class="lien" data-f="src" aria-haspopup="dialog">${t('fSrc')}</button><button type="button" class="lien" id="impr">${t('imprimer')}</button></p>
 ${ms.length ? `<h2>${t('mFi')}</h2>${metiers(ms)}` : ''}<h2>${t('autres')}</h2>${ecoles(m.l.filter(j => j !== i))}`]; },
+  seuils: () => [t('hSeu'), `${fil()}<h1 tabindex="-1">${t('hSeu')}</h1><p>${t('seuilsS')}</p>${TOUTES.filter(i => F[i].se).map(i => plier(esc((sig(i) ? sig(i) + ' ' : '') + nom(i)), tabSeuils(i) + `<a href="#/ecole/${i}">${t('ouvrir')}</a>`)).join('')}`],
   apropos: () => [t('apropos'), `<div class="texte"><h1 tabindex="-1">${t('apropos')}</h1>${T.ap[k()].map(p => `<p>${fin(p).replace('{0}', PROCH)}</p>`).join('')}<p>${D.relu ? t('relu', jour(D.relu)) : t('reluN')}</p><h2>${t('credits')}</h2><p>${t('photosS')}</p><ul>${Object.values(D.PH).map(p => `<li>${esc(p[1 + k()])}${k() ? ': ' : '\u00a0: '}<bdi lang="en">${esc(p[3])}</bdi>, <a href="${esc(p[5])}" target="_blank" rel="noopener noreferrer"><bdi lang="en">${esc(p[4])}</bdi><span class="vh"> (${t('nouvelle')})</span></a></li>`).join('')}</ul></div>`]
 };
-const accueilBas = () => `${doms()}<h2>${t('parVille')}</h2><p>${t('parVilleS')}</p>${villesP()}`;
+const accueilBas = () => `${doms()}<h2>${t('hSeu')}</h2><p><a href="#/seuils">${t('vSeuT')}</a></p><h2>${t('parVille')}</h2><p>${t('parVilleS')}</p>${villesP()}`;
 
 /* ---------- privé, bourse ---------- */
 const PRV = { R: ['prR', p => { const an = (/\d{4}/g[Symbol.match](p[2]) || []).pop(); return an ? t(an > AN ? 'prJ' : 'prV', an) : ''; }], U: ['prU', p => p[3] ? t('prD', (/\d{4}/.exec(p[3]) || [''])[0]) : ''], E: ['prE', p => p[3] ? t('prD', p[3]) : ''] };
@@ -239,8 +259,7 @@ function ouvrir(titre, sous, h, suite) {
 }
 function fermer() { const d = $('fen'); if (d.open) d.close ? d.close() : d.removeAttribute('open'); document.documentElement.classList.remove('fige'); }
 function fenetre(i, w) {
-  const l = lignes(i).map(c => c[0]).filter(Boolean), n = l[l.indexOf(w) + 1];
-  ouvrir(t(FEN[w][0]), tit(i), corps(() => FEN[w][1](i)), w !== 'src' && n ? `<div class="pf"><button type="button" data-f="${n}">${t('suivant', t(FEN[n][0]))}</button></div>` : '');
+  ouvrir(t(FEN[w][0]), tit(i), corps(() => FEN[w][1](i)));
 }
 const fenP = c => { ouvrir(t(PRV[c][0]), t('dPrive'), `<p class="note">${t('prS')}</p><label class="champ"><span>${t('prQ')}</span><input id="qp" type="search" data-c="${c}" autocomplete="off"></label><ul class="lp">${listeP(c, '')}</ul>`); };
 const fenA = i => { ouvrir(bi(FA[i].n), t('dAide'), corps(() => FEN.bac[1](i) + FEN.ins[1](i)) + `<h3>${t('fSrc')}</h3>` + FEN.src[1](i)); };
@@ -252,7 +271,7 @@ function rendre(foc) {
   const [a, b, w] = lieu(), d = DOMS.find(z => z.r === a), e = a === 'ecole' && F[b], page = e ? 'ecole/' + b : a === 'ville' && D.V[b] ? 'ville/' + b : a === 'metier' && M[b] ? 'metier/' + b : a, cle = page + LG + BAC;
   document.documentElement.lang = k() ? 'ar' : 'fr'; document.documentElement.dir = k() ? 'rtl' : 'ltr';
   if (cle !== ICI) {
-    const [tt, h] = e ? pages.ecole(b) : d ? pages.domaine(d) : a === 'ville' && D.V[b] ? pages.ville(b) : a === 'metier' && M[b] ? pages.metier(b) : a === 'metiers' ? pages.metiers() : a === 'villes' ? pages.villes() : a === 'ma-liste' ? pages.liste() : a === 'a-propos' ? pages.apropos() : pages.accueil(), meme = ICI && ICI.startsWith(page) && ICI.length === cle.length; ICI = cle;
+    const [tt, h] = e ? pages.ecole(b) : d ? pages.domaine(d) : a === 'ville' && D.V[b] ? pages.ville(b) : a === 'metier' && M[b] ? pages.metier(b) : a === 'metiers' ? pages.metiers() : a === 'villes' ? pages.villes() : a === 'seuils' ? pages.seuils() : a === 'ma-liste' ? pages.liste() : a === 'a-propos' ? pages.apropos() : pages.accueil(), meme = ICI && ICI.startsWith(page) && ICI.length === cle.length; ICI = cle;
     const moins = new Date(Date.now() - 45 * 864e5).toISOString().slice(0, 10), vieux = moins > D.vu;
     const act = !a || d || e ? 'nDom' : /^metier/.test(a) ? 'nMet' : /^ville/.test(a) ? 'nVil' : a === 'ma-liste' ? 'nLis' : '';
     $('tete').innerHTML = `<div class="in"><a class="logo" href="#/">${t('nom')}</a><nav class="men" aria-label="${t('navL')}">${[['nDom', '#/'], ['nMet', '#/metiers'], ['nVil', '#/villes'], ['nLis', '#/ma-liste']].map(([c, h2]) => `<a href="${h2}"${c === act ? ' aria-current="page"' : ''}>${t(c)}${c === 'nLis' ? `<span id="nl">${LISTE.length ? ` (${LISTE.length})` : ''}</span>` : ''}</a>`).join('')}</nav><button type="button" id="langue" lang="${k() ? 'fr' : 'ar'}">${T.autre[k()]}</button></div>${vieux ? `<p class="vieux">${t('perime', jour(D.vu))}</p>` : ''}`;

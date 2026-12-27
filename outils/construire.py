@@ -53,6 +53,7 @@ def donnees():
     for e in lire('est-filieres.csv'):
         d = D['est']; d.setdefault('es', {}).setdefault(tr(e['Ville']), []).append([tr(e['Filière']), int(e['Places'])])
         g = d.setdefault('ss', [[e['Source']], '']); g[1] = ', '.join(dict.fromkeys([*filter(None, g[1].split(', ')), e['Page de la source']]))
+    for a in lire('adresses.csv'): D[a['Formation']].setdefault('web', {})[a['Ville']] = a['Site']
     for e in lire('ingenieurs-filieres.csv'):
         D[e['Formation']].setdefault('es', {}).setdefault(tr(e['Ville']), []).append([tr(e['Filière'])])
         if e['Liste'] != 'Complète' and e['Ville'] not in D[e['Formation']].setdefault('inc', []): D[e['Formation']]['inc'].append(e['Ville'])

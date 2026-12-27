@@ -79,6 +79,7 @@ Ajouter les quatre lignes de 2028 dans `calendrier-bac.csv`. Si elles ne sont pa
 | `calendrier-bac.csv` | Examens et résultats du bac |
 | `pieces.csv` | Pièces à fournir |
 | `places.csv`, `licence-education-places.csv` | Places par ville et par filière |
+| `adresses.csv` | Site de chaque école, ville par ville |
 | `est-filieres.csv` | Filières et places de chaque EST, d'après la note officielle |
 | `ingenieurs-filieres.csv` | Filières de chaque ENSA et de chaque ENSAM, d'après le site de l'école. Dans la dernière colonne, `Incomplète` affiche « Liste incomplète » aux élèves |
 | `presentations.csv` | Texte de présentation, diplôme et spécialités de chaque école, séparées par ` / `. Un tiret `-` cache la ligne « Spécialités » |

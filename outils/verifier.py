@@ -137,6 +137,13 @@ for v in sorted(set(est) | set(note)):
     if est.get(v) != note.get(v):
         erreurs.append(f'est-filieres.csv, {v} : les filières donnent {est.get(v)} places, places.csv en donne {note.get(v)}')
 
+# Adresses des écoles : ville connue, adresse bien écrite, une seule par ville
+vues = set()
+for i, l in lire('adresses.csv'):
+    if l['Formation'] not in formations or l['Ville'] not in {v['Ville'] for _, v in lire('villes.csv')} or not re.fullmatch(r'[a-z0-9-]+(\.[a-z0-9-]+)+(/[a-z0-9-]+)*', l['Site']) or (l['Formation'], l['Ville']) in vues:
+        erreurs.append(f"adresses.csv, ligne {i} : école, ville ou adresse à corriger")
+    vues.add((l['Formation'], l['Ville']))
+
 # Filières des ENSA et des ENSAM : une liste pour chaque ville de la note officielle, sans ville en trop ni filière écrite deux fois
 ing = defaultdict(list)
 for i, l in lire('ingenieurs-filieres.csv'):

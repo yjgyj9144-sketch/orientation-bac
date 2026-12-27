@@ -53,7 +53,8 @@ Concept, nom, forme, visuel et technologies sont libres.
 
 ## Le site actuel (consignes du commanditaire, 2026-12-27 : elles passent avant les sections plus anciennes)
 - « Garder ce style » : portail simple, Arial, tableaux, traits, une photo réelle par domaine. Ne plus changer l'apparence.
-- « Ne pas compliquer le site » : d'abord les domaines ou les écoles, puis un clic, puis une ligne par information (lieu, durée, diplôme, spécialités, bac, seuils, sélection, inscription). Le détail s'ouvre dans une fenêtre. Textes très courts.
+- « Ne pas compliquer le site » : d'abord les domaines ou les écoles, puis un clic, puis la page de l'école avec les six cadres du guide, dans le même ordre (objectifs, formation et diplôme, conditions, candidature, accès, adresses). Le PDF est la base : ne plus chercher sur Internet sans demande. Le détail s'ouvre dans une fenêtre. Textes très courts.
+- Montrer un exemple, attendre l'accord, puis continuer. Quand une aide du commanditaire est nécessaire, la demander en arabe simple.
 - Seuils : ne pas afficher leur source à côté ; dire seulement qu'ils sont approximatifs.
 - Pas de dessins, pas de cartes arrondies, pas de dégradés, rien qui rappelle un style « IA ».
 - Seulement l'entrée après le bac : jamais les concours ouverts avec un DEUG, un DUT, un BTS ou une licence.
