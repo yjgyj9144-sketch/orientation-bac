@@ -51,7 +51,6 @@ Pour améliorer son choix : cliquer sur « تحسين الاختيار » et dé
 Plateforme commune avec la médecine;;منصة مشتركة مع الطب
 Même zone que la médecine;;المنطقة نفسها كالطب
 "Fès ; Rabat pour Nador";;فاس؛ والرباط بالنسبة للناظور
-Tout l'Oriental va à Fès, sauf Nador;;جهة الشرق كلها تابعة لفاس، ما عدا الناظور
 Avant 16 h 30;;قبل الساعة 16:30
 25 et 26 juillet;;25 و26 يوليوز
 8 600 en 2025;;8600 في 2025
@@ -59,7 +58,6 @@ Moins de 5/20;;أقل من 5/20
 Épreuve de la spécialité (1 h 30, coefficient 2), français (1 h, coefficient 1), puis entretien d'aptitude;;اختبار التخصص (ساعة ونصف، المعامل 2)، الفرنسية (ساعة، المعامل 1)، ثم مقابلة الأهلية
 Présélection;;انتقاء أولي
 Oujda, Nador, Taza, Fès, Rabat, Casablanca;;وجدة، الناظور، تازة، فاس، الرباط، الدار البيضاء
-Selon la spécialité : voir ispits-oriental.csv;Selon la spécialité;حسب التخصص
 Choisir plus d'un institut ou plus d'une spécialité, ou n'en choisir aucune, annule la candidature;;اختيار أكثر من معهد أو أكثر من تخصص، أو عدم الاختيار، يلغي الترشيح
 Cinq licences de 36 places;;خمس إجازات، 36 مقعدا لكل واحدة
 Deux licences de 36 places;;إجازتان، 36 مقعدا لكل واحدة
@@ -165,7 +163,6 @@ Au plus par catégorie;;على الأكثر في كل فئة
 Pour améliorer son choix : cliquer sur « تحسين الاختيار » et déposer son dossier dans l'établissement déjà obtenu;;لتحسين الاختيار: الضغط على « تحسين الاختيار » وإيداع الملف في المؤسسة المحصل عليها
 La faculté dépend de la province où le bac a été obtenu;;تتحدد الكلية حسب الإقليم الذي حصلت فيه على البكالوريا
 Oujda, Nador, selon la filière;;وجدة أو الناظور، حسب المسلك
-"Troncs communs : Oriental et Al Hoceima ; six provinces de plus pour les études amazighes. Filières sans tronc commun : tout le Maroc. La note ne dit pas qui va à Oujda et qui va à Nador : à demander à l'université";;الجذوع المشتركة: جهة الشرق والحسيمة، مع ستة أقاليم إضافية للدراسات الأمازيغية. المسالك بدون جذع مشترك: المغرب كله. المذكرة لا تحدد من يدرس بوجدة ومن يدرس بالناظور: يجب سؤال الجامعة
 12/20 en moyenne générale, en arabe, en français et en anglais ou espagnol;;12/20 في المعدل العام وفي العربية والفرنسية وفي الإنجليزية أو الإسبانية
 Récitation du Coran entier;;استظهار القرآن الكريم كاملا
 15 et 16 juillet;;15 و16 يوليوز
@@ -233,8 +230,6 @@ Son et image. Bac professionnel : « maintenance et systèmes numériques », é
 Coefficients dans coefficients.csv;Un coefficient dépend de la série;يوجد معامل حسب الشعبة
 « Bac scientifique ou économique » : liste exacte non donnée. Bac économique : pour deux spécialités seulement;;« بكالوريا علمية أو اقتصادية »: اللائحة الدقيقة غير مذكورة. البكالوريا الاقتصادية: لتخصصين فقط
 Le bac n'est pas exigé;;البكالوريا غير مطلوبة
-Selon la filière : voir cpge-oriental.csv;Selon la filière;حسب المسلك
-Selon la spécialité : voir bts-oriental.csv;Selon la spécialité;حسب التخصص
 Selon la spécialité. Coefficients dans coefficients.csv;Selon la spécialité;حسب التخصص
 Accès ouvert à tous les bacheliers;;الولوج مفتوح لكل الحاصلين على البكالوريا
 Bac du secondaire ou bac de l'enseignement traditionnel (« atiq »);;بكالوريا التعليم الثانوي أو بكالوريا التعليم العتيق
@@ -278,12 +273,9 @@ Marrakech;;مراكش
 Meknès;;مكناس
 Mohammedia;;المحمدية
 Nouaceur;;النواصر
-Oriental : voir ofppt-oriental.csv;Plusieurs villes de l'Oriental;عدة مدن بجهة الشرق
 Ouarzazate;;ورزازات
 Oujda, Fès, Marrakech et autres : voir l'avis;Oujda, Fès, Marrakech et d'autres villes;وجدة، فاس، مراكش ومدن أخرى
 Oujda, Nador;;وجدة، الناظور
-Pour l'Oriental : voir bts-oriental.csv;Plusieurs villes de l'Oriental;عدة مدن بجهة الشرق
-Pour l'Oriental : voir cpge-oriental.csv;Plusieurs villes de l'Oriental;عدة مدن بجهة الشرق
 Rabat;;الرباط
 Rabat, Casablanca, Fès;;الرباط، الدار البيضاء، فاس
 Rabat, Dakhla;;الرباط، الداخلة
@@ -397,7 +389,6 @@ Sciences industrielles;;العلوم الصناعية
 Études islamiques;;الدراسات الإسلامية
 Tout le Maroc;;كل المغرب
 Oriental;;جهة الشرق
-Oriental et Drâa-Tafilalet;;الشرق ودرعة تافيلالت
 Deux régions;;جهتان
 Trois régions;;ثلاث جهات
 Quatre régions;;أربع جهات
@@ -411,7 +402,7 @@ Ibn Sina;;ابن سينا
 Lycée technique;;الثانوية التقنية
 Mehdi Ben Barka;;المهدي بن بركة
 Al Maghreb Al Arabi;;المغرب العربي
-Zoulikha Naciri;;زليخة الناصري
+Zoulikha Naciri;;زوليخة الناصري
 Moulay Youssef;;مولاي يوسف
 Mohammed V;;محمد الخامس
 "Mohammed VI d'excellence ; Mohammed V";;محمد السادس للتميز؛ محمد الخامس
@@ -422,7 +413,6 @@ Omar Ben Abdelaziz;;عمر بن عبد العزيز
 Moulay Idriss;;مولاي إدريس
 Omar Ibn Al Khattab;;عمر بن الخطاب
 Abdelkrim El Khattabi;;عبد الكريم الخطابي
-Aucune classe dans l'Oriental;;لا يوجد أي قسم بجهة الشرق
 Places partagées avec une partie de la région Fès-Meknès;;مقاعد مشتركة مع جزء من جهة فاس مكناس
 SVT : option sport seulement;;علوم الحياة والأرض: خيار الرياضة فقط
 "SM-A et SM-B : 90 % ; SP : 10 %";"Sciences mathématiques A et B : 90 % ; sciences physiques : 10 %";العلوم الرياضية أ وب: 90%؛ العلوم الفيزيائية: 10%
@@ -836,3 +826,179 @@ En 2026 : bac 2026;;في 2026: بكالوريا 2026
 "Deux sites privés donnent le 22 juillet 2026 ; le guide parle d'un oral, pas d'un écrit : à vérifier";Deux sites privés donnent le 22 juillet 2026, sans dire si c'est l'oral : à vérifier;موقعان خاصان يذكران 22 يوليوز 2026 دون توضيح هل هو الشفوي: يجب التحقق
 Plusieurs adresses du site d'inscription circulent : demandez la bonne à l'institut;;تتداول عدة عناوين لموقع التسجيل: اسأل المعهد عن العنوان الصحيح
 Quatre adresses différentes selon les sources, aucune vérifiée;;أربعة عناوين مختلفة حسب المصادر، ولا واحد منها مؤكد
+Moulay El Hassan;;مولاي الحسن
+Centre des classes préparatoires;;مركز الأقسام التحضيرية
+Charif Al Idrissi;;الشريف الإدريسي
+Salmane Al Farissi;;سلمان الفارسي
+Mohammed VI;;محمد السادس
+Ibn Abdoun;;ابن عبدون
+Al Khansaa;;الخنساء
+Ar-Razi;;الرازي
+Ar-Razi technique;;الرازي التقنية
+Ibn Taimiya;;ابن تيمية
+Moulay Abdellah;;مولاي عبد الله
+Moulay Ali Chérif;;مولاي علي الشريف
+Reda Slaoui;;رضا السلاوي
+Lissane Eddine Ibn Al Khatib;;لسان الدين بن الخطيب
+Bab Sahara;;باب الصحراء
+Prince Moulay El Hassan;;الأمير مولاي الحسن
+Okba Ibn Nafie;;عقبة بن نافع
+Omar El Khayyam;;عمر الخيام
+Al Idrissi technique;;الإدريسي التقنية
+Youssef Ben Tachfine;;يوسف بن تاشفين
+Hassan II;;الحسن الثاني
+Imam Al Ghazali;;الإمام الغزالي
+Al Kindi;;الكندي
+Ibn Ghazala;;ابن غزالة
+Lalla Khadija;;للا خديجة
+Al Farabi;;الفارابي
+Prince Moulay Abdellah;;الأمير مولاي عبد الله
+Ibn Al Haytham;;ابن الهيثم
+Al Massira Al Khadra;;المسيرة الخضراء
+Al Badissi;;البادسي
+Moulay Mohammed Ben Abdellah;;مولاي محمد بن عبد الله
+Anoual;;أنوال
+Ibn Yassine;;ابن ياسين
+Abdellah Guennoun;;عبد الله كنون
+Tassaout;;تساوت
+Al Ijtihad;;الاجتهاد
+Centre Atlas;;مركز أطلس
+Lycée hôtelier et touristique;;الثانوية التأهيلية لمهن الفندقة والسياحة
+Aïcha El Jabri;;عائشة الجابري
+Lycée professionnel;;الثانوية المهنية
+Zenata;;زناتة
+Droit privé en arabe;;القانون الخاص بالعربية
+Université Mohammed V;;جامعة محمد الخامس
+Université Hassan II;;جامعة الحسن الثاني
+Université Sidi Mohamed Ben Abdellah;;جامعة سيدي محمد بن عبد الله
+Université Cadi Ayyad;;جامعة القاضي عياض
+Université Mohammed Premier;;جامعة محمد الأول
+Université Chouaïb Doukkali;;جامعة شعيب الدكالي
+Université Abdelmalek Essaâdi;;جامعة عبد المالك السعدي
+Université Moulay Ismaïl;;جامعة مولاي إسماعيل
+Université Ibn Tofaïl;;جامعة ابن طفيل
+Université Ibn Zohr;;جامعة ابن زهر
+Université Hassan Ier;;جامعة الحسن الأول
+Université Sultan Moulay Slimane;;جامعة السلطان مولاي سليمان
+Droit public en arabe;;القانون العام بالعربية
+Droit privé en français;;القانون الخاص بالفرنسية
+Droit public en français;;القانون العام بالفرنسية
+Sciences économiques;;العلوم الاقتصادية
+Sciences de gestion;;علوم التدبير
+Études arabes;;الدراسات العربية
+Études françaises;;الدراسات الفرنسية
+Études anglaises;;الدراسات الإنجليزية
+Études espagnoles;;الدراسات الإسبانية
+Études allemandes;;الدراسات الألمانية
+Études italiennes;;الدراسات الإيطالية
+Études amazighes;;الدراسات الأمازيغية
+Géographie;;الجغرافيا
+Histoire et patrimoine;;التاريخ والتراث
+Sociologie;;علم الاجتماع
+Psychologie;;علم النفس
+Anthropologie;;الأنثروبولوجيا
+Charia et droit;;الشريعة والقانون
+Charia, droit et société;;الشريعة والقانون والمجتمع
+Biologie;;علوم الحياة
+Géologie;;علوم الأرض
+Physique;;الفيزياء
+Chimie;;الكيمياء
+Informatique appliquée;;المعلوميات التطبيقية
+Communication des organisations;;تواصل المنظمات
+Études portugaises;;الدراسات البرتغالية
+Métiers de la communication digitale;;مهن التواصل الرقمي
+Langue et culture chinoises;;اللغة والثقافة الصينية
+Business administration;;إدارة الأعمال
+Entrepreneuriat et administration des affaires;;الريادة وإدارة الأعمال
+Droit et économie;;القانون والاقتصاد
+Études politiques et géostratégiques;;الدراسات السياسية والجيوستراتيجية
+Administration du tourisme;;إدارة السياحة
+Électronique, informatique et robotique;;الإلكترونيك والمعلوميات والروبوتيك
+Accompagnateurs sociaux;;المواكبون الاجتماعيون
+Arts et média;;الفنون والإعلام
+Socio-anthropologie du changement;;سوسيوأنثروبولوجيا التغيير
+Intelligence artificielle et numérisation en finance islamique;;الذكاء الاصطناعي والرقمنة في التمويل الإسلامي
+Analyste juridique et fiscal;;المحلل القانوني والجبائي
+Digital communication, culture and entrepreneurship;;التواصل الرقمي والثقافة وريادة الأعمال
+Métiers du journalisme et des médias numériques;;مهن الصحافة والإعلام الرقمي
+Métiers de la justice;;المهن القضائية
+Langues appliquées à la culture, en français;;اللغات المطبقة على الثقافة، بالفرنسية
+Études linguistiques;;دراسات لغوية
+Études littéraires;;دراسات أدبية
+Languages applied to culture, en anglais;;اللغات المطبقة على الثقافة، بالإنجليزية
+Management du tourisme et de l'hospitalité;;تدبير السياحة والضيافة
+Études africaines;;الدراسات الإفريقية
+Sciences de l'information et de la communication stratégique, en arabe;;علوم الإعلام والتواصل الاستراتيجي
+Industries culturelles et art cinématographique;;الصناعات الثقافية والفن السينمائي
+Sciences de l'information et de la communication;;علوم الإعلام والتواصل، بالفرنسية
+Psychologie de la motivation;;سيكولوجية التحفيز
+Management portuaire et logistique;;تدبير الموانئ واللوجستيك
+Électronique et systèmes embarqués;;الإلكترونيك والأنظمة المدمجة
+Environnement et génie civil;;البيئة والهندسة المدنية
+Mathématiques et intelligence artificielle;;الرياضيات والذكاء الاصطناعي
+Communication culturelle et civilisationnelle;;التواصل الثقافي والحضاري
+Fondements de la religion et questions contemporaines;;أصول الدين وقضايا العصر
+Pensée islamique et dialogue des civilisations;;الفكر الإسلامي والحوار الحضاري
+Théologie et philosophie islamique;;علم الكلام والفلسفة الإسلامية
+Journalisme et médias;;الصحافة والإعلام
+Études chinoises;;الدراسات الصينية
+Métiers des arts et des médias : design graphique et arts publicitaires;;المهن الفنية والوسائطية: التصميم الكرافيكي وفنون الإشهار
+Métiers des arts et des médias : audiovisuel;;المهن الفنية والوسائطية: السمعي البصري
+Métiers du théâtre et du spectacle : jeu et interprétation;;مهن المسرح وفنون العرض: التمثيل والتشخيص
+Métiers du théâtre et du spectacle : scénographie;;مهن المسرح وفنون العرض: السينوغرافيا
+Assistance sociale;;المساعدة الاجتماعية
+Éducation inclusive des personnes en situation de handicap;;التربية الدامجة للأشخاص في وضعية إعاقة
+Éducation et insertion sociale;;التربية والإدماج الاجتماعي
+Arts et patrimoine;;الفنون والتراث
+Langues, communication et traduction;;اللغات والتواصل والترجمة
+Gestion de la production cinématographique et audiovisuelle;;تدبير الإنتاج السينمائي والسمعي البصري
+Langues étrangères appliquées et communication;;اللغات الأجنبية التطبيقية والتواصل
+Langues étrangères appliquées;;اللغات الأجنبية التطبيقية
+Media digital;;الإعلام الرقمي
+Cybersécurité;;الأمن السيبراني
+Ingénierie sociale et culturelle;;الهندسة الاجتماعية والثقافية
+Sciences;;العلوم
+Techniques de gestion;;تقنيات التدبير
+Toutes les branches;;كل الشعب
+Techniques scientifiques;;التقنيات العلمية
+Bac pro industriel;;البكالوريا المهنية الصناعية
+Bac pro dessin de bâtiment;;البكالوريا المهنية رسم البناء
+Bac pro gros œuvre du bâtiment;;البكالوريا المهنية أوراش البناء
+Bac pro agricole;;البكالوريا المهنية الفلاحية
+Bac pro logistique;;البكالوريا المهنية اللوجستيك
+Bac pro maintenance informatique et réseaux;;البكالوريا المهنية الصيانة المعلوماتية والشبكات
+Bac pro arts et techniques du bois;;البكالوريا المهنية فنون وتقنيات الخشب
+Lettres;;الآداب
+Bac pro électrotechnique et équipements communicants;;البكالوريا المهنية الإلكتروتقنيك وأجهزة التواصل
+Bac pro fabrication mécanique;;البكالوريا المهنية التصنيع الميكانيكي
+Bac pro maintenance industrielle;;البكالوريا المهنية الصيانة الصناعية
+Bac pro systèmes électroniques et numériques;;البكالوريا المهنية النظم الإلكترونية والرقمية
+Bac pro construction métallique;;البكالوريا المهنية صناعة البنيات المعدنية
+Bac pro construction aéronautique;;البكالوريا المهنية صناعة الطائرات
+Bac pro maintenance de véhicules automobiles, option voitures;;البكالوريا المهنية صيانة السيارات، خيار السيارات الخفيفة
+Bac pro commerce;;البكالوريا المهنية التجارة
+Bac pro comptabilité;;البكالوريا المهنية المحاسبة
+L'université dépend de la province où vous avez obtenu le bac;;الجامعة تحدد حسب الإقليم الذي حصلت فيه على البكالوريا
+L'inscription se fait sur le site de l'université de votre province;;يتم التسجيل في موقع جامعة إقليمك
+Elle y publie ses facultés, ses filières et ses dates;;تنشر فيه الجامعة كلياتها ومسالكها وتواريخها
+Des facultés polydisciplinaires existent aussi à Errachidia, Khouribga, Larache, Nador, Ouarzazate, Safi, Taroudannt et Taza;;توجد كليات متعددة التخصصات أيضا بالرشيدية وخريبكة والعرائش والناظور وورزازات وآسفي وتارودانت وتازة
+Philosophie et sociologie;;الفلسفة وعلم الاجتماع
+SVT;;علوم الحياة والأرض
+Selon la filière : voir cpge-filieres.csv;Selon la filière;حسب المسلك
+Selon la spécialité : voir bts-specialites.csv;Selon la spécialité;حسب التخصص
+Selon la spécialité : voir ispits-specialites.csv;Selon la spécialité;حسب التخصص
+Accès ouvert, sans concours;;ولوج مفتوح، بدون مباراة
+Le cercle de Rommani en dépend aussi;;تلتحق بها أيضا دائرة الرماني
+Un écrit ou un oral est possible en plus du dossier;;يمكن إجراء اختبار كتابي أو شفوي إضافة إلى الملف
+30 dans chaque institut : Meknès, Oujda, Tétouan, Smara;;30 في كل معهد: مكناس ووجدة وتطوان والسمارة
+Niveau technicien : 25 places par spécialité dans chaque ville;;مستوى التقني: 25 مقعدا لكل تخصص في كل مدينة
+Au 1er septembre de l'année;;في فاتح شتنبر من السنة
+Selon la filière;;حسب الشعبة
+Technicien spécialisé : le bac est exigé. Technicien : il faut avoir terminé la deuxième année du bac;;التقني المتخصص: البكالوريا مطلوبة. التقني: يجب إتمام السنة الثانية بكالوريا
+Le tableau de correspondance de l'année dit quels bacs ouvrent chaque filière;;يحدد جدول المطابقة الخاص بالسنة شعب البكالوريا المقبولة في كل شعبة تكوين
+Classement sur la moyenne du bac;;الترتيب حسب معدل البكالوريا
+Technicien spécialisé;;تقني متخصص
+"Ordre du classement : 12/20 ou plus d'abord ; puis moins de 12 avec un bac sciences mathématiques, puis technique ou professionnel, puis les autres bacs";;ترتيب الانتقاء: أولا 12/20 فأكثر، ثم أقل من 12 ببكالوريا العلوم الرياضية، ثم التقنية أو المهنية، ثم باقي الشعب
+Inscription possible sans attendre le classement avec 12/20 ou plus, ou avec un bac technique ou professionnel qui correspond à la filière;;يمكن التسجيل دون انتظار الترتيب بمعدل 12/20 فأكثر، أو ببكالوريا تقنية أو مهنية مطابقة للشعبة
+17 instituts dans tout le Maroc : la liste des villes est incomplète ici;;17 معهدا في كل المغرب: لائحة المدن هنا غير كاملة
+Vérifier sur www.emploi-public.ma quels instituts ouvrent la filière génie civil;;تحقق في www.emploi-public.ma من المعاهد التي تفتح شعبة الهندسة المدنية

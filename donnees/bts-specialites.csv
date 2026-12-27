@@ -1,0 +1,32 @@
+﻿N°;Spécialité;Nom arabe;Séries admises;Épreuve possible en plus du dossier;Part des bacs techniques et professionnels (%);Part des autres bacs (%);Année;Source;Remarque
+1;Maintenance automobile;صيانة السيارات;SM-A, SM-B, SP, STE, STM, PRO-MAIN, PRO-FABM, PRO-ELEC, PRO-AUTO;Non;75;25;2026;note-2026-bts;
+2;Arts et industries graphiques;فنون وصناعات الطباعة;SM-A, SM-B, SP, SVT, STE, STM, ARTS, PRO-MODE;Non;50;50;2026;note-2026-bts;
+3;Audiovisuel;السمعي البصري;TOUTES;Non;50;50;2026;note-2026-bts;
+4;Moules et outillages;القالبية;SM-A, SM-B, SP, STM, PRO-FABM, PRO-AERO, PRO-STRM;Non;75;25;2026;note-2026-bts;
+5;Plastiques et composites;المواد اللدنية والمركبة;SM-A, SM-B, SP, STM, PRO-FABM, PRO-AERO, PRO-STRM;Non;75;25;2026;note-2026-bts;
+6;Maintenance industrielle;الصيانة الصناعية;SM-A, SM-B, SP, STE, STM, PRO-MAIN, PRO-ELEC;Non;50;50;2026;note-2026-bts;
+7;Génie énergétique;الهندسة الطاقية;SM-A, SM-B, SP, STE, STM, PRO-FROID, PRO-ENR;Non;50;50;2026;note-2026-bts;
+8;Innovation de produits industriels;ابتكار المنتوج الصناعي;SM-A, SM-B, SP, STE, STM, PRO-MAIN, PRO-FABM, PRO-AERO, PRO-STRM;Non;50;50;2026;note-2026-bts;
+9;Génie mécanique et productique;الهندسة الميكانيكية والإنتاجياتية;SM-A, SM-B, SP, STE, STM, PRO-FABM, PRO-AERO, PRO-STRM;Non;50;50;2026;note-2026-bts;
+10;Génie civil, option bâtiment;الهندسة المدنية خيار البناء;SM-A, SM-B, SP, SVT, SAGR, STE, STM, PRO-DESB, PRO-CHAN;Non;50;50;2026;note-2026-bts;
+11;Électromécanique et systèmes automatisés;الكهروحيليات والنظم الآلية;SM-A, SM-B, SP, STE, STM, PRO-ELEC;Non;50;50;2026;note-2026-bts;
+12;Électrotechnique;تقنيات الكهرباء;SM-A, SM-B, SP, STE, PRO-MAIN, PRO-ELEC, PRO-SEN;Non;50;50;2026;note-2026-bts;
+13;Électronique et informatique industrielle;الالكترونيك والمعلوميات الصناعية;SM-A, SM-B, SP, STE, PRO-SEN, PRO-ELEC, PRO-MAIN;Non;50;50;2026;note-2026-bts;
+14;Développement web;تطوير الويب الشامل;SM-A, SM-B, SP, SVT, SAGR, STE, STM, PRO-MIR;Non;50;50;2026;note-2026-bts;
+15;Systèmes et réseaux informatiques;الأنظمة والشبكات المعلومياتية;SM-A, SM-B, SP, SVT, SAGR, STE, STM, PRO-MIR;Non;50;50;2026;note-2026-bts;
+16;Développement d'applications informatiques;تطوير التطبيقات المعلومياتية;SM-A, SM-B, SP, SVT, SAGR, STE, STM, PRO-MIR;Non;50;50;2026;note-2026-bts;
+17;Gestion administrative;التسيير الإداري;SM-A, SM-B, SP, SVT, ECO, SGC, LET, SH, PRO-AGRI, PRO-COM, PRO-COMPTA, PRO-GEST, PRO-LOG;Non;50;50;2026;note-2026-bts;
+18;Technico-commercial;تقنو-تجاري;SM-A, SM-B, SP, SVT, STE, STM, ECO, SGC, PRO-SEN, PRO-ELEC;Non;50;50;2026;note-2026-bts;
+19;Gestion des PME;تدبير المقاولات الصغرى والمتوسطة;SM-A, SM-B, SP, SVT, SAGR, ECO, SGC, PRO-AGRI, PRO-COM, PRO-COMPTA, PRO-GEST, PRO-LOG;Non;50;50;2026;note-2026-bts;
+20;Management touristique;التدبير السياحي;SM-A, SM-B, SP, SVT, ECO, SGC, LET, SH, PRO-CUIS, PRO-REST, PRO-HOT, PRO-AGRI, PRO-COM, PRO-COMPTA, PRO-GEST, PRO-LOG;Non;50;50;2026;note-2026-bts;
+21;Management commercial;التدبير التجاري;SM-A, SM-B, SP, SVT, SAGR, ECO, SGC, PRO-COM, PRO-COMPTA, PRO-LOG;Non;50;50;2026;note-2026-bts;
+22;Comptabilité et gestion;المحاسبة والتسيير;SM-A, SM-B, SP, SVT, SAGR, ECO, SGC, PRO-COM, PRO-COMPTA, PRO-LOG;Non;50;50;2026;note-2026-bts;
+23;Management en restauration;تسيير المطعمة;SM-A, SM-B, SP, SVT, SAGR, ECO, SGC, LET, SH, PRO-CUIS, PRO-REST, PRO-HOT, PRO-AGRI, PRO-COM, PRO-COMPTA, PRO-GEST, PRO-LOG;Oui;50;50;2026;note-2026-bts;
+24;Arts culinaires, arts de la table et services;فن الطبخ، فن المائدة والخدمات;SM-A, SM-B, SP, SVT, SAGR, ECO, SGC, LET, SH, PRO-CUIS, PRO-REST, PRO-HOT, PRO-AGRI, PRO-COM, PRO-COMPTA, PRO-GEST, PRO-LOG;Oui;50;50;2026;note-2026-bts;
+25;Développement en intelligence artificielle;تطوير في الذكاء الاصطناعي;SM-A, SM-B, SP, SVT, STE, STM;Non;50;50;2026;note-2026-bts;
+26;Banque et assurance;البنك والتأمين;SM-A, SM-B, SP, SVT, ECO, SGC, PRO-COM, PRO-COMPTA;Non;50;50;2026;note-2026-bts;
+27;Énergies renouvelables et efficacité énergétique;الطاقات المتجددة والنجاعة الطاقية;SM-A, SM-B, SP, STE, STM;Oui;75;25;2026;note-2026-bts;
+28;Traitement de l'eau;أساليب معالجة المياه;SM-A, SM-B, SP, SVT, SAGR, STE, STM;Oui;25;75;2026;note-2026-bts;
+29;Marketing digital et e-commerce;التسويق الرقمي والتجارة الالكترونية;SM-A, SM-B, SP, SVT, STE, STM, ECO, SGC, PRO-SEN, PRO-ELEC;Oui;50;50;2026;note-2026-bts;
+30;Management du sport;التدبير الرياضي;SM-A, SM-B, SP, SVT, STE, STM, ECO, SGC, PRO-SEN, PRO-ELEC;Oui;50;50;2026;note-2026-bts;SVT : option sport seulement
+31;Maintenance électromécanique et hydromécanique;الصيانة الكهروميكانيكية والهيدروميكانيكية;SM-A, SM-B, SP, STE, STM;Oui;75;25;2026;note-2026-bts;

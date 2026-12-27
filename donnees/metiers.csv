@@ -27,8 +27,8 @@ artisan;Artisan d'art;صانع تقليدي;Il travaille le bois, le métal ou l
 textile;Technicien du textile;تقني النسيج;Il suit la fabrication des tissus et des vêtements.;يتابع صناعة الأثواب والملابس.;esith-licence, esith-ts
 archeologue;Archéologue;عالم آثار;Il fouille la terre et étudie les traces du passé.;ينقب في الأرض ويدرس آثار الماضي.;insap
 hotellerie;Responsable d'hôtel;مسؤول فندق;Il accueille les clients et organise les équipes de l'hôtel.;يستقبل الزبناء وينظم فرق الفندق.;isitt
-professeur;Professeur;أستاذ;Il explique, fait travailler la classe et aide chaque élève à progresser.;يشرح ويشغل القسم ويساعد كل تلميذ على التقدم.;licence-education, ump
-juriste;Juriste;رجل قانون;Il connaît les lois et conseille les personnes ou les entreprises.;يعرف القوانين وينصح الأشخاص أو المقاولات.;ump
+professeur;Professeur;أستاذ;Il explique, fait travailler la classe et aide chaque élève à progresser.;يشرح ويشغل القسم ويساعد كل تلميذ على التقدم.;licence-education, universite
+juriste;Juriste;رجل قانون;Il connaît les lois et conseille les personnes ou les entreprises.;يعرف القوانين وينصح الأشخاص أو المقاولات.;universite
 solaire;Technicien en énergie solaire;تقني الطاقة الشمسية;Il installe et répare les panneaux solaires.;يركب الألواح الشمسية ويصلحها.;ifmeree-ts
 logisticien;Logisticien;مختص في اللوجستيك;Il organise le stockage et le transport des marchandises.;ينظم تخزين البضائع ونقلها.;iftl, ismtl, istp
 electromecanicien;Électromécanicien;كهروميكانيكي;Il installe et répare les machines électriques d'une usine.;يركب الآلات الكهربائية في المصنع ويصلحها.;imt, itsmaer, ofppt
@@ -40,6 +40,6 @@ entraineur;Entraîneur sportif;مدرب رياضي;Il prépare les séances et f
 educateur;Éducateur de jeunes enfants;مربي الطفولة الصغرى;Il s'occupe des petits et les aide à grandir par le jeu.;يعتني بالأطفال الصغار ويساعدهم على النمو عبر اللعب.;irfcjs, licence-education
 kinesitherapeute;Kinésithérapeute;مروض طبي;Il aide un malade ou un blessé à bouger de nouveau.;يساعد المريض أو المصاب على الحركة من جديد.;ispits
 sous-officier;Sous-officier;ضابط صف;Il encadre un groupe de soldats et maîtrise un métier technique.;يؤطر مجموعة من الجنود ويتقن مهنة تقنية.;sof-terre, sof-air, sof-marine, sof-fa
-etudes-islamiques;Spécialiste des études islamiques;مختص في الدراسات الإسلامية;Il étudie le Coran, le hadith et le droit musulman, et peut les enseigner.;يدرس القرآن والحديث والفقه، ويمكنه تدريسها.;edhh, imslec, ump
+etudes-islamiques;Spécialiste des études islamiques;مختص في الدراسات الإسلامية;Il étudie le Coran, le hadith et le droit musulman, et peut les enseigner.;يدرس القرآن والحديث والفقه، ويمكنه تدريسها.;edhh, imslec, universite
 technicien-agricole;Technicien agricole;تقني فلاحي;Il suit les cultures et l'irrigation d'une ferme.;يتابع المزروعات والسقي في الضيعة.;itsa-zraib, itsat, itsgrt, itsmaer
 manager-sport;Responsable d'un club sportif;مسؤول ناد رياضي;Il organise un club, ses équipes et ses compétitions.;ينظم النادي وفرقه ومنافساته.;ims-kenitra, iss-settat, iss-fes

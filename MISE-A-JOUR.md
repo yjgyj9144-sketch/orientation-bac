@@ -85,10 +85,19 @@ Ajouter les quatre lignes de 2028 dans `calendrier-bac.csv`. Si elles ne sont pa
 | `presentations.csv` | Texte de présentation, diplôme et spécialités de chaque école, séparées par ` / `. Un tiret `-` cache la ligne « Spécialités » |
 | `seuils.csv` | Seuils approximatifs des années passées |
 | `coefficients.csv` | Poids de chaque série dans la présélection |
-| `bts-oriental.csv`, `cpge-oriental.csv`, `ispits-oriental.csv`, `ofppt-oriental.csv` | Spécialités et villes pour l'Oriental |
+| `centres.csv` | **Quel centre reçoit quel élève**, dans tout le Maroc : prépas, BTS, ISPITS, IFPS, ENCG, ENSA, médecine, universités… Une ligne par centre et par spécialité |
+| `provinces.csv` | Les 12 régions et leurs provinces. Casablanca y compte pour ses 8 directions |
+| `bts-specialites.csv`, `cpge-filieres.csv`, `ispits-specialites.csv` | Séries admises et règles de chaque spécialité |
+| `ofppt-filieres.csv`, `ofppt-villes.csv` | Filières de l'OFPPT et villes où elles existent, d'après www.myway.ac.ma |
 | `prive-*.csv` | Enseignement supérieur privé, d'après le guide |
 | `traductions.csv` | Chaque texte français et sa version arabe |
 | `formations.csv`, `series.csv`, `domaines.csv` | Les listes de base : y toucher rarement |
+
+## Remplir la colonne « Élèves de » de `centres.csv`
+- Tout le pays : `Tout le Maroc`.
+- Une région entière : son nom, comme dans `provinces.csv`. Deux régions : `Souss-Massa ; Guelmim-Oued Noun`.
+- Quelques provinces : `Fès-Meknès : Taza, Taounate`.
+- Ne jamais recopier une liste régionale : elle cache les autres villes. `verifier.py` s'arrête si une seule province du Maroc n'a pas de centre.
 
 ## Avant de donner le nouveau site à quelqu'un
 1. Ouvrir la fiche de chaque formation modifiée, en français **et** en arabe.

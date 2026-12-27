@@ -1,0 +1,24 @@
+﻿Spécialité;Nom arabe;Séries admises;Première épreuve écrite
+Infirmier polyvalent;ممرض متعدد الاختصاصات;SM-A, SM-B, SP, SVT, SAGR;SVT
+Anesthésie et réanimation;ممرض في التخدير والإنعاش;SM-A, SM-B, SP, SVT, SAGR;SVT
+Santé mentale;ممرض في الصحة النفسية;SM-A, SM-B, SP, SVT, SAGR;SVT
+Urgences et soins intensifs;ممرض في العلاجات الاستعجالية والعناية المركزة;SM-A, SM-B, SP, SVT, SAGR;SVT
+Santé de la famille et santé communautaire;ممرض في صحة الأسرة والصحة الجماعاتية;SM-A, SM-B, SP, SVT, SAGR;SVT
+Néphrologie et hémodialyse;ممرض مختص في أمراض الكلي وتصفية الدم;SM-A, SM-B, SP, SVT, SAGR;SVT
+Gériatrie;ممرض في أمراض الشيخوخة;SM-A, SM-B, SP, SVT, SAGR;SVT
+Bloc opératoire;ممرض مختص في العمليات الجراحية;SM-A, SM-B, SP, SVT, SAGR;SVT
+Nouveau-nés et enfants;ممرض في علاجات المواليد والأطفال;SM-A, SM-B, SP, SVT, SAGR;SVT
+Laboratoire;المختبر;SM-A, SM-B, SP, SVT, SAGR;Chimie
+Préparateur en pharmacie;محضر في الصيدلة;SM-A, SM-B, SP, SVT, SAGR;Chimie
+Diététique et nutrition;الحمية والتغذية;SM-A, SM-B, SP, SVT, SAGR;SVT
+Santé et environnement;الصحة والبيئة;SM-A, SM-B, SP, SVT, SAGR;SVT
+Radiologie;الأشعة;SM-A, SM-B, SP, SVT, SAGR;Physique
+Maintenance biomédicale;صيانة المعدات البيوطبية;SM-A, SM-B, SP, SVT, SAGR, STE, STM;Physique
+Statistiques sanitaires;الإحصائيات الصحية;SM-A, SM-B, SP, SVT, SAGR, ECO, SGC;Mathématiques
+Orthoptie;مقوم البصر;SM-A, SM-B, SP, SVT, SAGR;Physique
+Orthophonie;مصحح النطق;SM-A, SM-B, SP, SVT, SAGR, LET;SVT
+Psychomotricité;نفساني حركي;SM-A, SM-B, SP, SVT, SAGR, LET;SVT
+Ergothérapie;الترويض بالعمل;SM-A, SM-B, SP, SVT, SAGR, LET;SVT
+Kinésithérapie;الترويض الطبي;SM-A, SM-B, SP, SVT, SAGR;SVT
+Sage-femme;القبالة;SM-A, SM-B, SP, SVT, SAGR;SVT
+Assistant social;مساعد اجتماعي;SP, SVT, SAGR, LET;Philosophie et sociologie

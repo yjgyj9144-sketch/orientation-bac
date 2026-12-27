@@ -64,7 +64,8 @@ for i, l in faits:
         erreurs.append(f"{ou} : statut « {l['Statut']} » interdit avec la preuve {l['Preuve']}")
     if (not v) != (l['Statut'] == 'Absente'):
         erreurs.append(f'{ou} : une valeur vide doit être « Absente », et inversement')
-    if l['Preuve'] in '13' and not re.fullmatch(r'\d+(, \d+)*', l['Page de la source']):
+    # une plateforme officielle en ligne n'a pas de page numérotée : son adresse, dans sources.csv, en tient lieu
+    if l['Preuve'] in '13' and sources.get(l['Source'], {}).get('Nature') != 'Plateforme officielle' and not re.fullmatch(r'\d+(, \d+)*', l['Page de la source']):
         erreurs.append(f'{ou} : page de la source manquante')
     vus[(l['Formation'], ch, v, l['Précision'])] += 1
     if not v:
@@ -181,12 +182,95 @@ for i, l in lire('coefficients.csv'):
     if n is None or not 1 <= n <= 2 or l['Série du bac'] not in series or l['Source'] not in sources or not l['Page de la source']:
         erreurs.append(f'coefficients.csv, ligne {i} : coefficient, série, source ou page à corriger')
 
-for i, l in lire('bts-oriental.csv'):
-    q = [int(l[c]) for c in l if c and c.startswith('Part des')]
-    if sum(q) != 100 or any(c not in series for c in l['Séries admises'].split(', ')):
-        erreurs.append(f'bts-oriental.csv, ligne {i} : parts ou série à corriger')
-for nom in ('ispits-oriental.csv', 'cpge-oriental.csv'):
-    lire(nom)
+# Le site couvre tout le Maroc (consigne du commanditaire, 2026-12-27) : aucune province ne doit manquer.
+# Une liste de villes qui ne vaut que pour une région est une erreur, comme celle trouvée ce jour-là.
+provinces, reg = {}, defaultdict(set)
+for i, l in lire('provinces.csv'):
+    if l['Province'] in provinces or not l['الإقليم'] or not l['الجهة']:
+        erreurs.append(f"provinces.csv, ligne {i} : province écrite deux fois ou sans arabe")
+    provinces[l['Province']] = l['Région']; reg[l['Région']].add(l['Province'])
+if len(reg) != 12 or len(provinces) != 82:
+    erreurs.append(f'provinces.csv : {len(reg)} régions et {len(provinces)} provinces ; il en faut 12 et 82 (Casablanca compte pour 8 directions)')
+connues = {l['Ville'] for _, l in lire('villes.csv')}
+
+
+def recus(v):
+    """Provinces reçues par un centre, ou None si l'écriture n'est pas comprise."""
+    if v == 'Tout le Maroc':
+        return set(provinces)
+    z = set()
+    for m in v.split(' ; '):
+        r, deux, l = m.partition(' : ')
+        if not deux and r in reg:
+            z |= reg[r]; continue
+        for q in (l or r).split(', '):
+            t = {p for p in provinces if p == q or q == 'Casablanca' and p.startswith('Casablanca ')}
+            if not t or deux and any(provinces[p] != r for p in t):
+                return None
+            z |= t
+    return z
+
+
+# Écoles où chaque élève a droit à une seule ville par spécialité, ou à un seul groupe de villes
+centre, zones_de = [], defaultdict(list)
+for i, l in lire('centres.csv'):
+    z, s = recus(l['Élèves de']), sources.get(l['Source'])
+    if z is None:
+        erreurs.append(f"centres.csv, ligne {i} : province ou région inconnue « {l['Élèves de']} »"); continue
+    if l['Formation'] not in formations or l['Ville'] not in connues or not s or s['Année'] != l['Année'] or l['Places'] and not re.fullmatch(r'[1-9]\d*', l['Places']):
+        erreurs.append(f'centres.csv, ligne {i} : formation, ville, places, source ou année à corriger')
+    elif s['Nature'] != 'Plateforme officielle' and not re.fullmatch(r'\d+(, \d+)*', l['Page de la source']):
+        erreurs.append(f'centres.csv, ligne {i} : page de la source manquante')
+    centre.append(l); zones_de[l['Formation'], l['Spécialité']].append((l, z))
+# à l'université, seules les filières communes doivent exister pour chaque province : au moins 20
+communes = 0
+for (f, sp), L in sorted(zones_de.items()):
+    oubli = set(provinces) - set().union(*(z for _, z in L))
+    communes += f == 'universite' and not oubli and any(len(z) < 82 for _, z in L)
+    if oubli and f != 'universite':
+        erreurs.append(f"centres.csv, {f} {sp} : aucun centre pour {', '.join(sorted(oubli)[:6])}{' et d’autres' if len(oubli) > 6 else ''}")
+    if f in ('medecine', 'pharmacie', 'dentaire'):
+        for p in provinces:
+            if (n := sum(p in z for _, z in L)) != 1:
+                erreurs.append(f'centres.csv, {f} : {p} dépend de {n} villes, la note en donne une seule')
+if zones_de and communes < 20:
+    erreurs.append(f'centres.csv, universite : seulement {communes} filières couvrent toutes les provinces')
+for f in ('cpge', 'bts', 'ispits', 'ifps', 'encg', 'ensa', 'medecine', 'pharmacie', 'dentaire', 'universite'):
+    if not any(l['Formation'] == f for l in centre):
+        erreurs.append(f'centres.csv : aucun centre pour {f}')
+for f in ('encg', 'ensa', 'medecine', 'pharmacie', 'dentaire'):
+    a, b = {l['Ville'] for l in centre if l['Formation'] == f}, {l['Ville ou filière'].split(',')[0] for _, l in lire('places.csv') if l['Formation'] == f and not l['Ville ou filière'].startswith('TOTAL')}
+    if a != b:
+        erreurs.append(f"centres.csv, {f} : villes différentes de places.csv ({', '.join(sorted(a ^ b))})")
+# les places des centres redonnent le total écrit dans la note
+for i, l in faits:
+    if l['Champ'] == 'places' and l['Formation'] in ('cpge', 'ispits', 'ifps', 'iftsau') and l['Preuve'] == '1':
+        n = sum(int(c['Places'] or 0) for c in centre if c['Formation'] == l['Formation'])
+        if n != int(l['Valeur']):
+            erreurs.append(f"centres.csv, {l['Formation']} : {n} places, la note en donne {l['Valeur']}")
+
+# Spécialités du BTS, des prépas et des ISPITS : les mêmes noms que dans centres.csv, un arabe, des séries connues
+for nom, col, f in (('bts-specialites.csv', 'Spécialité', 'bts'), ('cpge-filieres.csv', 'Filière', 'cpge'), ('ispits-specialites.csv', 'Spécialité', 'ispits')):
+    a = [l[col] for _, l in lire(nom)]
+    if len(a) != len(set(a)) or set(a) != {l['Spécialité'] for l in centre if l['Formation'] == f}:
+        erreurs.append(f'{nom} : spécialités différentes de celles de centres.csv, ou écrites deux fois')
+    for i, l in lire(nom):
+        if 'Séries admises' in l and any(c not in series for c in l['Séries admises'].split(', ')) or not l['Nom arabe']:
+            erreurs.append(f'{nom}, ligne {i} : série ou nom arabe à corriger')
+for i, l in lire('bts-specialites.csv'):
+    if sum(int(l[c]) for c in l if c.startswith('Part des')) != 100:
+        erreurs.append(f'bts-specialites.csv, ligne {i} : les parts ne font pas 100 %')
+
+# OFPPT : chaque région a des villes, chaque filière existe dans une ville au moins
+filieres = {(l['Filière'], l['Niveau']) for _, l in lire('ofppt-filieres.csv')}
+trouvees, regions_of = set(), set()
+for i, l in lire('ofppt-villes.csv'):
+    ici = {(x, n) for c, n in (('Technicien spécialisé', 'Technicien spécialisé'), ('Technicien', 'Technicien')) for x in l[c].split(' / ') if x}
+    if l['Région'] not in reg or not l['العربية'] or not ici or ici - filieres or l['Ville sur la carte'] and l['Ville sur la carte'] not in connues:
+        erreurs.append(f"ofppt-villes.csv, ligne {i} ({l['Ville']}) : région, arabe, filière ou ville de la carte à corriger")
+    trouvees |= ici; regions_of.add(l['Région'])
+if regions_of != set(reg) or filieres - trouvees:
+    erreurs.append(f"ofppt-villes.csv : régions sans ville {sorted(set(reg) - regions_of)}, filières sans ville {sorted(filieres - trouvees)[:4]}")
 
 # Pièces à fournir
 MOMENTS = {'Pour se porter candidat', "Le jour de l'épreuve", "Pour s'inscrire, si admis"}
@@ -207,14 +291,14 @@ for i, l in lire('places.csv'):
         if par.get(k) != int(l['Places en première année']):
             erreurs.append(f"licence-education-places.csv : {k} donne {par.get(k)}, le total de la note est {l['Places en première année']}")
 
-for nom, n in (('ofppt-oriental.csv', 'Page du guide'), ('prive-reconnu.csv', 'Page du guide'), ('prive-universites-autorisees.csv', 'Page du guide'), ('prive-ecoles-autorisees.csv', 'Page du guide')):
+for nom, n in (('prive-reconnu.csv', 'Page du guide'), ('prive-universites-autorisees.csv', 'Page du guide'), ('prive-ecoles-autorisees.csv', 'Page du guide')):
     for i, l in lire(nom):
         if not re.match(r'\d+', l[n]):
             erreurs.append(f'{nom}, ligne {i} : page du guide manquante')
 
 # Règle du commanditaire (2026-12-26) : seulement l'entrée après le bac, aucun concours ouvert par un DEUG ou un autre diplôme obtenu après le bac
 INTERDIT = re.compile(r'\b(DEUG|DEUP|DEUST)\b|bac ?\+ ?[2-9]|باك ?\+|passerelle|titulaires? d.un(e)? (DUT|BTS|DTS|licence)|(troisième|quatrième) année', re.I)
-for nom in ('faits.csv', 'pieces.csv', 'places.csv', 'coefficients.csv', 'formations.csv', 'traductions.csv', 'bts-oriental.csv', 'cpge-oriental.csv', 'licence-education-places.csv'):
+for nom in ('faits.csv', 'pieces.csv', 'places.csv', 'coefficients.csv', 'formations.csv', 'traductions.csv', 'centres.csv', 'bts-specialites.csv', 'cpge-filieres.csv', 'ispits-specialites.csv', 'ofppt-filieres.csv', 'ofppt-villes.csv', 'licence-education-places.csv'):
     for i, l in lire(nom):
         if any(INTERDIT.search(v) for c, v in l.items() if c != 'Remarque' and not c.startswith('Le guide')):
             erreurs.append(f"{nom}, ligne {i} : entrée par un DEUG ou un diplôme après le bac. La plateforme ne traite que l'entrée après le bac")
@@ -246,7 +330,7 @@ except FichierAbime as e:
 officielles = {l['Formation'] for _, l in lire('faits.csv') if l['Champ'] == 'clôture' and l['Valeur'].startswith(AN + '-') and l['Preuve'] == '1'}
 if len(officielles) < 15:
     erreurs.append(f"reglages.csv : seulement {len(officielles)} clôtures officielles de {AN}. Garder l'année précédente comme « année des notes » tant que les notes de {AN} ne sont pas lues")
-for nom, col in (('traductions.csv', 'العربية'), ('formations.csv', 'Nom arabe'), ('series.csv', 'Nom arabe'), ('domaines.csv', 'العربية'), ('bts-oriental.csv', 'Nom arabe')):
+for nom, col in (('traductions.csv', 'العربية'), ('formations.csv', 'Nom arabe'), ('series.csv', 'Nom arabe'), ('domaines.csv', 'العربية'), ('bts-specialites.csv', 'Nom arabe'), ('ofppt-filieres.csv', 'العربية'), ('ofppt-villes.csv', 'العربية'), ('villes.csv', 'العربية')):
     for i, l in lire(nom):
         if not re.search('[\u0600-\u06ff]', l[col]) and re.search('[A-Za-zÀ-ÿ]{3}', l.get('Nom français') or l.get('Français (tel que dans les données)') or 'texte'):
             erreurs.append(f"{nom}, ligne {i} : version arabe absente ou abîmée")

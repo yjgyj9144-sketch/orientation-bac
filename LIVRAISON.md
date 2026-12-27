@@ -53,7 +53,7 @@ Détail dans `EPREUVE.md`. Le jury et les dix élèves ont été joués par l'au
 3. Aucune note de 2027. 17 formations sans clôture en 2026, dont 13 sans aucune date ; 28 sans liste de pièces.
 4. Les liens officiels n'ont pas pu être ouverts d'ici. Feuille 3 du classeur : les toucher un par un.
 5. Pas encore d'adresse pour signaler une erreur.
-6. Villes du BTS, des prépas, des ISPITS et de l'OFPPT : seulement pour l'Oriental.
+6. Villes du BTS, des prépas, des ISPITS et de l'OFPPT : étendues à tout le Maroc le 2026-12-27. Reste incomplet : la liste des 17 instituts ITSGC et les facultés hors des sièges d'université.
 7. L'élève sans aucune envie reste peu aidé : les documents ne parlent pas des métiers.
 
 ## 7. La seule décision attendue

@@ -8,15 +8,77 @@ from pathlib import Path
 from commun import FichierAbime, dire_et_sortir, lire, reglages, relecture, sites_https
 R = Path(__file__).resolve().parent.parent
 SRC = R / 'site' / 'src'
-TEXTES = ('année du bac', 'sélection', "villes de l'Oriental", 'règle', 'qui peut déposer', 'épreuves')
+TEXTES = ('année du bac', 'sélection', 'règle', 'qui peut déposer', 'épreuves')
 MOMENTS = ['Pour se porter candidat', "Le jour de l'épreuve", "Pour s'inscrire, si admis"]
-PROVINCES = [('oujda', 'Oujda-Angad', 'وجدة أنكاد'), ('berkane', 'Berkane', 'بركان'), ('nador', 'Nador', 'الناظور'),
-             ('driouch', 'Driouch', 'الدريوش'), ('jerada', 'Jerada', 'جرادة'), ('taourirt', 'Taourirt', 'تاوريرت'),
-             ('guercif', 'Guercif', 'جرسيف'), ('figuig', 'Figuig', 'فجيج')]
+# de quelle province dépend l'élève : celle du bac, celle où il habite, ou la zone du centre
+REGLES = {'cpge': 'rZon', 'bts': 'rZon', 'ifps': 'rRes'}
 
 def certain(ligne):
     """'I' : le site écrit « non confirmé » à côté. 'A' : vient d'un document officiel, quelle que soit son année."""
     return 'I' if ligne['Statut'] == 'Incertaine' else 'A'
+
+
+def centres(D, tr, tous, pro):
+    """Chaque centre du pays et les provinces qu'il reçoit : zp régions et provinces, zz zones, ce centres par formation."""
+    zp, rang = [], {}
+    for n, p in enumerate(lire('provinces.csv')):
+        if not zp or zp[-1][0] != p['Région']: zp.append([p['Région'], p['الجهة'], []])
+        zp[-1][2].append([p['Province'], p['الإقليم']]); rang[p['Province']] = n
+    regions, zz, connues = [z[0] for z in zp], [[]], {'Tout le Maroc': 0}
+    def zone(v):
+        if v not in connues:
+            z = []
+            for m in v.split(' ; '):
+                r, _, l = m.partition(' : ')
+                if not l and r in regions: z.append(-regions.index(r) - 1)
+                else:
+                    for q in (l or r).split(', '):
+                        # « Casablanca » seul : ses huit directions provinciales
+                        l2 = [n for p, n in rang.items() if p == q or q == 'Casablanca' and p.startswith('Casablanca ')]
+                        if not l2: raise FichierAbime(f'centres.csv : province ou région inconnue « {q} »')
+                        z += l2
+            connues[v] = len(zz); zz.append(z)
+        return connues[v]
+    etend = lambda v: [z for s in v.split(', ') if s for z in (tous if s == 'TOUTES' else pro if s == 'PRO' else [s])]
+    noms = {'cpge': {c['Filière']: [[f"{c['Filière']} : {c['Nom français']}", f"{c['Filière']}: {c['Nom arabe']}"], [s for s in tous if s in re.findall(r'[A-Z]+(?:-[A-Z]+)*', c['Séries et part des places'])], tr(c['Séries et part des places'])] for c in lire('cpge-filieres.csv')},
+            'bts': {b['Spécialité']: [[b['Spécialité'], b['Nom arabe']], etend(b['Séries admises']), [int(b['Part des bacs techniques et professionnels (%)']), int(b['Part des autres bacs (%)']), int(b['Épreuve possible en plus du dossier'] == 'Oui'), tr(b['Remarque'])]] for b in lire('bts-specialites.csv')},
+            'ispits': {s['Spécialité']: [[s['Spécialité'], s['Nom arabe']], etend(s['Séries admises']), tr(s['Première épreuve écrite'])] for s in lire('ispits-specialites.csv')}}
+    ce = {}
+    for c in lire('centres.csv'):
+        i, sp = c['Formation'], c['Spécialité']
+        if i not in noms:
+            noms[i] = {s[0]: [s, [], ''] for s in D[i].get('sp', [])} if i != 'universite' else {}
+        if i == 'universite' and sp not in noms[i]: tr(sp); noms[i][sp] = [[sp, ''], [], '']
+        if sp and sp not in noms[i]: raise FichierAbime(f'centres.csv : spécialité inconnue « {sp} » ({i})')
+        g = ce.setdefault(i, {'s': list(noms[i].values()), 'c': [], 'q': [], 'r': REGLES.get(i, 'rBac')})
+        if i == 'universite': g['s'] = list(noms[i].values())
+        n = list(noms[i]).index(sp) if sp else -1
+        g['c'].append([n, tr(c['Établissement']), c['Ville'], int(c['Places'] or 0), zone(c['Élèves de']), tr(c['Remarque'])])
+        q = next((q for q in g['q'] if q[0] == c['Source']), None) or g['q'].append([c['Source'], []]) or g['q'][-1]
+        for p in filter(None, c['Page de la source'].split(', ')):
+            if p not in q[1]: q[1].append(p)
+        v = D[i]['v']; e = next((e for e in v if e[0] == c['Ville']), None) or v.append([c['Ville'], 0]) or v[-1]
+        if i not in ('encg', 'ensa', 'medecine', 'pharmacie', 'dentaire'): e[1] += int(c['Places'] or 0)
+    for i, g in ce.items():
+        if vide := [s[0][0] for n, s in enumerate(g['s']) if not any(c[0] == n for c in g['c']) and any(c[0] >= 0 for c in g['c'])]: raise FichierAbime(f'centres.csv : aucun centre pour {vide} ({i})')
+        poids = {v[0]: (v[1], sum(c[2] == v[0] for c in g['c'])) for v in D[i]['v']}
+        D[i]['v'].sort(key=lambda v: poids[v[0]], reverse=True)
+    return zp, zz, ce
+
+
+def ofppt(D, tr, regions):
+    """Filières d'entrée de l'OFPPT après le bac ou la terminale, ville par ville."""
+    fi = [[[f['Filière'], f['العربية']], int(f['Niveau'] == 'Technicien'), [tr(b) for b in f['Bac demandé'].split(' / ')]] for f in lire('ofppt-filieres.csv')]
+    rang = {(f[0][0], f[1]): n for n, f in enumerate(fi)}; villes = []
+    for v in lire('ofppt-villes.csv'):
+        l = []
+        for t, col in enumerate(('Technicien spécialisé', 'Technicien')):
+            for f in filter(None, v[col].split(' / ')):
+                if (f, t) not in rang: raise FichierAbime(f"ofppt-villes.csv : filière inconnue « {f} » ({v['Ville']})")
+                l.append(rang[f, t])
+        villes.append([v['Ville'], v['العربية'], regions.index(v['Région']), int(v['Établissements']), l])
+        if v['Ville sur la carte'] and v['Ville sur la carte'] not in [x[0] for x in D['ofppt']['v']] and (v['Ville'] == v['Ville sur la carte'] or v['Ville'] in v['Ville sur la carte']): D['ofppt']['v'].append([v['Ville sur la carte'], 0])
+    return {'f': fi, 'v': villes}
 
 
 def donnees():
@@ -35,8 +97,9 @@ def donnees():
     D = {}
     for f in lire('formations.csv'):
         D[f['Identifiant']] = {'n': [f['Nom français'], f['Nom arabe']], 'sigle': f['Sigle'], 'niveau': f['Niveau exigé'],
-                               'dom': familles.index(dom[f['Domaine']]), 'series': None, 'f': {}, 'or': int(f['Villes valables pour'] == 'Oriental'),
+                               'dom': familles.index(dom[f['Domaine']]), 'series': None, 'f': {},
                                'v': [[v, 0] for v in f['Villes sur la carte'].split(', ') if v]}
+        if f['Liste des villes'] == 'Incomplète': D[f['Identifiant']]['li'] = 1
     for p in lire('presentations.csv'):
         d = D[p['Formation']]
         d['pr'] = [p['Présentation'], p['التعريف']]
@@ -72,10 +135,6 @@ def donnees():
             l = []
             for s in r['Valeur'].split(', '): l += tous if s == 'TOUTES' else pro if s == 'PRO' else [s]
             d['series'] = sorted(set((d['series'] or []) + l), key=tous.index)
-    isp = []
-    for s in lire('ispits-oriental.csv'):
-        l = [x for x in s['Séries admises'].split(', ') if x]
-        isp.append([[s['Spécialité'], s['Nom arabe']], l, tr(s['Ville']), s['Page de la ville']])
     # pièces à fournir, places par ville, coefficients : rattachés à leur formation
     for p in lire('pieces.csv'):
         d = D.get(p['Formation']) or aide[p['Formation']]
@@ -92,24 +151,17 @@ def donnees():
         g = D[c['Formation']].setdefault('co', {}).setdefault(tr(c['Groupe de filières']), [{}, c['Source'], []])
         g[0].setdefault(c['Coefficient'], []).append(c['Série du bac'])
         if c['Page de la source'] not in g[2]: g[2].append(c['Page de la source'])
-    bts = [[[b['Spécialité'], b['Nom arabe']], [z for s in b['Séries admises'].split(', ') for z in (tous if s == 'TOUTES' else pro if s == 'PRO' else [s])],
-            tr(b["Lycée pour un élève de l'Oriental"]), tr(b['Ville']), tr(b["Zone d'accès"]), int(b['Épreuve possible en plus du dossier'] == 'Oui'), tr(b['Remarque']), b['Source'], b['Page de la source']] for b in lire('bts-oriental.csv')]
-    cpge = [[c['Filière'], [c['Nom français'], c['Nom arabe']], tr(c["Lycée pour un élève de l'Oriental"]), tr(c['Ville']), int(c['Places']), tr(c['Séries et part des places']), tr(c['Remarque']),
-             c['Source'], c['Page des places'], c['Page des parts']] for c in lire('cpge-oriental.csv')]
+    zp, zz, ce = centres(D, tr, tous, pro)
     lic = {}
     for l in lire('licence-education-places.csv'):
         if n := l['Places']: lic.setdefault(tr(l['Filière']), []).append([tr(l['Ville']), int(n), tr(l["Type d'établissement"])])
-    of = {}
-    for o in lire('ofppt-oriental.csv'):
-        e = of.setdefault(o['Province'], {}).setdefault(tr(o['Établissement']), [int(o['Internat'] == 'oui'), [], [], o['Page du guide']])
-        l = e[1 if o['Niveau'] == 'Technicien spécialisé' else 2]
-        if tr(o['Filière']) not in l: l.append(o['Filière'])
+    of = ofppt(D, tr, [z[0] for z in zp])
     vl = lambda v: tr({'BERRECHID': 'Berrechid', 'Beni-Mellal': 'Béni Mellal', 'Mohammadia': 'Mohammedia', 'Salé El Jadida': 'Sala El Jadida', 'Salé (Commune Bouknadel)': 'Bouknadel'}.get(v, v))
     prive = {'R': [[p['Établissement'], vl(p['Ville']), p['Fin de la reconnaissance'], p['Page du guide']] for p in lire('prive-reconnu.csv')],
              'U': [[p['Établissement'], vl(p['Ville']), p['Université'], p["Année d'effet"], p['Page du guide']] for p in lire('prive-universites-autorisees.csv')],
              'E': [[p['École'] or p['Sigle'], vl(p['Ville']), p['Sigle'] if p['École'] else '', p["Date d'autorisation"][:4], p['Page du guide']] for p in lire('prive-ecoles-autorisees.csv')]}
     utiles = {x[3] for d in [*D.values(), *aide.values()] for v in d['f'].values() for x in v} | {'presse-reconnaissance', 'guide-2026'}
-    utiles |= {x[3] for d in [*D.values(), *aide.values()] for x in d.get('pc', []) + d.get('pl', [])} | {g[1] for d in D.values() for g in d.get('co', {}).values()} | {b[7] for b in bts} | {c[7] for c in cpge} | {x for d in D.values() if 'ss' in d for x in d['ss'][0]}
+    utiles |= {x[3] for d in [*D.values(), *aide.values()] for x in d.get('pc', []) + d.get('pl', [])} | {g[1] for d in D.values() for g in d.get('co', {}).values()} | {q[0] for g in ce.values() for q in g['q']} | {'site-myway-2026'} | {x for d in D.values() if 'ss' in d for x in d['ss'][0]}
     src = {s['Identifiant']: [s['Titre'], s['Adresse de la copie lue (site privé)'], s['Année'], s['Nature'], s['Émetteur'], s['Émetteur en arabe'], s['Numéro'], s['Date de la note'], s['Second site']] for s in lire('sources.csv') if s['Identifiant'] in utiles}
     bac = {a: [[e['Début'], e['Fin'], certain(e), e['Adresse de la page']] for e in lire('calendrier-bac.csv') if e['Année'] == a] for a in (an, proch)}
     if len(bac[an]) != 4: raise FichierAbime(f'calendrier-bac.csv : il faut quatre lignes pour {an} (examen, résultats, rattrapage, résultats du rattrapage)')
@@ -127,10 +179,10 @@ def donnees():
     if len(photos) != 12: raise FichierAbime('photos.csv : il faut une photo pour chacun des 12 domaines')
     if manque:
         print('ERREUR   : textes sans version arabe dans traductions.csv :', *sorted(manque), sep='\n  '); sys.exit(1)
-    nb = len(faits) + sum(len(lire(f)) for f in ('pieces.csv', 'places.csv', 'coefficients.csv', 'bts-oriental.csv', 'cpge-oriental.csv', 'licence-education-places.csv', 'ofppt-oriental.csv', 'ispits-oriental.csv'))
+    nb = len(faits) + sum(len(lire(f)) for f in ('pieces.csv', 'places.csv', 'coefficients.csv', 'centres.csv', 'licence-education-places.csv', 'ofppt-filieres.csv', 'ofppt-villes.csv'))
     return {'F': D, 'aide': aide, 'S': {k: [s['Nom français'], s['Nom arabe'], s['Famille']] for k, s in series.items() if k in tous},
             'DOM': familles, 'jour': str(date.today()), 'vu': recherche, 'relu': relecture(), 'ht': sites_https(), 'AN': an, 'nf': nb, 'B': bac[an], 'B7': bac[proch],
-            'V': villes, 'carte': carte, 'M': metiers, 'PH': photos, 'I': isp, 'BT': bts, 'CP': cpge, 'LE': lic, 'OF': of, 'PV': prive, 'src': src, 'X': textes, 'PR': PROVINCES}
+            'V': villes, 'carte': carte, 'M': metiers, 'PH': photos, 'ZP': zp, 'ZZ': zz, 'CE': ce, 'LE': lic, 'OF': of, 'PV': prive, 'src': src, 'X': textes}
 
 def principal():
     j = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')

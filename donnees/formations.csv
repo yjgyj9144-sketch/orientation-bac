@@ -1,4 +1,4 @@
-﻿Identifiant;Domaine;Sigle;Nom français;Nom arabe;Niveau exigé;Où;Page du guide;Villes sur la carte;Villes valables pour
+﻿Identifiant;Domaine;Sigle;Nom français;Nom arabe;Niveau exigé;Où;Page du guide;Villes sur la carte;Liste des villes
 encg;Commerce et gestion;ENCG;Écoles nationales de commerce et de gestion;المدارس الوطنية للتجارة والتسيير;Bac;13 villes : voir places.csv;7;;
 ensa;Ingénierie;ENSA;Écoles nationales des sciences appliquées;المدارس الوطنية للعلوم التطبيقية;Bac;13 villes : voir places.csv;8;;
 ensam;Ingénierie;ENSAM;Écoles nationales supérieures d'arts et métiers;المدارس الوطنية العليا للفنون والمهن;Bac;Meknès, Casablanca, Rabat;9;;
@@ -10,13 +10,13 @@ eniadb;Ingénierie;ENIADB;École nationale de l'intelligence artificielle et du 
 medecine;Santé;FMP;Facultés de médecine;كليات الطب;Bac;13 villes : voir places.csv;16;;
 pharmacie;Santé;FMP;Pharmacie;الصيدلة;Bac;8 villes : voir places.csv;16;;
 dentaire;Santé;FMD;Médecine dentaire;طب الأسنان;Bac;Rabat, Casablanca, Fès;16;;
-ispits;Santé;ISPITS;Instituts supérieurs des professions infirmières et techniques de santé;المعاهد العليا للمهن التمريضية وتقنيات الصحة;Bac;Selon la spécialité : voir ispits-oriental.csv;17;Oujda, Nador, Taza, Fès, Rabat, Casablanca;Oriental
+ispits;Santé;ISPITS;Instituts supérieurs des professions infirmières et techniques de santé;المعاهد العليا للمهن التمريضية وتقنيات الصحة;Bac;voir centres.csv;17;;
 isss;Santé;ISSS;Institut supérieur des sciences de la santé;المعهد العالي لعلوم الصحة;Bac;Settat;18;Settat;
 ena;Architecture et aménagement;ENA;Écoles nationales d'architecture;المدرسة الوطنية للهندسة المعمارية;Bac;Rabat, Marrakech, Tétouan, Fès, Agadir, Oujda;20;;
 inau;Architecture et aménagement;INAU;Institut national d'aménagement et d'urbanisme;المعهد الوطني للتهيئة والتعمير;Bac;Rabat;21;Rabat;
-iftsau;Architecture et aménagement;IFTSAU;Institut de formation des techniciens spécialisés en architecture et en urbanisme;معهد تكوين التقنيين المتخصصين في التعمير والهندسة المعمارية;Bac;Oujda;22;Oujda;
-itsgc;Architecture et aménagement;ITSGC;Institut des techniciens spécialisés en génie civil, travaux des collectivités territoriales;معاهد تكوين التقنيين المتخصصين في الهندسة المدنية تخصص أشغال الجماعات الترابية;Bac;Oujda;23;Oujda;
-istp;Architecture et aménagement;ISTP;Institut de formation des techniciens spécialisés en travaux publics;معهد تكوين التقنيين المتخصصين في الأشغال العمومية;Bac;Oujda, Fès, Marrakech et autres : voir l'avis;;Oujda, Fès, Marrakech, Agadir;
+iftsau;Architecture et aménagement;IFTSAU;Institut de formation des techniciens spécialisés en architecture et en urbanisme;معهد تكوين التقنيين المتخصصين في التعمير والهندسة المعمارية;Bac;voir centres.csv;22;;
+itsgc;Architecture et aménagement;ITSGC;Institut des techniciens spécialisés en génie civil, travaux des collectivités territoriales;معاهد تكوين التقنيين المتخصصين في الهندسة المدنية تخصص أشغال الجماعات الترابية;Bac;"17 instituts ; liste incomplète";23;Oujda, Casablanca, Marrakech, Fès, Salé, Meknès, Settat, Béni Mellal, Al Hoceima, Imouzzer Kandar;Incomplète
+istp;Architecture et aménagement;ISTP;Institut de formation des techniciens spécialisés en travaux publics;معهد تكوين التقنيين المتخصصين في الأشغال العمومية;Bac;voir centres.csv;;;
 arm;Armée et sécurité;ARM;Académie royale militaire;الأكاديمية الملكية العسكرية;Bac;Meknès;25;Meknès;
 ern;Armée et sécurité;ERN;École royale navale;المدرسة الملكية البحرية;Bac;Casablanca;26;Casablanca;
 sof-terre;Armée et sécurité;;Sous-officiers de l'armée de terre;سلك ضباط الصف للقوات البرية;Bac;Selon la spécialité : tableau de la page 27 du guide;27;;
@@ -37,17 +37,17 @@ esith-licence;Textile;ESITH;École supérieure des industries du textile et de l
 aat;Médias et arts;AAT;Académie des arts traditionnels;أكاديمية الفنون التقليدية;Niveau bac;Casablanca;42;Casablanca;
 isitt;Tourisme et patrimoine;ISITT;Institut supérieur international de tourisme;المعهد العالي الدولي للسياحة;Bac;Tanger;43;Tanger;
 insap;Tourisme et patrimoine;INSAP;Institut national des sciences de l'archéologie et du patrimoine;المعهد الوطني لعلوم الآثار والتراث;Bac;Rabat;44;Rabat;
-cpge;Classes préparatoires;CPGE;Classes préparatoires aux grandes écoles;الأقسام التحضيرية للمدارس العليا;Bac;Pour l'Oriental : voir cpge-oriental.csv;46;Fès, Meknès, Nador, Oujda;Oriental
-bts;Classes de BTS;BTS;Brevet de technicien supérieur;شهادة التقني العالي;Bac;Pour l'Oriental : voir bts-oriental.csv;48;Oujda, Berkane, Fès, Meknès, Rabat, Casablanca, Kénitra, Tanger, Chefchaouen, Béni Mellal, Ben Guérir, Errachidia;Oriental
-ump;Université;UMP;Université Mohammed Premier, accès ouvert;جامعة محمد الأول;Bac;Oujda, Nador;51;Oujda, Nador;
+cpge;Classes préparatoires;CPGE;Classes préparatoires aux grandes écoles;الأقسام التحضيرية للمدارس العليا;Bac;voir centres.csv;46;;
+bts;Classes de BTS;BTS;Brevet de technicien supérieur;شهادة التقني العالي;Bac;voir centres.csv;48;;
+universite;Université;;Universités publiques, accès ouvert;الجامعات العمومية، ولوج مفتوح;Bac;12 universités : voir centres.csv;51;Errachidia, Khouribga, Larache, Nador, Ouarzazate, Safi, Taroudannt, Taza;
 licence-education;Enseignement;ESEF, ENS;Licence d'éducation;الإجازة في التربية;Bac;12 villes : voir places.csv;56;;
 edhh;Études islamiques;EDHH;Établissement Dar El Hadith El Hassania;مؤسسة دار الحديث الحسنية;Bac;Rabat;58;Rabat;
 imslec;Études islamiques;;Institut Mohammed VI des lectures et études coraniques;معهد محمد السادس للقراءات والدراسات القرآنية;Bac;Rabat;58;Rabat;
-ofppt;Formation professionnelle;OFPPT;Technicien spécialisé et technicien;مكتب التكوين المهني وإنعاش الشغل;Bac ou niveau bac;Oriental : voir ofppt-oriental.csv;61;Berkane, Driouch, Figuig, Guercif, Jerada, Nador, Oujda, Taourirt;Oriental
-ifps;Santé;IFPS;Institut de formation aux professions de santé, techniciens;معهد التكوين في الميدان الصحي;Niveau bac;Oujda;68;Oujda;
+ofppt;Formation professionnelle;OFPPT;Technicien spécialisé et technicien;مكتب التكوين المهني وإنعاش الشغل;Bac ou niveau bac;voir ofppt-villes.csv;61;;
+ifps;Santé;IFPS;Institut de formation aux professions de santé, techniciens;معهد التكوين في الميدان الصحي;Niveau bac;voir centres.csv;68;;
 imt;Énergie et mines;IMT;Institut des mines de Touissit;معهد المعادن بتويسيت;Bac;Touissit;69;Touissit;
-ifmeree-ts;Énergie et mines;IFMEREE;Institut de formation aux métiers des énergies renouvelables et de l'efficacité énergétique;معهد التكوين في مهن الطاقات المتجددة والنجاعة الطاقية;Bac;Oujda;70;Oujda;
-ismtl;Transport et logistique;ISMTL;Institut spécialisé dans les métiers du transport routier et de la logistique;المعهد المتخصص في مهن النقل الطرقي واللوجستيك;Bac ou niveau bac;Taourirt;71;Taourirt;
+ifmeree-ts;Énergie et mines;IFMEREE;Institut de formation aux métiers des énergies renouvelables et de l'efficacité énergétique;معهد التكوين في مهن الطاقات المتجددة والنجاعة الطاقية;Bac;voir centres.csv;70;;
+ismtl;Transport et logistique;ISMTL;Institut spécialisé dans les métiers du transport routier et de la logistique;المعهد المتخصص في مهن النقل الطرقي واللوجستيك;Bac ou niveau bac;voir centres.csv;71;;
 ifmbtp;Bâtiment;IFMBTP;Institut de formation aux métiers du bâtiment et des travaux publics;معهد التكوين في مهن البناء والأشغال العمومية;Bac;Fès;72;Fès;
 ismc;Médias et arts;ISMC;Institut spécialisé dans les métiers du cinéma;المعهد المتخصص في مهن السينما;Bac ou niveau bac;Ouarzazate;73;Ouarzazate;
 esith-ts;Textile;ESITH;Technicien spécialisé des industries textiles;التقني المتخصص في صناعات النسيج;Bac;Casablanca;75;Casablanca;
