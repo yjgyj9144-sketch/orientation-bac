@@ -86,6 +86,8 @@ Ajouter les quatre lignes de 2028 dans `calendrier-bac.csv`. Si elles ne sont pa
 | `seuils.csv` | Seuils approximatifs des années passées |
 | `coefficients.csv` | Poids de chaque série dans la présélection |
 | `centres.csv` | **Quel centre reçoit quel élève**, dans tout le Maroc : prépas, BTS, ISPITS, IFPS, ENCG, ENSA, médecine, universités… Une ligne par centre et par spécialité |
+| `facultes.csv` | Les facultés (`fsjes`, `flsh`, `fs`, `fp`), une ligne par ville : université, nom exact quand il est différent, page officielle qui le prouve. À relire chaque année : des facultés sont créées ou divisées |
+| `universites.csv` | Les douze universités publiques, la ville du siège et le site |
 | `provinces.csv` | Les 12 régions et leurs provinces. Casablanca y compte pour ses 8 directions |
 | `bts-specialites.csv`, `cpge-filieres.csv`, `ispits-specialites.csv` | Séries admises et règles de chaque spécialité |
 | `ofppt-filieres.csv`, `ofppt-villes.csv` | Filières de l'OFPPT et villes où elles existent, d'après www.myway.ac.ma |

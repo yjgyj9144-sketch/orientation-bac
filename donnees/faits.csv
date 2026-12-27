@@ -541,11 +541,6 @@ licence-education;règle;Un choix obtenu annule tous les choix classés après l
 licence-education;règle;Pour améliorer son choix : cliquer sur « تحسين الاختيار » et déposer son dossier dans l'établissement déjà obtenu;;2026;note-2026-licence-education;6;1;Année précédente;;56;Absent du guide;Œil et machine;;Après les résultats
 licence-education;qui peut déposer;Élève inscrit en terminale, ou bachelier de l'année précédente;Il n'est pas nécessaire d'avoir déjà ses résultats du bac;2026;note-2026-licence-education;3;1;Année précédente;;56;Absent du guide;Œil et machine;;
 licence-education;règle;Bac étranger : pièces à déposer avant la clôture générale;Au plus tard le 5 août 2026;2026;note-2026-licence-education;4;1;Année précédente;;56;Absent du guide;Œil, deux fois;Ajouté à l'étape 4;Candidature
-universite;règle;L'université dépend de la province où vous avez obtenu le bac;;2026;note-2026-universites;1;1;Année précédente;La faculté dépend de la province où le bac a été obtenu;51;Identique;Œil et machine;;Conditions
-universite;règle;L'inscription se fait sur le site de l'université de votre province;Elle y publie ses facultés, ses filières et ses dates;2026;note-2026-universites;2;1;Année précédente;;;Absent du guide;Œil et machine;;Candidature
-universite;sélection;Accès ouvert, sans concours;;2026;note-2026-universites;1;1;Année précédente;;;Absent du guide;Œil et machine;;
-universite;séries;TOUTES;Accès ouvert à tous les bacheliers;2026;note-2026-universites;1;1;Année précédente;TOUTES;51;Identique;Œil et machine;;
-universite;règle;Des facultés polydisciplinaires existent aussi à Errachidia, Khouribga, Larache, Nador, Ouarzazate, Safi, Taroudannt et Taza;;2026;croise-facultes;;2;Incertaine;;;Absent du guide;Œil et machine;;Présentation
 edhh;durée;4 ans;Huit semestres, dont deux préparatoires;2026;avis-2026-edhh;1;1;Année précédente;4 ans;58;Identique;Œil et machine;;
 edhh;moyenne minimale;12;12/20 en moyenne générale, en arabe, en français et en anglais ou espagnol;2026;avis-2026-edhh;1;1;Année précédente;12;58;Identique;Œil et machine;;
 edhh;clôture;2026-07-09;Avant 16 h 30;2026;avis-2026-edhh;1;1;Année précédente;;58;Absent du guide;Œil et machine;;
@@ -764,3 +759,28 @@ minhaty;adresse de candidature;www.minhaty.ma;;2026;site-minhaty;;2;Incertaine;;
 minhaty;règle;La famille doit être inscrite au registre national de la population (www.rnp.ma) et au registre social unifié (www.rsu.ma);;2026;site-minhaty;;2;Incertaine;;;Absent du guide;Recherche web;;Conditions
 minhaty;ouverture;2026-07-15;Selon Le Matin et un site privé;2026;presse-minhaty;;2;Incertaine;;;Absent du guide;Extraits de recherche web;Second site : tawjih.pro;
 minhaty;clôture;2026-10-18;"Selon Le Matin et un site privé ; un autre site dit le 30 septembre";2026;presse-minhaty;;2;Incertaine;;;Absent du guide;Extraits de recherche web;"Second site : tawjih.pro ; désaccord : orientation-chabab.com";
+fsjes;durée;3 ans;;2025;cnpn-licence-2025;8;1;Année précédente;;;Absent du guide;Œil et machine;Six semestres;
+fsjes;sélection;Accès ouvert, sans concours;;2026;note-2026-universites;1;1;Année précédente;;;Absent du guide;Œil et machine;;
+fsjes;séries;TOUTES;Accès ouvert à tous les bacheliers;2026;note-2026-universites;1;1;Année précédente;TOUTES;51;Identique;Œil et machine;;
+fsjes;règle;L'université dépend de la province où le bac a été obtenu;;2026;note-2026-universites;1;1;Année précédente;La faculté dépend de la province où le bac a été obtenu;51;Identique;Œil et machine;;Conditions
+fsjes;règle;Selon la filière, la série et les notes du bac dans les matières liées peuvent compter;;2025;cnpn-licence-2025;8;1;Année précédente;;;Absent du guide;Œil et machine;;Conditions
+fsjes;règle;L'inscription se fait sur le site de chaque université;Les adresses sont dans « Où étudier »;2026;note-2026-universites;2;1;Année précédente;;;Absent du guide;Œil et machine;;Candidature
+flsh;durée;3 ans;;2025;cnpn-licence-2025;8;1;Année précédente;;;Absent du guide;Œil et machine;Six semestres;
+flsh;sélection;Accès ouvert, sans concours;;2026;note-2026-universites;1;1;Année précédente;;;Absent du guide;Œil et machine;;
+flsh;séries;TOUTES;Accès ouvert à tous les bacheliers;2026;note-2026-universites;1;1;Année précédente;TOUTES;52;Identique;Œil et machine;;
+flsh;règle;L'université dépend de la province où le bac a été obtenu;;2026;note-2026-universites;1;1;Année précédente;La faculté dépend de la province où le bac a été obtenu;52;Identique;Œil et machine;;Conditions
+flsh;règle;Selon la filière, la série et les notes du bac dans les matières liées peuvent compter;;2025;cnpn-licence-2025;8;1;Année précédente;;;Absent du guide;Œil et machine;;Conditions
+flsh;règle;L'inscription se fait sur le site de chaque université;Les adresses sont dans « Où étudier »;2026;note-2026-universites;2;1;Année précédente;;;Absent du guide;Œil et machine;;Candidature
+fs;durée;3 ans;;2025;cnpn-licence-2025;8;1;Année précédente;;;Absent du guide;Œil et machine;Six semestres;
+fs;sélection;Accès ouvert, sans concours;;2026;note-2026-universites;1;1;Année précédente;;;Absent du guide;Œil et machine;;
+fs;séries;SM-A, SM-B, SP, SVT, SAGR, STE, STM;Bac scientifique ou technique, d'après le site de l'université d'Agadir. À vérifier auprès de chaque faculté;2026;site-uiz-2026;;1;Incertaine;TOUTES;53;Différent;Œil et machine;La note nationale ouvre l'accès à tous les bacheliers sans citer de série;
+fs;règle;L'université dépend de la province où le bac a été obtenu;;2026;note-2026-universites;1;1;Année précédente;La faculté dépend de la province où le bac a été obtenu;53;Identique;Œil et machine;;Conditions
+fs;règle;Selon la filière, la série et les notes du bac dans les matières liées peuvent compter;;2025;cnpn-licence-2025;8;1;Année précédente;;;Absent du guide;Œil et machine;;Conditions
+fs;règle;L'inscription se fait sur le site de chaque université;Les adresses sont dans « Où étudier »;2026;note-2026-universites;2;1;Année précédente;;;Absent du guide;Œil et machine;;Candidature
+fp;durée;3 ans;;2025;cnpn-licence-2025;8;1;Année précédente;;;Absent du guide;Œil et machine;Six semestres;
+fp;sélection;Accès ouvert, sans concours;;2026;note-2026-universites;1;1;Année précédente;;;Absent du guide;Œil et machine;;
+fp;séries;TOUTES;Accès ouvert à tous les bacheliers;2026;note-2026-universites;1;1;Année précédente;TOUTES;55;Identique;Œil et machine;;
+fp;règle;L'université dépend de la province où le bac a été obtenu;;2026;note-2026-universites;1;1;Année précédente;La faculté dépend de la province où le bac a été obtenu;55;Identique;Œil et machine;;Conditions
+fp;règle;Selon la filière, la série et les notes du bac dans les matières liées peuvent compter;;2025;cnpn-licence-2025;8;1;Année précédente;;;Absent du guide;Œil et machine;;Conditions
+fp;règle;L'inscription se fait sur le site de chaque université;Les adresses sont dans « Où étudier »;2026;note-2026-universites;2;1;Année précédente;;;Absent du guide;Œil et machine;;Candidature
+fp;règle;Les filières de sciences demandent un bac scientifique ou technique;D'après la fiche de physique de la faculté d'Ouarzazate;2026;site-uiz-2026;;1;Incertaine;;;Absent du guide;Œil et machine;;Conditions

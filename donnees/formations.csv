@@ -39,7 +39,10 @@ isitt;Tourisme et patrimoine;ISITT;Institut supérieur international de tourisme
 insap;Tourisme et patrimoine;INSAP;Institut national des sciences de l'archéologie et du patrimoine;المعهد الوطني لعلوم الآثار والتراث;Bac;Rabat;44;Rabat;
 cpge;Classes préparatoires;CPGE;Classes préparatoires aux grandes écoles;الأقسام التحضيرية للمدارس العليا;Bac;voir centres.csv;46;;
 bts;Classes de BTS;BTS;Brevet de technicien supérieur;شهادة التقني العالي;Bac;voir centres.csv;48;;
-universite;Université;;Universités publiques, accès ouvert;الجامعات العمومية، ولوج مفتوح;Bac;12 universités : voir centres.csv;51;Errachidia, Khouribga, Larache, Nador, Ouarzazate, Safi, Taroudannt, Taza;
+fsjes;Université;FSJES;Facultés des sciences juridiques, économiques et sociales;كليات العلوم القانونية والاقتصادية والاجتماعية;Bac;Voir facultes.csv;51;;Incomplète
+flsh;Université;FLSH;Facultés des lettres et des sciences humaines;كليات الآداب والعلوم الإنسانية;Bac;Voir facultes.csv;52;;Incomplète
+fs;Université;FS;Facultés des sciences;كليات العلوم;Bac;Voir facultes.csv;53;;Incomplète
+fp;Université;FP;Facultés polydisciplinaires;الكليات المتعددة التخصصات;Bac;Voir facultes.csv;55;;Incomplète
 licence-education;Enseignement;ESEF, ENS;Licence d'éducation;الإجازة في التربية;Bac;12 villes : voir places.csv;56;;
 edhh;Études islamiques;EDHH;Établissement Dar El Hadith El Hassania;مؤسسة دار الحديث الحسنية;Bac;Rabat;58;Rabat;
 imslec;Études islamiques;;Institut Mohammed VI des lectures et études coraniques;معهد محمد السادس للقراءات والدراسات القرآنية;Bac;Rabat;58;Rabat;

@@ -11,7 +11,7 @@ L'élève classe seulement les écoles de sa zone;;يرتب التلميذ مد�
 Présélection, puis test TAFEM;;انتقاء أولي ثم اختبار TAFEM
 Un choix obtenu annule tous les choix classés après lui;;الاختيار المحصل عليه يلغي كل الاختيارات المرتبة بعده
 Pour améliorer son choix : cliquer sur « تحسين الاختيار » et déposer son dossier dans l'école déjà obtenue;;لتحسين الاختيار: الضغط على « تحسين الاختيار » وإيداع الملف في المدرسة المحصل عليها
-Sans classement, la plateforme applique son propre ordre;Classez vos choix. Sinon, la plateforme les classe dans son propre ordre;يجب ترتيب الاختيارات، وإلا طبقت المنصة ترتيبها الخاص
+Sans classement, la plateforme applique son propre ordre;Les choix doivent être classés. Sinon, la plateforme les classe dans son propre ordre;يجب ترتيب الاختيارات، وإلا طبقت المنصة ترتيبها الخاص
 Élève inscrit en terminale, ou bachelier de l'année précédente;;تلميذ مسجل بالسنة الثانية بكالوريا، أو حاصل على البكالوريا في السنة السابقة
 Il n'est pas nécessaire d'avoir déjà ses résultats du bac;;لا يشترط أن تكون نتائج البكالوريا قد ظهرت
 Première année;;السنة الأولى
@@ -46,7 +46,7 @@ Moins de 3/20 dans une des quatre matières;;أقل من 3/20 في إحدى ال
 Médecine;;الطب
 Oujda;;وجدة
 Oujda, Berkane, Taourirt, Driouch, Jerada, Figuig, Nador, Guercif. Taza dépend de Fès;;وجدة، بركان، تاوريرت، الدريوش، جرادة، فجيج، الناظور، جرسيف. تازة تابعة لفاس
-Classer médecine, pharmacie et dentaire. Sans classement, la plateforme applique cet ordre;Classez médecine, pharmacie et dentaire. Sinon, la plateforme garde cet ordre;رتب اختياراتك: الطب، الصيدلة، طب الأسنان. وإلا تعتمد المنصة هذا الترتيب
+Classer médecine, pharmacie et dentaire. Sans classement, la plateforme applique cet ordre;Classez médecine, pharmacie et dentaire. Sinon, la plateforme garde cet ordre;يجب ترتيب الاختيارات: الطب، الصيدلة، طب الأسنان. وإلا تعتمد المنصة هذا الترتيب
 Pour améliorer son choix : cliquer sur « تحسين الاختيار » et déposer son dossier dans la faculté déjà obtenue;;لتحسين الاختيار: الضغط على « تحسين الاختيار » وإيداع الملف في الكلية المحصل عليها
 Plateforme commune avec la médecine;;منصة مشتركة مع الطب
 Même zone que la médecine;;المنطقة نفسها كالطب
@@ -978,10 +978,9 @@ Bac pro construction aéronautique;;البكالوريا المهنية صناع
 Bac pro maintenance de véhicules automobiles, option voitures;;البكالوريا المهنية صيانة السيارات، خيار السيارات الخفيفة
 Bac pro commerce;;البكالوريا المهنية التجارة
 Bac pro comptabilité;;البكالوريا المهنية المحاسبة
-L'université dépend de la province où vous avez obtenu le bac;;الجامعة تحدد حسب الإقليم الذي حصلت فيه على البكالوريا
-L'inscription se fait sur le site de l'université de votre province;;يتم التسجيل في موقع جامعة إقليمك
-Elle y publie ses facultés, ses filières et ses dates;;تنشر فيه الجامعة كلياتها ومسالكها وتواريخها
-Des facultés polydisciplinaires existent aussi à Errachidia, Khouribga, Larache, Nador, Ouarzazate, Safi, Taroudannt et Taza;;توجد كليات متعددة التخصصات أيضا بالرشيدية وخريبكة والعرائش والناظور وورزازات وآسفي وتارودانت وتازة
+L'université dépend de la province où le bac a été obtenu;;تحدد الجامعة حسب إقليم الحصول على البكالوريا
+L'inscription se fait sur le site de chaque université;;يتم التسجيل في موقع كل جامعة
+Les adresses sont dans « Où étudier »;;العناوين في قسم «أين تدرس»
 Philosophie et sociologie;;الفلسفة وعلم الاجتماع
 SVT;;علوم الحياة والأرض
 Selon la filière : voir cpge-filieres.csv;Selon la filière;حسب المسلك
@@ -1002,3 +1001,8 @@ Technicien spécialisé;;تقني متخصص
 Inscription possible sans attendre le classement avec 12/20 ou plus, ou avec un bac technique ou professionnel qui correspond à la filière;;يمكن التسجيل دون انتظار الترتيب بمعدل 12/20 فأكثر، أو ببكالوريا تقنية أو مهنية مطابقة للشعبة
 17 instituts dans tout le Maroc : la liste des villes est incomplète ici;;17 معهدا في كل المغرب: لائحة المدن هنا غير كاملة
 Vérifier sur www.emploi-public.ma quels instituts ouvrent la filière génie civil;;تحقق في www.emploi-public.ma من المعاهد التي تفتح شعبة الهندسة المدنية
+Bac scientifique ou technique, d'après le site de l'université d'Agadir. À vérifier auprès de chaque faculté;;بكالوريا علمية أو تقنية، حسب موقع جامعة أكادير. يجب التحقق لدى كل كلية
+Selon la filière, la série et les notes du bac dans les matières liées peuvent compter;;حسب المسلك، قد تؤخذ بعين الاعتبار شعبة البكالوريا والنقط في المواد المرتبطة به
+Les filières de sciences demandent un bac scientifique ou technique;;تتطلب مسالك العلوم بكالوريا علمية أو تقنية
+D'après la fiche de physique de la faculté d'Ouarzazate;;حسب بطاقة مسلك الفيزياء بكلية ورزازات
+À la Faculté de la Charia;;بكلية الشريعة

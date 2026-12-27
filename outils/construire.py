@@ -18,7 +18,7 @@ def certain(ligne):
     return 'I' if ligne['Statut'] == 'Incertaine' else 'A'
 
 
-def centres(D, tr, tous, pro):
+def centres(D, tr, trad, tous, pro):
     """Chaque centre du pays et les provinces qu'il reçoit : zp régions et provinces, zz zones, ce centres par formation."""
     zp, rang = [], {}
     for n, p in enumerate(lire('provinces.csv')):
@@ -47,11 +47,12 @@ def centres(D, tr, tous, pro):
     for c in lire('centres.csv'):
         i, sp = c['Formation'], c['Spécialité']
         if i not in noms:
-            noms[i] = {s[0]: [s, [], ''] for s in D[i].get('sp', [])} if i != 'universite' else {}
-        if i == 'universite' and sp not in noms[i]: tr(sp); noms[i][sp] = [[sp, ''], [], '']
+            noms[i] = {s[0]: [s, [], ''] for s in D[i].get('sp', [])} if not D[i].get('un') else {}
+        # les facultés : leurs filières sont celles de la note, dans son ordre
+        if D[i].get('un') and sp not in noms[i] and tr(sp) in trad: noms[i][sp] = [[trad[sp][0] or sp, trad[sp][1]], [], '']
         if sp and sp not in noms[i]: raise FichierAbime(f'centres.csv : spécialité inconnue « {sp} » ({i})')
         g = ce.setdefault(i, {'s': list(noms[i].values()), 'c': [], 'q': [], 'r': REGLES.get(i, 'rBac')})
-        if i == 'universite': g['s'] = list(noms[i].values())
+        if D[i].get('un'): g['s'] = list(noms[i].values())
         n = list(noms[i]).index(sp) if sp else -1
         g['c'].append([n, tr(c['Établissement']), c['Ville'], int(c['Places'] or 0), zone(c['Élèves de']), tr(c['Remarque'])])
         q = next((q for q in g['q'] if q[0] == c['Source']), None) or g['q'].append([c['Source'], []]) or g['q'][-1]
@@ -60,6 +61,7 @@ def centres(D, tr, tous, pro):
         v = D[i]['v']; e = next((e for e in v if e[0] == c['Ville']), None) or v.append([c['Ville'], 0]) or v[-1]
         if i not in ('encg', 'ensa', 'medecine', 'pharmacie', 'dentaire'): e[1] += int(c['Places'] or 0)
     for i, g in ce.items():
+        if not any(c[0] >= 0 for c in g['c']): g['s'] = []  # la note donne des villes, pas de spécialités par ville
         if vide := [s[0][0] for n, s in enumerate(g['s']) if not any(c[0] == n for c in g['c']) and any(c[0] >= 0 for c in g['c'])]: raise FichierAbime(f'centres.csv : aucun centre pour {vide} ({i})')
         poids = {v[0]: (v[1], sum(c[2] == v[0] for c in g['c'])) for v in D[i]['v']}
         D[i]['v'].sort(key=lambda v: poids[v[0]], reverse=True)
@@ -117,6 +119,11 @@ def donnees():
         d = D['est']; d.setdefault('es', {}).setdefault(tr(e['Ville']), []).append([tr(e['Filière']), int(e['Places'])])
         g = d.setdefault('ss', [[e['Source']], '']); g[1] = ', '.join(dict.fromkeys([*filter(None, g[1].split(', ')), e['Page de la source']]))
     for a in lire('adresses.csv'): D[a['Formation']].setdefault('web', {})[a['Ville']] = a['Site']
+    # facultés : leurs villes, leur université, son site, et leur nom exact quand il change
+    sites = {u['Université']: u['Site'] for u in lire('universites.csv')}
+    for a in lire('facultes.csv'):
+        d = D[a['Formation']]; d['v'].append([a['Ville'], 0]); d.setdefault('web', {})[a['Ville']] = sites[a['Université']]
+        d.setdefault('un', {})[a['Ville']] = [tr(a['Université']), a['Nom exact si différent'], a['الاسم بالعربية']]
     for e in lire('ingenieurs-filieres.csv'):
         D[e['Formation']].setdefault('es', {}).setdefault(tr(e['Ville']), []).append([tr(e['Filière'])])
         if e['Liste'] != 'Complète' and e['Ville'] not in D[e['Formation']].setdefault('inc', []): D[e['Formation']]['inc'].append(e['Ville'])
@@ -151,7 +158,7 @@ def donnees():
         g = D[c['Formation']].setdefault('co', {}).setdefault(tr(c['Groupe de filières']), [{}, c['Source'], []])
         g[0].setdefault(c['Coefficient'], []).append(c['Série du bac'])
         if c['Page de la source'] not in g[2]: g[2].append(c['Page de la source'])
-    zp, zz, ce = centres(D, tr, tous, pro)
+    zp, zz, ce = centres(D, tr, trad, tous, pro)
     lic = {}
     for l in lire('licence-education-places.csv'):
         if n := l['Places']: lic.setdefault(tr(l['Filière']), []).append([tr(l['Ville']), int(n), tr(l["Type d'établissement"])])

@@ -222,26 +222,44 @@ for i, l in lire('centres.csv'):
     elif s['Nature'] != 'Plateforme officielle' and not re.fullmatch(r'\d+(, \d+)*', l['Page de la source']):
         erreurs.append(f'centres.csv, ligne {i} : page de la source manquante')
     centre.append(l); zones_de[l['Formation'], l['Spécialité']].append((l, z))
-# à l'université, seules les filières communes doivent exister pour chaque province : au moins 20
+# dans les facultés, seules les filières communes doivent exister pour chaque province : au moins 20
+FACULTES = ('fsjes', 'flsh', 'fs')
 communes = 0
 for (f, sp), L in sorted(zones_de.items()):
     oubli = set(provinces) - set().union(*(z for _, z in L))
-    communes += f == 'universite' and not oubli and any(len(z) < 82 for _, z in L)
-    if oubli and f != 'universite':
+    communes += f in FACULTES and not oubli and any(len(z) < 82 for _, z in L)
+    if oubli and f not in FACULTES:
         erreurs.append(f"centres.csv, {f} {sp} : aucun centre pour {', '.join(sorted(oubli)[:6])}{' et d’autres' if len(oubli) > 6 else ''}")
     if f in ('medecine', 'pharmacie', 'dentaire'):
         for p in provinces:
             if (n := sum(p in z for _, z in L)) != 1:
                 erreurs.append(f'centres.csv, {f} : {p} dépend de {n} villes, la note en donne une seule')
 if zones_de and communes < 20:
-    erreurs.append(f'centres.csv, universite : seulement {communes} filières couvrent toutes les provinces')
-for f in ('cpge', 'bts', 'ispits', 'ifps', 'encg', 'ensa', 'medecine', 'pharmacie', 'dentaire', 'universite'):
+    erreurs.append(f'centres.csv, facultés : seulement {communes} filières couvrent toutes les provinces')
+for f in ('cpge', 'bts', 'ispits', 'ifps', 'encg', 'ensa', 'medecine', 'pharmacie', 'dentaire', *FACULTES):
     if not any(l['Formation'] == f for l in centre):
         erreurs.append(f'centres.csv : aucun centre pour {f}')
 for f in ('encg', 'ensa', 'medecine', 'pharmacie', 'dentaire'):
     a, b = {l['Ville'] for l in centre if l['Formation'] == f}, {l['Ville ou filière'].split(',')[0] for _, l in lire('places.csv') if l['Formation'] == f and not l['Ville ou filière'].startswith('TOTAL')}
     if a != b:
         erreurs.append(f"centres.csv, {f} : villes différentes de places.csv ({', '.join(sorted(a ^ b))})")
+# Facultés : une ligne par ville, une université connue, un arabe pour chaque nom, une page officielle ; douze universités
+univ = {l['Université']: l for _, l in lire('universites.csv')}
+fac = set()
+for i, l in lire('facultes.csv'):
+    s, noms_fr, noms_ar = sources.get(l['Source']), l['Nom exact si différent'], l['الاسم بالعربية']
+    if l['Formation'] not in formations or l['Ville'] not in connues or l['Université'] not in univ or (l['Formation'], l['Ville']) in fac:
+        erreurs.append(f'facultes.csv, ligne {i} : formation, ville ou université à corriger, ou ville écrite deux fois')
+    if bool(noms_fr) != bool(re.search('[\u0600-\u06ff]', noms_ar)) or noms_fr.count(' ; ') != noms_ar.count(' ؛ '):
+        erreurs.append(f'facultes.csv, ligne {i} : le nom exact doit être écrit dans les deux langues')
+    if not s or not re.match(r'https?://', l['Adresse de la page']) or s['Nature'] != 'Plateforme officielle' and not re.fullmatch(r'\d+', l['Page de la source']):
+        erreurs.append(f'facultes.csv, ligne {i} : source, page ou adresse manquante')
+    fac.add((l['Formation'], l['Ville']))
+if len(univ) != 12 or any(u['Ville du siège'] not in connues or not re.fullmatch(r'www(\.[a-z0-9-]+)+', u['Site']) for u in univ.values()):
+    erreurs.append('universites.csv : il faut douze universités, avec leur ville et leur site')
+for l in centre:
+    if l['Formation'] in FACULTES and ((l['Formation'], l['Ville']) not in fac or univ.get(l['Établissement'], {}).get('Ville du siège') != l['Ville']):
+        erreurs.append(f"centres.csv, {l['Formation']} {l['Spécialité']} : {l['Établissement']}, {l['Ville']} absent de facultes.csv ou de universites.csv")
 # les places des centres redonnent le total écrit dans la note
 for i, l in faits:
     if l['Champ'] == 'places' and l['Formation'] in ('cpge', 'ispits', 'ifps', 'iftsau') and l['Preuve'] == '1':

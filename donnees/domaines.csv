@@ -1,8 +1,8 @@
 ﻿Domaine;Famille;العربية
-Commerce et gestion;Grandes écoles et facultés;المدارس العليا والكليات
-Ingénierie;Grandes écoles et facultés;المدارس العليا والكليات
-Technologie;Grandes écoles et facultés;المدارس العليا والكليات
-Sciences et techniques;Grandes écoles et facultés;المدارس العليا والكليات
+Commerce et gestion;Ingénierie, commerce et technologie;الهندسة والتجارة والتكنولوجيا
+Ingénierie;Ingénierie, commerce et technologie;الهندسة والتجارة والتكنولوجيا
+Technologie;Ingénierie, commerce et technologie;الهندسة والتجارة والتكنولوجيا
+Sciences et techniques;Ingénierie, commerce et technologie;الهندسة والتجارة والتكنولوجيا
 Santé;Santé;الصحة
 Architecture et aménagement;Architecture et bâtiment;الهندسة المعمارية والبناء
 Bâtiment;Architecture et bâtiment;الهندسة المعمارية والبناء
@@ -12,9 +12,9 @@ Textile;Arts, médias et tourisme;الفنون والإعلام والسياحة
 Tourisme et patrimoine;Arts, médias et tourisme;الفنون والإعلام والسياحة
 Classes préparatoires;Classes préparatoires et BTS;الأقسام التحضيرية والتقني العالي
 Classes de BTS;Classes préparatoires et BTS;الأقسام التحضيرية والتقني العالي
-Université;Université et enseignement;الجامعة والتدريس
-Enseignement;Université et enseignement;الجامعة والتدريس
-Études islamiques;Université et enseignement;الجامعة والتدريس
+Université;Universités;الجامعات
+Enseignement;Universités;الجامعات
+Études islamiques;Universités;الجامعات
 Formation professionnelle;Formation professionnelle;التكوين المهني
 Énergie et mines;Formation professionnelle;التكوين المهني
 Transport et logistique;Formation professionnelle;التكوين المهني
