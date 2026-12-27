@@ -7,7 +7,7 @@ iscae;Commerce et gestion;ISCAE;Institut supérieur de commerce et d'administrat
 est;Technologie;EST;Écoles supérieures de technologie;المدارس العليا للتكنولوجيا;Bac;22 villes : voir places.csv;12;;
 fst;Sciences et techniques;FST;Facultés des sciences et techniques;كليات العلوم والتقنيات;Bac;10 villes : voir places.csv;13;;
 eniadb;Ingénierie;ENIADB;École nationale de l'intelligence artificielle et du digital;المدرسة الوطنية للذكاء الاصطناعي والرقمي;Bac;Berkane;14;Berkane;
-medecine;Santé;FMP;Facultés de médecine;كليات الطب والصيدلة;Bac;13 villes : voir places.csv;16;;
+medecine;Santé;FMP;Facultés de médecine;كليات الطب;Bac;13 villes : voir places.csv;16;;
 pharmacie;Santé;FMP;Pharmacie;الصيدلة;Bac;8 villes : voir places.csv;16;;
 dentaire;Santé;FMD;Médecine dentaire;طب الأسنان;Bac;Rabat, Casablanca, Fès;16;;
 ispits;Santé;ISPITS;Instituts supérieurs des professions infirmières et techniques de santé;المعاهد العليا للمهن التمريضية وتقنيات الصحة;Bac;Selon la spécialité : voir ispits-oriental.csv;17;Oujda, Nador, Taza, Fès, Rabat, Casablanca;Oriental
