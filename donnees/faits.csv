@@ -56,7 +56,7 @@ ensam;sélection;75 % examen national + 25 % examen régional;Présélection, pu
 ensam;règle;Pour améliorer son choix : cliquer sur « تحسين الاختيار » et déposer son dossier dans l'école déjà obtenue;;2026;note-2026-ensam;6;1;Année précédente;;9;Absent du guide;Œil et machine;;Après les résultats
 ensam;règle;Sans classement, la plateforme applique son propre ordre;;2026;note-2026-ensam;5;1;Année précédente;;9;Absent du guide;Œil et machine;;Candidature
 ensam;qui peut déposer;Élève inscrit en terminale, ou bachelier de l'année précédente;Il n'est pas nécessaire d'avoir déjà ses résultats du bac;2026;note-2026-ensam;3;1;Année précédente;;9;Absent du guide;Œil et machine;;
-ensck;durée;5 ans;;2026;guide-2026;10;3;Incertaine;5 ans;10;Guide seul;Œil et machine;;
+ensck;durée;5 ans;;2026;site-ensc-2026;;1;Année précédente;5 ans;10;Identique;Lu sur le site;;
 ensck;séries;SM-A, SM-B, SP, SVT;;2026;avis-2026-ensck;1;1;Année précédente;SM-A, SM-B, SP, SVT;10;Identique;Œil et machine;;
 ensck;année du bac;Année du concours ou année précédente;En 2026 : bac 2026 ou 2025;2026;avis-2026-ensck;1;1;Année précédente;Année du concours ou année précédente;10;Identique;Œil et machine;;
 ensck;ouverture;2026-06-25;;2026;avis-2026-ensck;1;1;Année précédente;;10;Absent du guide;Œil et machine;;
@@ -214,7 +214,7 @@ isss;sélection;75 % examen national + 25 % examen régional;Présélection, pui
 isss;adresse de candidature;www.isss.uh1.ac.ma;;2026;avis-2026-isss;1;1;Année précédente;www.isss.uh1.ac.ma;18;Identique;Œil et machine;;
 isss;règle;"Un seul choix de licence ; seul le dernier choix compte";;2026;avis-2026-isss;1;1;Année précédente;"Un seul choix de licence ; seul le dernier choix compte";18;Identique;Œil et machine;;Candidature
 isss;clôture;2026-07-26;"Même date sur deux sites privés ; l'avis de l'institut ne donne aucune date";2026;croise-isss;;2;Incertaine;;;Absent du guide;Extraits de recherche web;Second site : https://orientation-chabab.com/baccalaureat/concours-isss-settat-2026;
-ena;durée;6 ans;;2026;guide-2026;20;3;Incertaine;6 ans;20;Guide seul;Œil et machine;;
+ena;durée;6 ans;;2019;cdc-ena-2019;3;1;Année précédente;6 ans;20;Identique;Lu dans le rapport;;
 ena;séries;SM-A, SM-B, SP, SVT, SAGR, STE, STM, ECO, SGC;« Bac scientifique, technique ou économique »;2026;avis-2026-ena;3;1;Année précédente;SM-A, SM-B, SP, SVT, SAGR, STE, STM, ECO, SGC;20;Identique;Œil et machine;L'avis ne donne pas la liste exacte des séries;
 ena;âge maximum;24;Moins de 25 ans à la date du concours;2026;avis-2026-ena;3;1;Année précédente;22 ans au plus;20;Erreur du guide;Œil et machine;;
 ena;moyenne minimale;12;"12/20 à l'examen régional ET à l'examen national ; moyenne générale pour les bacs libres et étrangers";2026;avis-2026-ena;3;1;Année précédente;12/20 au régional seulement;20;Erreur du guide;Œil et machine;;
@@ -398,7 +398,7 @@ police;adresse de candidature;concours.dgsn.gov.ma;;2026;avis-2026-police;3;1;An
 police;règle;Engagement de servir au moins 8 ans;;2026;avis-2026-police;4;1;Année précédente;;34;Absent du guide;Œil et machine;;Conditions
 police;règle;Vue totale d'au moins 15/10 sans lunettes ni lentilles;;2026;avis-2026-police;2;1;Année précédente;Vue totale d'au moins 15/10 sans lunettes ni lentilles;34;Identique;Œil et machine;;Conditions
 police;sélection;Présélection sur dossier, écrit, oral et course de 1 500 m;"Écrit en arabe, 1 h, coefficient 2 ; oral de culture générale, 15 min, coefficient 4 ; course, coefficient 1";2026;avis-2026-police;2;1;Année précédente;;34;Non comparé;Œil, deux fois;;
-isic;durée;3 ans;;2026;guide-2026;36;3;Incertaine;3 ans;36;Guide seul;Œil et machine;;
+isic;durée;3 ans;;2026;site-isic-2026;;1;Année précédente;3 ans;36;Identique;Lu sur le site;;
 isic;séries;TOUTES;;2026;avis-2026-isic;1;1;Année précédente;TOUTES;36;Identique;Œil et machine;;
 isic;âge minimum;17;;2026;avis-2026-isic;1;1;Année précédente;17;36;Identique;Œil et machine;;
 isic;âge maximum;25;Au 31 décembre 2026;2026;avis-2026-isic;1;1;Année précédente;25;36;Identique;Œil et machine;;
@@ -428,6 +428,7 @@ inba;clôture;2026-07-14;Avant 16 h 30;2026;avis-2026-inba;3;1;Année précéden
 inba;écrit;2026-07-16;Du 16 au 18 juillet;2026;avis-2026-inba;1;1;Année précédente;;38;Absent du guide;Œil et machine;;
 inba;places;120;Tétouan 45, Agadir 30, Rabat-Salé 30, Oujda 15;2026;avis-2026-inba;2;1;Année précédente;40 à Tétouan;38;Erreur du guide;Œil et machine;;
 inba;épreuves;"Arabe, français, dessin, peinture ; oral à partir de 30/60";;2026;avis-2026-inba;1;1;Année précédente;"Arabe, français, dessin, peinture ; oral à partir de 30/60";38;Identique;Œil et machine;;
+inba;durée;3 ans;;2022;decret-inba-2022;;2;Incertaine;4 ans;38;Différent;Lu sur le site;"Six semestres après le bac, licence. Extrait du décret 2.22.224 donné par la recherche ; la page ne s'ouvre pas d'ici";
 esba;durée;4 ans;;2025;avis-2025-esba;1;1;Année précédente;4 ans;39;Identique;Œil et machine;;
 esba;séries;TOUTES;;2025;avis-2025-esba;1;1;Année précédente;TOUTES;39;Identique;Œil et machine;;
 esba;âge minimum;17;;2025;avis-2025-esba;1;1;Année précédente;17;39;Identique;Œil et machine;;
@@ -470,18 +471,28 @@ insap;écrit;2026-07-26;8 h 30;2026;avis-2026-insap;1;1;Année précédente;;44;
 insap;épreuves;Traduction (coefficient 2), deuxième langue (coefficient 1), test psychotechnique (coefficient 2);;2026;avis-2026-insap;1;1;Année précédente;Traduction (coefficient 2), deuxième langue (coefficient 1), test psychotechnique (coefficient 2);44;Identique;Œil et machine;;
 insap;adresse de candidature;concoursinsap.minculture.gov.ma;;2026;avis-2026-insap;1;1;Année précédente;concoursinsap.minculture.gov.ma;44;Identique;Œil et machine;;
 insap;séries;TOUTES;Aucune série demandée;2026;avis-2026-insap;1;1;Année précédente;TOUTES;44;Identique;Œil et machine;;
-esith-licence;frais de dossier;500;DH;2026;guide-2026;41;3;Incertaine;500;41;Guide seul;Œil et machine;;
-esith-licence;coût annuel;25000;DH : 12 500 à l'inscription et 12 500 en janvier;2026;guide-2026;41;3;Incertaine;25000;41;Guide seul;Œil et machine;;
-esith-licence;séries;SM-A, SM-B, SP, SVT, SAGR, STE, STM, ECO, SGC;« Bac scientifique ou économique » : liste exacte non donnée. Bac économique : pour deux spécialités seulement;2026;guide-2026;41;3;Incertaine;SM-A, SM-B, SP, SVT, SAGR, STE, STM, ECO, SGC;41;Guide seul;Œil et machine;;
-esith-licence;clôture;2026-07-13;Même date sur deux sites privés;2026;croise-esith;;2;Incertaine;;;Absent du guide;Extraits de recherche web;Second site : https://www.tawjihnet.net/concours-esith-casa-licence-lp-2026-2027/;
-esith-licence;sélection;Sélection sur dossier et sur les notes du bac;Les notes en sciences, en français et en anglais comptent aussi;2026;guide-2026;41;3;Incertaine;Sélection sur dossier et sur les notes du bac;41;Guide seul;Œil, deux fois;;
-aat;âge minimum;18;;2026;guide-2026;42;3;Incertaine;18;42;Guide seul;Œil et machine;;
-aat;âge maximum;30;À la date du concours;2026;guide-2026;42;3;Incertaine;30;42;Guide seul;Œil et machine;;
-aat;règle;Le bac n'est pas exigé : il faut avoir terminé l'année de terminale;;2026;guide-2026;42;3;Incertaine;Le bac n'est pas exigé : il faut avoir terminé l'année de terminale;42;Guide seul;Œil et machine;Sélection sur les notes et sur trois modèles de calligraphie ou d'ornement;Conditions
-aat;séries;TOUTES;Le bac n'est pas exigé;2026;guide-2026;42;3;Incertaine;TOUTES;42;Guide seul;Œil et machine;;
+esith-licence;frais de dossier;500;DH;2026;site-esith-2026;;1;Année précédente;500;41;Identique;Lu sur le site;;
+esith-licence;coût annuel;25000;DH : 12 500 à l'inscription et 12 500 en janvier;2026;site-esith-2026;;1;Année précédente;25000;41;Identique;Lu sur le site;;
+esith-licence;séries;SM-A, SM-B, SP, SVT, SAGR, STE, STM, ECO, SGC;« Bac scientifique ou économique » : liste exacte non donnée. Bac économique : pour deux spécialités seulement;2026;site-esith-2026;;1;Incertaine;SM-A, SM-B, SP, SVT, SAGR, STE, STM, ECO, SGC;41;Identique;Lu sur le site;;
+esith-licence;clôture;2026-07-13;;2026;site-esith-2026;;1;Année précédente;;;Absent du guide;Lu sur le site;;
+esith-licence;sélection;75 % examen national + 25 % examen régional;Dossier : 70 %. Épreuves écrites : 30 %. Les notes en sciences, en français et en anglais comptent aussi;2026;site-esith-2026;;1;Année précédente;Sélection sur dossier et sur les notes du bac;41;Changé depuis;Lu sur le site;;
+esith-licence;durée;3 ans;;2026;site-esith-2026;;1;Année précédente;3 ans;41;Identique;Lu sur le site;;
+esith-licence;écrit;2026-07-15;;2026;site-esith-2026;;1;Année précédente;;;Absent du guide;Lu sur le site;;
+esith-licence;épreuves;Logique (20 min), anglais (20 min), français (1 h);;2026;site-esith-2026;;1;Année précédente;;;Absent du guide;Lu sur le site;;
+esith-licence;adresse de candidature;konosys.esith.ac.ma;;2026;site-esith-2026;;1;Année précédente;;;Absent du guide;Lu sur le site;;
+esith-licence;règle;Bac économique : développement en habillement ou achats seulement;;2026;site-esith-2026;;1;Année précédente;;;Absent du guide;Lu sur le site;;Conditions
+aat;âge minimum;18;;2026;site-aat-2026;;1;Année précédente;18;42;Identique;Lu sur le site;;
+aat;âge maximum;30;À la date du concours;2026;site-aat-2026;;1;Année précédente;30;42;Identique;Lu sur le site;;
+aat;séries;TOUTES;;2026;site-aat-2026;;1;Année précédente;TOUTES;42;Identique;Lu sur le site;;
 aat;clôture;;Un seul site privé donne le 11 septembre 2026, pour la calligraphie : à vérifier;2026;croise-aat;;2;Absente;;;Absent du guide;Extraits de recherche web;Seconde recherche sans confirmation;
 aat;écrit;2026-09-19;Date lue dans un extrait du site de l'école;2026;croise-aat-2;;2;Incertaine;;;Absent du guide;Extraits de recherche web;Second site : https://www.tawjihnet.net/suivi-preselection-resultats-aat-casablanca-calligraphie-2026-2027/;
-aat;sélection;Présélection, écrit, puis oral;"Présélection sur les notes des deux années du bac et sur trois modèles de calligraphie ou d’ornement ; écrit : calligraphie arabe";2026;guide-2026;42;3;Incertaine;Écrit, puis oral;42;Guide seul;Œil, deux fois;;
+aat;sélection;Présélection, écrit, puis oral;Présélection sur les notes des deux années du bac et sur des œuvres de calligraphie;2026;site-aat-2026;;1;Année précédente;Écrit, puis oral;42;Identique;Lu sur le site;;
+aat;durée;2 ans;;2026;site-aat-2026;;1;Année précédente;;;Absent du guide;Lu sur le site;;
+aat;règle;Le bac n'est pas exigé : il faut avoir le niveau du bac;;2026;site-aat-2026;;1;Année précédente;Le bac n'est pas exigé : il faut avoir terminé l'année de terminale;42;Identique;Lu sur le site;;Conditions
+aat;règle;Bourse de 3 000 DH par mois pour les étudiants;;2026;site-aat-2026;;1;Année précédente;;;Absent du guide;Lu sur le site;;Présentation
+aat;places;12;Nombre maximal;2026;site-aat-2026;;1;Année précédente;;;Absent du guide;Lu sur le site;;
+aat;épreuves;Un sujet écrit et un sujet pratique de calligraphie arabe, puis un entretien;;2026;site-aat-2026;;1;Année précédente;;;Absent du guide;Lu sur le site;;
+aat;adresse de candidature;www.aat.ac.ma;Annonces et résultats du concours;2026;site-aat-2026;;1;Année précédente;;;Absent du guide;Lu sur le site;;
 cpge;durée;2 ans;;2026;guide-2026;46;3;Incertaine;2 ans;46;Guide seul;Œil et machine;;
 cpge;âge maximum;21;Au 31 décembre;2026;note-2026-cpge;2;1;Année précédente;21;46;Identique;Œil et machine;;
 cpge;année du bac;Année du concours;Élève de terminale, scolarisé aussi en première année du bac;2026;note-2026-cpge;2;1;Année précédente;Année du concours;46;Identique;Œil et machine;;
@@ -628,12 +639,13 @@ ismc;âge maximum;30;;2026;guide-2026;73;3;Incertaine;30;73;Guide seul;Œil et m
 ismc;adresse de candidature;takwine.ofppt.ma;;2026;guide-2026;73;3;Incertaine;takwine.ofppt.ma;73;Guide seul;Œil et machine;;
 ismc;séries;;"Selon la spécialité ; le guide ne dit pas lesquelles";2026;guide-2026;73;3;Absente;;;Guide seul;Œil;;
 ismc;sélection;Sélection sur les notes du bac;Au niveau technicien : tests de connaissances, tests psychotechniques et entretien;2026;guide-2026;73;3;Incertaine;Présélection sur les notes du bac, tests, puis entretien;73;Guide seul;Œil, deux fois;;
-esith-ts;âge maximum;23;À la candidature;2026;guide-2026;75;3;Incertaine;23;75;Guide seul;Œil et machine;;
-esith-ts;frais de dossier;500;DH;2026;guide-2026;75;3;Incertaine;500;75;Guide seul;Œil et machine;;
-esith-ts;coût annuel;15000;DH : 12 500 à l'inscription, le reste en janvier;2026;guide-2026;75;3;Incertaine;15000;75;Guide seul;Œil et machine;;
-esith-ts;adresse de candidature;konosys.esith.ac.ma;;2026;guide-2026;75;3;Incertaine;konosys.esith.ac.ma;75;Guide seul;Œil et machine;;
-esith-ts;sélection;75 % examen national + 25 % examen régional;;2026;guide-2026;75;3;Incertaine;75 % examen national + 25 % examen régional;75;Guide seul;Œil, deux fois;;
+esith-ts;âge maximum;23;À la date du concours;2026;site-esith-ts-2026;;1;Année précédente;23;75;Identique;Lu sur le site;;
+esith-ts;frais de dossier;500;DH;2026;site-esith-ts-2026;;1;Année précédente;500;75;Identique;Lu sur le site;;
+esith-ts;coût annuel;15000;DH : 12 500 à l'inscription, le reste en janvier;2026;site-esith-ts-2026;;1;Année précédente;15000;75;Identique;Lu sur le site;;
+esith-ts;adresse de candidature;konosys.esith.ac.ma;;2026;site-esith-ts-2026;;1;Année précédente;konosys.esith.ac.ma;75;Identique;Lu sur le site;;
+esith-ts;sélection;75 % examen national + 25 % examen régional;Dossier : 70 %. Épreuves écrites : 30 %. Les notes en sciences, en français et en anglais comptent aussi;2026;site-esith-ts-2026;;1;Année précédente;75 % examen national + 25 % examen régional;75;Identique;Lu sur le site;;
 esith-ts;séries;SM-A, SM-B, SP, SVT, SAGR, STE, STM;« Bac scientifique ou technique industriel » : liste exacte non donnée;2026;guide-2026;75;3;Incertaine;SM-A, SM-B, SP, SVT, SAGR, STE, STM;75;Guide seul;Œil et machine;;
+esith-ts;durée;2 ans;;2026;site-esith-ts-2026;;1;Année précédente;2 ans;75;Identique;Lu sur le site;;
 iav;séries;SM-A, SM-B, SP, SVT, SAGR;;2026;avis-2026-apesa;1;1;Année précédente;SM-A, SM-B, SP, SVT, SAGR;78;Identique;Œil et machine;;
 iav;âge maximum;22;Moins de 23 ans au 1er septembre 2026;2026;avis-2026-apesa;1;1;Année précédente;23 ans au plus;78;Erreur du guide;Œil et machine;;
 iav;année du bac;Année du concours;;2026;avis-2026-apesa;1;1;Année précédente;Année du concours;78;Identique;Œil et machine;;
