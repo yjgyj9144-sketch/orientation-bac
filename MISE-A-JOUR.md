@@ -37,6 +37,8 @@ Pour la personne qui s'occupe des données. Il faut un tableur et un compte GitH
 
 L'exemple montre la forme. Ce n'est pas une vraie date.
 
+Deux champs donnent une adresse. « adresse de candidature » : la page où l'élève s'inscrit. « site officiel » : le site de l'école, ou de l'administration qui la gère ; il faut alors le dire dans « Précision ». Quand cette adresse est remplie, la phrase « À voir sur le site officiel de l'école » devient un lien. Sans cette adresse, la phrase ouvre la liste des sites, ville par ville (`adresses.csv`), ou le site d'inscription.
+
 **4. Dans `reglages.csv`, écrire la date du jour** à « dernière recherche ». La changer aussi quand la recherche n'a rien donné : après 45 jours sans changement, une phrase en haut de chaque page demande à l'élève de tout vérifier sur le site officiel.
 
 Si l'adresse nouvelle commence par `https`, l'ajouter à « sites en https » dans `reglages.csv`. Essayer le lien sur un téléphone.

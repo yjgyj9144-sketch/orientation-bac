@@ -97,7 +97,7 @@ for i, l in faits:
         for c in v.split(', '):
             if c not in series:
                 erreurs.append(f'{ou} : série inconnue « {c} »')
-    elif ch == 'adresse de candidature':
+    elif ch in ('adresse de candidature', 'site officiel'):
         if re.search(r'[\s,]|//|^http|^\.|\.$', v) or '.' not in v:
             erreurs.append(f'{ou} : adresse mal écrite « {v} »')
     if l['Champ'] in DATES and l['Source'].startswith('croise') and not sources.get(l['Source'], {}).get('Second site'):
