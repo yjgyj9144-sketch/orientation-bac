@@ -31,35 +31,35 @@ small{font-size:.875rem}
 .oui{color:#17692c}.pas{color:#9a3412}
 
 html{scroll-padding-top:70px}
-:root{--m:#0a2850;--o:#c4470e}
+/* un seul bleu, en dégradé doux comme les sites des universités ; l'orange reste pour l'alerte et les traits de titre */
+:root{--m:#14427f;--o:#c4470e;--b:#17559f;--or:#ffd27a;--deg:linear-gradient(90deg,#14427f,#1f66bd)}
 .in{max-width:1180px;margin:0 auto;padding-inline:20px}
 main{display:block;min-height:60vh}.corps{padding-top:26px;padding-bottom:48px}
 .haut{background:#fff}.haut .in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
 .logo{color:var(--m);text-decoration:none}.logo b{display:block;font-size:1.6rem;line-height:1.2}.logo span{color:#46607a;font-size:.93rem}
 #langue{background:#fff;border:2px solid var(--m);color:var(--m);font-weight:700;padding:8px 16px}#langue:hover{background:var(--m);color:#fff}
-#barre{position:sticky;top:0;z-index:5;background:var(--m);color:#fff}#barre .in{display:flex;align-items:center;gap:30px}
-#barre :focus-visible{outline-color:#ffc24d}
-.tous{display:flex;align-items:center;gap:10px;background:var(--o);color:#fff;font-weight:700;text-decoration:none;padding:15px 20px}.tous path{fill:currentColor}.tous:hover,.tous[aria-current]{background:#fff;color:var(--m)}
+#barre{position:sticky;top:0;z-index:5;background:#1f66bd var(--deg);color:#fff}[dir=rtl] #barre{background-image:linear-gradient(270deg,#14427f,#1f66bd)}#barre .in{display:flex;align-items:center;gap:30px}
+#barre :focus-visible{outline-color:var(--or)}
+.tous{display:flex;align-items:center;gap:10px;background:#dce8f7;color:var(--m);font-weight:700;text-decoration:none;padding:15px 20px}.tous path{fill:currentColor}.tous:hover{background:#fff}.tous[aria-current]{box-shadow:inset 0 -4px var(--or)}
 .men{display:flex;gap:30px;margin-inline-start:auto}.men a{color:#fff;text-decoration:none;text-transform:uppercase;font-size:.9rem;font-weight:700;padding:17px 0 13px;border-bottom:4px solid transparent}
-.men a:hover,.men [aria-current]{color:#ffab73;border-color:#ffab73}
+.men a:hover,.men [aria-current]{color:#fff;border-color:var(--or)}
 #ouvreur{display:none}
 .vieux{background:#fff3d6;color:#222;margin:0;padding:10px 20px;text-align:center}
-#pied{background:var(--m);color:#fff}#pied .in{display:grid;grid-template-columns:1.2fr 1fr 1.2fr;gap:40px;padding-block:36px}#pied h2{margin:0 0 14px;font-size:1.16rem}#pied h2::after,.tit::after{content:"";display:block;width:56px;height:3px;background:#ffab73;margin-top:9px}#pied a{color:#fff}#pied li{padding:4px 0}#pied p{margin:0 0 10px;color:#dfe8f2}
+#pied{background:#17539f linear-gradient(180deg,#17539f,#103a74);color:#fff}#pied .in{display:grid;grid-template-columns:1.2fr 1fr 1.2fr;gap:40px;padding-block:36px}#pied h2{margin:0 0 14px;font-size:1.16rem}#pied h2::after,.tit::after{content:"";display:block;width:56px;height:3px;background:var(--or);margin-top:9px}#pied a{color:#fff}#pied li{padding:4px 0}#pied p{margin:0 0 10px;color:#eef4fb}
 .tit{color:var(--m);font-size:1.5rem}.tit::after{background:var(--o)}
 
 /* accueil */
-.vues{position:relative;background:var(--m)}.vues ul{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.vues ul::-webkit-scrollbar{display:none}
-.vues li{position:relative;flex:none;width:100%;height:420px;scroll-snap-align:start;background:var(--m);overflow:hidden}
-.vues img,.chiffres img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.vues li::after{content:"";position:absolute;inset:0;background:rgba(6,22,46,.62)}
-.vues .in{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-inline:80px}
-.vues h1,.vues h2{color:#fff;font-size:2.9rem;line-height:1.2;margin:0 0 12px}.vues p{color:#fff;font-size:1.25rem;margin:0 0 24px}.vues .bt{padding:14px 28px;font-size:1.06rem}
-.vues button{position:absolute;z-index:2;top:50%;width:50px;height:50px;margin-top:-25px;background:rgba(6,22,46,.75);color:#fff;border:0}.vues button:hover{background:var(--o)}
+.vues{position:relative;background:var(--b)}.vues ul{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.vues ul::-webkit-scrollbar{display:none}
+.vues li{position:relative;flex:none;width:100%;height:420px;scroll-snap-align:start;background:var(--b);overflow:hidden}
+.vues img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.vues li::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,66,127,.95) 0,rgba(23,85,159,.86) 57%,rgba(31,102,189,.08) 94%)}[dir=rtl] .vues li::after{background:linear-gradient(270deg,rgba(20,66,127,.95) 0,rgba(23,85,159,.86) 57%,rgba(31,102,189,.08) 94%)}
+.vues .in{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding-inline:20px}.vues .in>*{max-width:52%;margin-inline-start:52px!important}
+.vues h1,.vues h2{color:#fff;font-size:2.7rem;line-height:1.2;margin:0 0 12px}.vues p{color:#fff;font-size:1.25rem;margin:0 0 24px}.vues .bt{padding:14px 28px;font-size:1.06rem;background:#fff;color:var(--m)}.vues .bt:hover{background:#ffe98a;color:#222}
+.vues button{position:absolute;z-index:2;top:50%;width:50px;height:50px;margin-top:-25px;background:rgba(20,66,127,.72);color:#fff;border:0}.vues button:hover{background:var(--m)}
 .vues button::before{content:"";position:absolute;inset:0;margin:auto;width:12px;height:12px;border:solid #fff;border-width:3px 0 0 3px;transform:translateX(3px) rotate(-45deg)}
 .vues [data-v="-1"]{inset-inline-start:16px}.vues [data-v="1"]{inset-inline-end:16px}.vues [data-v="1"]::before,[dir=rtl] .vues [data-v="-1"]::before{transform:translateX(-3px) rotate(135deg)}[dir=rtl] .vues [data-v="1"]::before{transform:translateX(3px) rotate(-45deg)}
-.alerte{border-bottom:1px solid #d5dde5;margin-bottom:28px}.alerte .bt{align-self:center;margin-inline-start:auto;flex:none}.alerte .in{display:flex;gap:20px;align-items:stretch}.alerte .in>div{padding-block:14px}.alerte svg{flex:none;box-sizing:content-box;padding:0 22px;height:auto;background:var(--o)}.alerte path{fill:#fff}
+.alerte{border-bottom:1px solid #d5dde5;margin-bottom:28px}.alerte .bt{align-self:center;margin-inline-start:auto;flex:none}.alerte .in{display:flex;gap:20px;align-items:stretch}.alerte .in>div{padding-block:14px}.alerte svg{flex:none;box-sizing:content-box;padding:0 22px;height:auto;background:#ffe3cc linear-gradient(180deg,#fff3e8,#ffe3cc)}.alerte path{fill:var(--o)}
 .alerte h2{margin:0 0 4px;font-size:1.06rem;color:var(--m)}.alerte ul{display:flex;flex-wrap:wrap;gap:4px 0}.alerte li{padding-inline-end:28px}.alerte a{font-weight:700}.alerte .date{font-size:1rem}
-.chiffres{position:relative;background:var(--m);margin-block:0 8px;overflow:hidden}.chiffres::before{content:"";position:absolute;inset:0;z-index:1;background:rgba(8,32,66,.86)}
-.chiffres ul{position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding-block:52px}.chiffres a{display:block;color:#fff;text-decoration:none;text-align:center;font-size:1.1rem}.chiffres b{display:block;font-size:3.4rem;line-height:1.1;font-weight:400}.chiffres b::after{content:"";display:block;width:70px;height:3px;background:#ffab73;margin:8px auto 10px}.chiffres a:hover span{text-decoration:underline}
+.chiffres ul{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding-block:52px}.chiffres a{display:block;color:#46607a;text-decoration:none;text-align:center;font-size:1.1rem}.chiffres b{display:block;color:var(--b);font-size:3.4rem;line-height:1.1;font-weight:400}.chiffres b::after{content:"";display:block;width:70px;height:3px;background:var(--o);margin:8px auto 10px}.chiffres a:hover span{text-decoration:underline}
 
 .outils{display:flex;gap:18px;align-items:flex-end;margin-bottom:24px}
 .champ{display:block}.champ>span{display:block;margin-bottom:4px;font-size:.93rem}
@@ -69,10 +69,10 @@ main{display:block;min-height:60vh}.corps{padding-top:26px;padding-bottom:48px}
 .doms{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 20px}
 .doms a{display:block;color:#222;text-decoration:none}
 .doms img,.tetiere img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:#ddd}
-.doms li{display:flex}.doms a{display:flex;flex-direction:column;width:100%;background:var(--d);color:#fff}
-.doms b{display:block;font-size:1.12rem;line-height:1.3;padding:12px 14px 2px}
-.doms span{color:#fff;font-size:.93rem;padding:0 14px 12px}
-.doms a:hover b{text-decoration:underline}
+.doms li{display:flex}.doms a{display:flex;flex-direction:column;width:100%;background:var(--t) linear-gradient(180deg,#fff,var(--t));color:#222;border:1px solid #d5dde5}.doms img{border-bottom:4px solid var(--d)}
+.doms b{display:block;color:var(--d);font-size:1.12rem;line-height:1.3;padding:12px 14px 2px}
+.doms span{color:#46607a;font-size:.93rem;padding:0 14px 12px}
+.doms a:hover{border-color:var(--d)}.doms a:hover b{text-decoration:underline}
 
 .fil{font-size:.93rem;margin-bottom:14px}
 h1{color:var(--m)}h1 b{color:var(--m)}.bande h1{color:#fff}
@@ -133,8 +133,8 @@ p.gris{margin-top:10px;font-size:.93rem}
 .compare td small,.compare td strong{display:block}
 .fiche.deux button{grid-template-columns:240px 1fr 90px}
 .actes{margin:18px 0 0;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
-.bt{background:var(--o);color:#fff;border:0;border-radius:0;padding:12px 20px;font-weight:700}
-.bt:hover{background:#9c360a}
+.bt{background:var(--b);color:#fff;border:0;border-radius:0;padding:12px 20px;font-weight:700}
+.bt:hover{background:#0f3a72}
 .lien{background:none;border:0;padding:8px 0;text-decoration:underline}
 .cote button{display:block;width:100%;background:none;border:0;padding:0}
 .carte{width:100%;height:auto}
@@ -147,18 +147,19 @@ p.gris{margin-top:10px;font-size:.93rem}
 .relief .vise circle:not(.zone){fill:#ffb400;stroke:#222}.relief text.vise{font-size:18px;stroke-width:6px}.relief a{cursor:pointer}.relief ellipse{fill:#000;fill-opacity:.28}.relief line{stroke:#7a1026;stroke-width:2.2;stroke-linecap:round}.relief.serre line{stroke-width:1.6}.relief text{font-weight:700;pointer-events:none}
 .c3a{text-align:center;margin:4px 0 10px;color:#46607a;font-size:.93rem}
 
-.atlas{background:var(--m);color:#fff;margin-top:48px;padding-block:8px 40px}.atlas .tit{color:#fff}.atlas .tit::after{background:#ffab73}
-.at3[data-c=""],.atd [data-c=""]{--d:#c4122f;--t:#fff}
+.atlas{background:#dce8f7 linear-gradient(180deg,#f6f9fe,#dce8f7);margin-top:48px;padding-block:8px 40px}
+.at3[data-c=""]{--d:#c4122f;--t:#fff}.atd [data-c=""]{--d:var(--b);--t:#fff}
 .at3{display:grid;grid-template-columns:220px minmax(0,1fr) 330px;gap:34px;align-items:start;margin-top:22px}
-.atd .champ{display:none}.atd button{width:100%;text-align:start;border:0;padding:9px 14px;margin-bottom:4px;background:var(--d);color:#fff;font-weight:700;font-size:1rem}.atd button:hover{text-decoration:underline}.atd [aria-pressed=true]{background:#fff;color:var(--d);box-shadow:inset 0 0 0 3px var(--d)}
-.at3 .relief path.so{fill:#f2f7fc;stroke:#8fb0d6}.at3 .relief path.mu{fill:#8fb0d6;stroke:#8fb0d6}.at3 .carte circle:not(.zone){fill:var(--d)}.at3 .relief line{stroke:var(--d)}.at3 .relief .vise circle:not(.zone){fill:#ffb400}
+.atd .champ{display:none}.atd button{width:100%;text-align:start;border:0;padding:9px 14px;margin-bottom:4px;background:#fff;color:var(--d);border-inline-start:6px solid var(--d);font-weight:700;font-size:1rem}.atd button:hover{text-decoration:underline}.atd [aria-pressed=true]{background:var(--d);color:#fff}
+.corps .at3 .relief path.so{fill:#eaf2fb}.at3 .relief path.so{fill:#fff;stroke:#8fb0d6}.at3 .relief path.mu{fill:#8fb0d6;stroke:#8fb0d6}.at3 .carte circle:not(.zone){fill:var(--d)}.at3 .relief line{stroke:var(--d)}.at3 .relief .vise circle:not(.zone){fill:#ffb400}
 .relief g[data-i]{transition:opacity .4s}.relief .rien{opacity:0}
-.atlas .relief text{fill:#fff;stroke:var(--m);stroke-width:4.5px}.atlas .c3a,.atlas small{color:#dfe8f2}
-.atv h3{margin:0 0 10px;font-size:1.3rem;padding-bottom:8px;border-bottom:3px solid #ffab73}.atv h3:focus{outline:0}.atv h3 small{font-weight:400;margin-inline-start:6px}
-@media(min-width:1000px){.atv{max-height:600px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#ffab73 transparent;padding-inline-end:12px}.atv h3{position:sticky;top:0;background:#fff}.atlas .atv h3{background:var(--m)}}
-.atn{columns:2;column-gap:20px}.atn button{display:flex;justify-content:space-between;gap:8px;width:100%;padding:4px 0;border:0;background:none;text-align:start;color:#0a55a3;text-decoration:underline}.atn button:hover{text-decoration-thickness:2px}.atlas .atn button{color:#fff}
+.atlas .relief text{fill:#1c2f4a;stroke:#fff;stroke-width:4.5px}.atlas .c3a,.atlas small{color:#3d5570}.atlas .atv{background:#fff;border:1px solid #c9d8ea;padding:0 16px 14px}
+.atv h3{margin:0 0 10px;font-size:1.3rem;padding-block:12px 8px;color:var(--m);border-bottom:3px solid var(--o)}.atv h3:focus{outline:0}.atv h3 small{font-weight:400;margin-inline-start:6px}
+@media(min-width:1000px){.atv{max-height:600px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#9db8d8 transparent;padding-inline-end:12px}.atv h3{position:sticky;top:0;background:#fff}}
+.atn{columns:2;column-gap:20px}.atn button{display:flex;justify-content:space-between;gap:8px;width:100%;padding:4px 0;border:0;background:none;text-align:start;color:#0a55a3;text-decoration:underline}.atn button:hover{text-decoration-thickness:2px}
 .atl{margin-bottom:16px}.atl a{display:block;background:#fff;color:#222;text-decoration:none;padding:9px 12px;margin-bottom:5px;border-inline-start:7px solid var(--d)}.atl b{color:var(--d)}.atl a:hover span{text-decoration:underline}.corps .atl a{border:1px solid #cfd5da;border-inline-start:7px solid var(--d)}
-.rech{background:var(--m);color:#fff}.rech .outils{margin:0 auto;padding-block:18px 22px}.rech select,.rech input{color:#222;border-color:#fff}
+#liste>:last-child{padding-bottom:44px}
+.rech{background:#d9e6f6 linear-gradient(180deg,#d9e6f6,#f3f8fe);color:var(--m)}.rech .champ>span{font-weight:700}.rech .outils{margin:0 auto;padding-block:18px 22px}.rech select,.rech input{color:#222;border-color:#6285b0}
 
 /* dates d'inscription */
 .cal{--col:minmax(0,1.15fr) 250px minmax(0,1.5fr)}.cam{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);position:sticky;top:54px;z-index:2;background:#fff;border-bottom:3px solid var(--m);padding-block:8px}
@@ -200,15 +201,16 @@ details{border-bottom:1px solid #cfd5da}summary{padding:12px 0;cursor:pointer;fo
 .coef li{display:flex;gap:14px;padding:4px 0}.lp li{display:flex;justify-content:space-between;gap:14px;border-bottom:1px solid #cfd5da;padding:9px 0}
 #papier{display:none}
 
+@media(min-width:1000px){.vues li::after{background:linear-gradient(90deg,rgba(20,66,127,.95) 0,rgba(23,85,159,.86) 48%,rgba(31,102,189,.04) 84%)}[dir=rtl] .vues li::after{background:linear-gradient(270deg,rgba(20,66,127,.95) 0,rgba(23,85,159,.86) 48%,rgba(31,102,189,.04) 84%)}.vues .in>*{max-width:44%}}
 @media(max-width:1000px){.men{gap:16px}#barre .in{gap:14px}.men a{font-size:.84rem}.tous{padding-inline:14px}.blocs.trois{columns:2}}
 @media(max-width:1000px){#langue,.atn button,.lien,.hf .x,.bt{min-height:44px}}
 @media(max-width:900px){.doms{grid-template-columns:repeat(3,1fr)}.page,.at3,.tetiere{grid-template-columns:1fr;gap:20px}.atd .champ{display:block}.atd ul{display:none}.at3 .c3{max-width:520px;margin-inline:auto}.tetiere img{order:-1;max-height:180px}.bande{gap:0}.cote{max-width:360px}
 #barre .in{flex-wrap:wrap;gap:0;padding-inline:0}.tous{flex:1;justify-content:center;padding:13px 10px}#ouvreur{display:block;flex:none;min-width:110px;background:none;border:0;color:#fff;font-weight:700;padding:13px 16px}#ouvreur::after{content:"";display:inline-block;width:8px;height:8px;border:solid currentColor;border-width:0 3px 3px 0;margin-inline-start:10px;transform:translateY(-3px) rotate(45deg)}#ouvreur[aria-expanded=true]::after{transform:translateY(2px) rotate(-135deg)}
-.men{display:none;width:100%;margin:0}.men.ouvert{display:block}.men a{display:block;padding:13px 16px;border:0;border-top:1px solid #35507a;text-transform:none;font-size:1rem}}
+.men{display:none;width:100%;margin:0}.men.ouvert{display:block}.men a{display:block;padding:13px 16px;border:0;border-top:1px solid #5c8fce;text-transform:none;font-size:1rem}}
 @media(max-width:680px){
 h1{font-size:1.4rem}.in{padding-inline:14px}.corps{padding-top:18px}
 .haut .in{padding-block:9px}.logo b{font-size:1.25rem}.logo span{font-size:.8rem;line-height:1.3;display:block}#langue{padding:6px 12px}
-.vues li{height:330px}.vues .in{padding-inline:58px}.vues h1,.vues h2{font-size:1.8rem}.vues p{font-size:1.06rem;margin-bottom:18px}.vues button{width:44px;height:44px;margin-top:-22px}.vues [data-v="-1"]{inset-inline-start:6px}.vues [data-v="1"]{inset-inline-end:6px}
+.vues li{height:370px}.vues li::after,[dir=rtl] .vues li::after{background:linear-gradient(0deg,rgba(20,66,127,.94) 0,rgba(23,85,159,.83) 70%,rgba(31,102,189,0) 100%)}.vues .in{justify-content:flex-end;padding:0 58px 24px}.vues .in>*{max-width:100%;margin-inline-start:0!important}.vues h1,.vues h2{font-size:1.8rem}.vues p{font-size:1.06rem;margin-bottom:18px}.vues button{width:44px;height:44px;margin-top:-22px}.vues [data-v="-1"]{inset-inline-start:6px}.vues [data-v="1"]{inset-inline-end:6px}
 .alerte .in{align-items:stretch;gap:14px;padding-inline-start:0}.alerte svg{padding:0 12px;height:auto;width:28px}.alerte .in>div{padding-block:10px}.alerte ul{display:block}.alerte li{padding:2px 0}.alerte .in{flex-wrap:wrap}.alerte .in>div{flex:1;min-width:0}.alerte .bt{margin:0 14px 14px;flex:1 0 80%;text-align:center}
 .chiffres ul{gap:10px;padding-block:32px}.chiffres b{font-size:2.3rem}#pied .in{grid-template-columns:1fr;gap:24px}.blocs,.blocs.trois{columns:1}summary .val,summary .lv{float:none;display:block}
 .outils{flex-direction:column;align-items:stretch;gap:12px}.outils .champ:not(.large){width:auto}
@@ -242,7 +244,7 @@ const T = {
   h1: ['Que faire après le bac ? Choisissez un domaine.', 'ماذا بعد البكالوريا؟ اختر مجالا.'], sous: ['Les écoles après le bac : lieu, durée, diplôme, conditions, seuils.', 'المدارس بعد البكالوريا: المكان والمدة والدبلوم والشروط والعتبات.'],
   cher: ['Chercher une école, un métier ou une ville', 'ابحث عن مدرسة أو مهنة أو مدينة'], cherEx: ['Exemple : ENSA, infirmier, Agadir', 'مثال: ENSA، ممرض، أكادير'], monBac: ['Série du bac', 'شعبة البكالوريا'], tousBacs: ['Toutes les séries', 'كل الشعب'], pros: ['Bac professionnel', 'البكالوريا المهنية'], gens: ['Bac général et technologique', 'البكالوريا العامة والتكنولوجية'],
   nDom: ['Domaines', 'المجالات'], nMet: ['Métiers', 'المهن'], nVil: ['Villes', 'المدن'], nLis: ['Ma liste', 'لائحتي'], navL: ['Navigation', 'التصفح'], hDom: ['Choisir un domaine', 'اختر مجالا'], hMet: ['Découvrir un métier', 'اكتشف مهنة'], hMetS: ['Cliquez sur un métier pour voir les écoles qui y mènent.', 'انقر على مهنة لترى المدارس التي تؤدي إليها.'], tousM: ['Voir les {0} métiers', 'عرض {0} مهنة'], mEc: ['Les écoles pour ce métier', 'مدارس هذه المهنة'], mAu: ['Métiers proches', 'مهن قريبة'], mDom: ['Métiers de ce domaine', 'مهن هذا المجال'], mFi: ['Métiers possibles après', 'مهن ممكنة بعد الدراسة'], lesE: ['Les écoles', 'المدارس'], garder: ['Ajouter à ma liste', 'إضافة إلى لائحتي'], garde: ['Dans ma liste', 'في لائحتي'], lisV: ['La liste est vide. Sur une école, cliquez sur « Ajouter à ma liste ».', 'اللائحة فارغة. في صفحة المدرسة، انقر على «إضافة إلى لائحتي».'], lisS: ['Cette liste reste sur cet appareil.', 'تبقى هذه اللائحة في هذا الجهاز.'], voir: ['Voir', 'عرض'], credits: ['Photos', 'الصور'], metiers: [['1 métier', 'métiers'], ['مهنة واحدة', 'مهنتان', 'مهن', 'مهنة']], seuilC: ['Seuil {0}', 'العتبة {0}'],
-  ecole: ['Établissement', 'المؤسسة'], pasEnc: ['Dernière session. Dates de {0} : pas encore connues', 'آخر دورة. تواريخ {0}: غير معروفة بعد'], seuilsN: ['Seuils approximatifs.', 'عتبات تقريبية.'], fSeuil: ['Seuil', 'العتبة'], etAutres: ['et {0} autres', 'و{0} أخرى'], inscr: ['Inscription', 'التسجيل'], cliquez: ['Cliquez sur une école pour voir ses informations.', 'انقر على مدرسة لترى معلوماتها.'], compare: ['Comparer mes écoles', 'مقارنة مدارسي'], retirer: ['Retirer', 'حذف'], photosS: ['Les photos illustrent les domaines. Elles ne montrent pas les écoles.', 'الصور توضح المجالات فقط، ولا تظهر المدارس.'],
+  ecole: ['Établissement', 'المؤسسة'], pasEnc: ['Dernière session. Dates de {0} : pas encore connues', 'آخر دورة. تواريخ {0}: غير معروفة بعد'], fSeuil: ['Seuil', 'العتبة'], etAutres: ['et {0} autres', 'و{0} أخرى'], inscr: ['Inscription', 'التسجيل'], cliquez: ['Cliquez sur une école pour voir ses informations.', 'انقر على مدرسة لترى معلوماتها.'], compare: ['Comparer mes écoles', 'مقارنة مدارسي'], retirer: ['Retirer', 'حذف'], photosS: ['Les photos illustrent les domaines. Elles ne montrent pas les écoles.', 'الصور توضح المجالات فقط، ولا تظهر المدارس.'],
   vCarte: ['Voir la carte', 'عرض الخريطة'], vPlus: ['Voir le détail', 'عرض التفاصيل'], vSpe: ['Voir les spécialités', 'عرض التخصصات'], vBac: ['Voir les conditions', 'عرض الشروط'], vSeuils: ['Voir les seuils', 'عرض العتبات'], vCalc: ['Calculer ma moyenne', 'حساب معدلي'], vIns: ['Dates et papiers', 'التواريخ والوثائق'],
   accueil: ['Accueil', 'الرئيسية'], resultats: ['Résultats', 'النتائج'], rien: ['Aucune école trouvée. Essayez un autre mot.', 'لا توجد نتيجة. جرب كلمة أخرى.'],
   parVille: ['Les écoles par ville', 'المدارس حسب المدينة'], villeH: ['Étudier à {0}', 'الدراسة في {0}'], villeS: ['Écoles de ce site présentes dans cette ville. Il peut en exister d’autres.', 'مدارس هذا الموقع الموجودة في هذه المدينة. قد توجد مدارس أخرى.'],
@@ -252,7 +254,7 @@ const T = {
   places: ['Places en première année, en {0}', 'مقاعد السنة الأولى في {0}'], place: ['{0} places', '{0} مقعد'], adresse: ['Adresse', 'العنوان'], 
   duree: ['Durée', 'المدة'], diplome: ['Diplôme', 'الدبلوم'], cout: ['Frais par an', 'المصاريف السنوية'], siteO: ['Site officiel', 'الموقع الرسمي'], voirO: ['À voir sur le site officiel de l’école', 'انظر الموقع الرسمي للمدرسة'], voirS: ['À voir sur le site officiel', 'انظر الموقع الرسمي'], voirR: ['Autres séries ou spécialités', 'شعب أو تخصصات أخرى'], aSavoir: ['À savoir', 'للعلم'],
   bacs: ['Bac demandé', 'البكالوريا المطلوبة'], anBac: ['Année du bac', 'سنة البكالوريا'], age: ['Âge', 'السن'], moy: ['Moyenne minimale', 'المعدل الأدنى'], taille: ['Taille minimale', 'القامة الدنيا'], tH: ['garçons {0} m', 'الذكور {0} م'], tF: ['filles {0} m', 'الإناث {0} م'], ageMM: ['de {0} à {1} ans', 'من {0} إلى {1} سنة'], ageM: ['{0} ans au plus', '{0} سنة على الأكثر'], agem: ['{0} ans au moins', '{0} سنة على الأقل'], autresC: ['Autres conditions', 'شروط أخرى'], niveauB: ['Ouvert sans le bac', 'مفتوح بدون بكالوريا'], niveau: ['Niveau bac', 'مستوى البكالوريا'], bacOuN: ['Bac ou niveau bac', 'البكالوريا أو مستواها'], serVoir: ['Selon la spécialité', 'حسب التخصص'],
-  seuilsS: ['Seuils approximatifs : ils changent chaque année.', 'عتبات تقريبية: تتغير كل سنة.'], approx: ['approximatif', 'تقريبي'], seuilAn: ['en {0}', 'في {0}'], a: ['{0} à {1}', 'من {0} إلى {1}'],
+  seuilsS: ['Seuils approximatifs : ils peuvent changer d’une année à l’autre.', 'عتبات تقريبية: قد تتغير من سنة إلى أخرى.'], seuilAn: ['en {0}', 'في {0}'], a: ['{0} à {1}', 'من {0} إلى {1}'],
   calcH: ['Ma moyenne de sélection', 'معدل الانتقاء الخاص بي'], nat: ['Examen national', 'الامتحان الوطني'], reg: ['Examen régional', 'الامتحان الجهوي'], calcF: ['75 % national + 25 % régional', '75% للوطني + 25% للجهوي'], calcE: ['Une note est entre 0 et 20.', 'النقطة بين 0 و20.'],
   methode: ['Méthode', 'الطريقة'], calcul: ['Calcul de la note', 'حساب النقطة'], epreuves: ['Épreuves', 'الاختبارات'], elim: ['Note éliminatoire', 'النقطة الإقصائية'], coef: ['Coefficient de chaque bac', 'معامل كل شعبة'], voirAvis: ['Voir l’avis officiel', 'انظر الإعلان الرسمي'], dossier: ['Sur dossier', 'حسب الملف'], concours: ['Concours', 'مباراة'], libre: ['Accès ouvert', 'ولوج مفتوح'],
   site: ['Site d’inscription', 'موقع التسجيل'], nouvelle: ['nouvelle fenêtre', 'نافذة جديدة'], dates: ['Les dates', 'التواريخ'], datesS: ['Dernière session connue. Pour {0}, attendez la note officielle.', 'آخر دورة معروفة. بالنسبة إلى {0}، انتظر المذكرة الرسمية.'], datesS2: ['Vérifiez toujours la date sur le site officiel.', 'تحقق دائما من التاريخ في الموقع الرسمي.'], jusqu: ['Jusqu’au {0}', 'إلى غاية {0}'], frais: ['Frais de dossier', 'مصاريف الملف'], choix: ['Nombre de choix', 'عدد الاختيارات'], papiers: ['Papiers à préparer', 'الوثائق المطلوبة'], apres: ['Après les résultats', 'بعد النتائج'], qui: ['Qui peut s’inscrire', 'من يمكنه التسجيل'],
@@ -540,7 +542,7 @@ function lignes(i) {
   const n = d.series ? d.series.length : 0;
   L.push(['bac', 'bacs', (!n ? i === 'ofppt' ? t('serVoir') : voir() : d.niveau === 'Sans bac' ? t('niveauB') : n >= Object.keys(S).length ? t('tousBacs') : esc(court(noms(d.series), 5))) + verdict(i, 'strong'), 'vBac']);
   const z = seuilT(i), mo = f(d, 'moyenne minimale')[0];
-  if (z) L.push(['seuils', 'fSeuils', `${z[0]} ${t('seuilAn', z[1])}<small>${t('approx')}</small>`, 'vSeuils']); else if (mo) L.push(['', 'fSeuils', `${t('moy')} <bdi dir="ltr">${esc(mo[0])}/20</bdi>${aConf(mo)}`]);
+  if (z) L.push(['seuils', 'fSeuils', `${z[0]} ${t('seuilAn', z[1])}<small>${t('seuilsS')}</small>`, 'vSeuils']); else if (mo) L.push(['', 'fSeuils', `${t('moy')} <bdi dir="ltr">${esc(mo[0])}/20</bdi>${aConf(mo)}`]);
   const st = selT(i); if (st) L.push(['sel', 'fSel', st, 'vPlus']);
   const cl = f(d, 'clôture').filter(e => DATE.test(e[0]))[0], ad = (d.f['adresse de candidature'] || [])[0];
   L.push(['ins', 'inscr', (cl ? t('jusqu', jour(cl[0])) + aConf(cl) + (cl[0] < PROCH ? `<small>${t('pasEnc', PROCH)}</small>` : '') : voir()) + (ad ? `<small>${lat(ad[0])}</small>` : ''), 'vIns']);
@@ -590,7 +592,7 @@ const uneEcole = (i, C) => { const d = F[i], du = f(d, 'durée')[0], z = seuilT(
   return `<li data-c="${DOMS[d.dom].c}"><a href="#/ecole/${i}"><span class="qui">${sig(i) ? `<b>${enTete(i)}</b> <span>${esc(nom(i))}</span>` : `<b>${esc(nom(i))}</b>`}${verdict(i, 'em')}</span>${C.map(([c]) => `<span class="${c}">${{ ou: () => d.v.length ? esc(court(F[i].v.map(v => nomV(v[0])), 2)) : '', du: () => du ? dureeT(du[0]) : '', di: () => d.di ? esc(bi(d.di)) : '', se: () => z ? `<i>${t('fSeuil')} </i><b>${z[0]}</b> <small>(${z[1]})</small>` : '' }[c]()}</span>`).join('')}</a></li>`; };
 /* une colonne qui serait vide pour toutes ces écoles n'est pas montrée */
 const COLS = [['ou', 'ville', 1.5, d => d.v.length], ['du', 'duree', .75, d => f(d, 'durée').length], ['di', 'diplome', 1.5, d => d.di], ['se', 'fSeuil', 1.15, d => d.se]];
-const ecoles = l => { const C = COLS.filter(c => l.some(i => c[3](F[i]))); return `<div class="ecoles" style="--cols:minmax(0,2.5fr)${C.map(c => ` minmax(0,${c[2]}fr)`).join('')}"><p class="th" aria-hidden="true"><span>${t('ecole')}</span>${C.map(c => `<span>${t(c[1])}</span>`).join('')}</p><ul>${[...l].sort((a, b) => (accepte(a) === false) - (accepte(b) === false)).map(i => uneEcole(i, C)).join('')}</ul>${l.some(i => F[i].se) ? `<p class="gris">${t('seuilsN')}</p>` : ''}</div>`; };
+const ecoles = l => { const C = COLS.filter(c => l.some(i => c[3](F[i]))); return `${l.some(i => F[i].se) ? `<p class="gris">${t('seuilsS')}</p>` : ''}<div class="ecoles" style="--cols:minmax(0,2.5fr)${C.map(c => ` minmax(0,${c[2]}fr)`).join('')}"><p class="th" aria-hidden="true"><span>${t('ecole')}</span>${C.map(c => `<span>${t(c[1])}</span>`).join('')}</p><ul>${[...l].sort((a, b) => (accepte(a) === false) - (accepte(b) === false)).map(i => uneEcole(i, C)).join('')}</ul></div>`; };
 const bloc = (d, n, l) => `<section data-c="${d.c}"><h2>${esc(bi(d.nom))} <small>${n}</small></h2><ul>${l}</ul></section>`;
 /* une école se trouve par son nom, sa ville, sa spécialité, son domaine ou un métier, dans les deux langues */
 const motsDe = i => { const d = F[i]; return [d.sigle, ...d.n, i, ...d.v.flatMap(v => [v[0], D.V[v[0]][0]]), ...(d.sp || []).flat(), ...(CE[i] ? CE[i].s.flatMap(z => [...z[0], (D.X[z[0][0]] || [])[1]]) : []), ...(i === 'ofppt' ? [...D.OF.f.flatMap(z => z[0]), ...D.OF.v.flatMap(v => v.slice(0, 2))] : []), ...Object.values(d.es || {}).flat().flatMap(z => [z[0], D.X[z[0]][1]]), ...D.DOM[d.dom], ...metDe(i).flatMap(z => M[z].n)]; };
@@ -643,7 +645,7 @@ const vues = () => `<section class="vues"><ul tabindex="-1">${vue('g', `<h1 tabi
 /* seulement les avis officiels qui le disent eux-mêmes dans faits.csv */
 const alerte = () => { const l = TOUTES.flatMap(i => f(F[i], 'clôture').filter(e => DATE.test(e[0]) && /avant les résultats du bac/i.test(e[1])).map(e => [e[0].slice(5), i, e])).sort((a, b) => a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0);
   return l.length ? `<section class="alerte"><div class="in"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M12 2a2 2 0 0 0-2 2v.6A6.5 6.5 0 0 0 5.5 11v5L3 18.5V20h18v-1.500L18.500 16v-5A6.500 6.500 0 0 0 14 4.600V4a2 2 0 0 0-2-2zM9.500 21a2.500 2.500 0 0 0 5 0z"/></svg><div><h2>${t('alerte')}</h2><ul>${l.map(([, i, e]) => `<li><a href="#/ecole/${i}">${sig(i) ? enTete(i) : esc(nom(i))}</a> <b class="date">${jour(e[0])}</b></li>`).join('')}</ul></div><a class="bt" href="#/dates">${t('datesV')}</a></div></section>` : ''; };
-const chiffres = () => `<section class="chiffres">${photo('u')}<ul class="in">${[[TOUTES.length, 'cEc', 'ecoles'], [Object.keys(M).length, 'cMe', 'metiers'], [VILLES.length, 'cVi', 'villes']].map(([n, c, h]) => `<li><a href="#/${h}"><b>${n}</b> <span>${t(c)}</span></a></li>`).join('')}</ul></section>`;
+const chiffres = () => `<section class="chiffres"><ul class="in">${[[TOUTES.length, 'cEc', 'ecoles'], [Object.keys(M).length, 'cMe', 'metiers'], [VILLES.length, 'cVi', 'villes']].map(([n, c, h]) => `<li><a href="#/${h}"><b>${n}</b> <span>${t(c)}</span></a></li>`).join('')}</ul></section>`;
 
 /* ---------- bourse, logement ---------- */
 const rangs = l => `<ul class="fiche deux">${l.map(([at, a, b]) => `<li><button type="button" ${at} aria-haspopup="dialog"><span class="c">${a}</span><span class="v">${b}</span><span class="l">${t('ouvrir')}</span></button></li>`).join('')}</ul>`;

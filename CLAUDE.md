@@ -62,15 +62,16 @@ Concept, nom, forme, visuel et technologies sont libres.
 - Bouton « Toutes les écoles » avec icône dans l'en-tête : il ouvre la liste des écoles, un clic ouvre la page de l'école.
 - Carte du Maroc en relief, que l'élève tourne avec le doigt ou la souris. Pas de boutons de rotation (« pas professionnel »). La feuille imprimée garde la carte plate.
 - Traiter chaque résultat comme un brouillon : critiquer et continuer.
-- Façade : l'utilisateur a donné le site d'un centre public (crmefcasablancasettat.ma) comme exemple de style professionnel, puis « je veux plus que ça ». On en garde l'ordre (bandeau blanc, menu bleu nuit, grande photo, alerte, chiffres, pied en colonnes), jamais ses logos, ses textes ni ses photos.
+- Façade : l'utilisateur a donné le site d'un centre public (crmefcasablancasettat.ma) comme exemple de style professionnel, puis « je veux plus que ça ». On en garde l'ordre (bandeau blanc, menu bleu, grande photo, alerte, chiffres, pied en colonnes), jamais ses logos, ses textes ni ses photos.
 - Accueil : grande photo avec flèches, recherche, alerte des inscriptions fermées avant le bac, 12 domaines, carte par domaine, chiffres, seuils.
 - Carte par domaine (`atlas()`) : un domaine choisi fait monter ou descendre les épingles ; un clic sur une ville montre ses écoles à côté, sans changer de page.
 - Page « Quand s'inscrire ? » (`calendrier()`) : une ligne par date limite, dans l'ordre, avec une barre sur les mois. Les écoles sans date sûre sont citées en bas, sous « À voir sur le site officiel de l'école ». Le détail s'ouvre dans une fenêtre. Textes très courts.
 - « Tu dois être créatif, c'est pas la peine de faire le même contenu du PDF exact » : le PDF donne les informations, pas la présentation. « Avec la vérification des données avec les sites officiels toujours » : chaque donnée est comparée à l'avis officiel quand on l'a ; l'avis l'emporte ; sinon elle n'est pas affichée.
 - « Demander toujours le point de vue du groupe des ingénieurs » : avant chaque livraison, le jury ci-dessous relit les écrans et les défauts sont corrigés. Dire honnêtement que c'est une relecture faite par l'assistant, pas par de vraies personnes.
 - Montrer un exemple, attendre l'accord, puis continuer. Quand une aide du commanditaire est nécessaire, la demander en arabe simple.
-- Seuils : ne pas afficher leur source à côté ; dire seulement qu'ils sont approximatifs.
-- Pas de dessins, pas de cartes arrondies, pas de dégradés, rien qui rappelle un style « IA ».
+- Seuils : ne pas afficher leur source à côté ; dire partout où un seuil se lit « Seuils approximatifs : ils peuvent changer d'une année à l'autre. »
+- Pas de dessins, pas de cartes arrondies, rien qui rappelle un style « IA ».
+- Couleurs de l'accueil (commanditaire, 2026-12-29) : « il ne doit pas être très dense, il doit être dégradé, inspiré de quelques sites officiels ». Un seul bleu en dégradé, fonds clairs, photos visibles ; la couleur d'un domaine reste sur le titre et un trait. Les réglages sont en haut de `site/src/style.css`.
 - Seulement l'entrée après le bac : jamais les concours ouverts avec un DEUG, un DUT, un BTS ou une licence.
 
 ## Exigence visuelle (ajout du commanditaire, 2026-12-25)
