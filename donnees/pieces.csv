@@ -35,7 +35,7 @@ sof-marine;Pour se porter candidat;Adresse électronique et code Massar exacts :
 sof-marine;Le jour de l'épreuve;Tenue de sport;لوازم الرياضة;2026;avis-2026-sof-marine;1
 fa-officiers;Pour se porter candidat;Adresse électronique et code Massar exacts : la convocation arrive par courriel;بريد إلكتروني ورمز مسار صحيحان: الاستدعاء يصل بالبريد الإلكتروني;2026;avis-2026-fa-officiers;2
 fa-officiers;Le jour de l'épreuve;Tenue de sport;لوازم الرياضة;2026;avis-2026-fa-officiers;2
-sof-terre;Le jour de l'épreuve;Tenue de sport;لوازم الرياضة;2024;avis-2024-sof-terre;1
+sof-terre;Le jour de l'épreuve;Tenue de sport;لوازم الرياضة;2026;avis-2026-sof-terre;1
 fa-mokhaznis;Pour se porter candidat;Carte nationale d'identité;البطاقة الوطنية للتعريف;2026;avis-2026-fa-mokhaznis;1
 fa-mokhaznis;Pour se porter candidat;Attestation de niveau scolaire, certifiée par la direction provinciale de l'Éducation nationale;شهادة تثبت المستوى الدراسي مصادق عليها من طرف المديرية الإقليمية للتربية الوطنية;2026;avis-2026-fa-mokhaznis;1
 fa-mokhaznis;Pour se porter candidat;Certificat médical avec la taille et le poids, délivré par un médecin agréé;شهادة طبية تثبت القامة والوزن مسلمة من طرف طبيب معتمد;2026;avis-2026-fa-mokhaznis;1
@@ -137,3 +137,16 @@ esba;Pour se porter candidat;Deux photos, avec le nom au dos;صورتان شمس
 esba;Pour se porter candidat;Deux enveloppes timbrées à l'adresse du candidat;ظرفان متنبران يحملان عنوان المترشح;2025;avis-2025-esba;1
 esba;Pour se porter candidat;Copie du baccalauréat, ou certificat de scolarité de terminale (copie du bac le jour du concours);نسخة من شهادة البكالوريا، أو شهادة مدرسية للسنة النهائية (تقدم نسخة البكالوريا يوم المباراة);2025;avis-2025-esba;1
 imt;Pour se porter candidat;Formulaire rempli sur le site de l'institut, puis imprimé;استمارة تُملأ في موقع المعهد ثم تُطبع;2026;avis-2026-imt;1
+itsgc;Pour se porter candidat;Copie scannée de l'original du baccalauréat;نسخة ممسوحة ضوئيا من أصل شهادة البكالوريا;2026;avis-2026-itsgc;1
+itsgc;Pour se porter candidat;Copie scannée de l'original du relevé de notes du bac;نسخة ممسوحة ضوئيا من أصل كشف نقط البكالوريا;2026;avis-2026-itsgc;1
+itsgc;Pour se porter candidat;Copie scannée de la carte nationale d'identité électronique, recto et verso;نسخة ممسوحة ضوئيا من الجهتين من البطاقة الوطنية للتعريف الإلكترونية;2026;avis-2026-itsgc;1
+irtsef;Pour se porter candidat;Carte nationale d'identité;البطاقة الوطنية للتعريف;2026;avis-2026-irtsef;1
+irtsef;Pour se porter candidat;Relevé de notes global, régional et national;بيان النقط الإجمالي، الجهوي والوطني;2026;avis-2026-irtsef;1
+irtsef;Pour se porter candidat;Baccalauréat;شهادة البكالوريا;2026;avis-2026-irtsef;1
+irtsef;Pour se porter candidat;Certificat médical d'aptitude au métier, avec la taille, la vue et l'audition;شهادة طبية تثبت القدرة البدنية على مزاولة المهنة، وفيها الطول وحدة البصر وقوة السمع;2026;avis-2026-irtsef;1
+itsmaer;Pour se porter candidat;Copie scannée de l'original du baccalauréat;نسخة ممسوحة ضوئيا من أصل شهادة البكالوريا;2026;avis-2026-itsmaer;1
+itsmaer;Pour se porter candidat;Copie scannée des relevés de notes, national et régional;نسخة ممسوحة ضوئيا من بياني النقط، الوطني والجهوي;2026;avis-2026-itsmaer;1
+itsmaer;Pour se porter candidat;Copie scannée de l'extrait d'acte de naissance de moins de 3 mois, avec le nom en arabe et en français;نسخة ممسوحة ضوئيا من رسم الولادة لا تتعدى 3 أشهر، وفيها الاسم بالعربية والفرنسية;2026;avis-2026-itsmaer;1
+itsmaer;Pour se porter candidat;Copie scannée de la carte nationale d'identité;نسخة ممسوحة ضوئيا من البطاقة الوطنية للتعريف;2026;avis-2026-itsmaer;1
+itshm;Pour se porter candidat;Fiche de candidature pré-remplie, à télécharger sur la plateforme et à joindre au dossier;بطاقة الترشيح المملوءة مسبقا، تُحمل من المنصة وترفق بالملف;2026;avis-2026-itshm;1
+itsgrt;Pour se porter candidat;Fiche de candidature pré-remplie, à télécharger sur la plateforme et à joindre au dossier;بطاقة الترشيح المملوءة مسبقا، تُحمل من المنصة وترفق بالملف;2026;avis-2026-itsgrt;1

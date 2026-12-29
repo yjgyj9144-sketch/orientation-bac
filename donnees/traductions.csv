@@ -996,6 +996,7 @@ Technicien spécialisé : le bac est exigé. Technicien : il faut avoir terminé
 Le tableau de correspondance de l'année dit quels bacs ouvrent chaque filière;;يحدد جدول المطابقة الخاص بالسنة شعب البكالوريا المقبولة في كل شعبة تكوين
 Classement sur la moyenne du bac;;الترتيب حسب معدل البكالوريا
 Technicien spécialisé;;تقني متخصص
+Diplôme de technicien spécialisé;;دبلوم التقني المتخصص
 "Ordre du classement : 12/20 ou plus d'abord ; puis moins de 12 avec un bac sciences mathématiques, puis technique ou professionnel, puis les autres bacs";;ترتيب الانتقاء: أولا 12/20 فأكثر، ثم أقل من 12 ببكالوريا العلوم الرياضية، ثم التقنية أو المهنية، ثم باقي الشعب
 Inscription possible sans attendre le classement avec 12/20 ou plus, ou avec un bac technique ou professionnel qui correspond à la filière;;يمكن التسجيل دون انتظار الترتيب بمعدل 12/20 فأكثر، أو ببكالوريا تقنية أو مهنية مطابقة للشعبة
 17 instituts dans tout le Maroc : la liste des villes est incomplète ici;;17 معهدا في كل المغرب: لائحة المدن هنا غير كاملة
@@ -1032,3 +1033,60 @@ Technicien vétérinaire spécialisé;;تقني بيطري متخصص
 Moins de 30 ans au 1er septembre;;أقل من 30 سنة في فاتح شتنبر
 Site du ministère chargé des eaux et forêts;;موقع الوزارة المكلفة بالمياه والغابات
 Commercialisation des produits horticoles;;تسويق المنتجات البستانية
+Être célibataire;;الحالة العائلية: عازب أو عازبة
+Génie civil et finances locales;;الهندسة المدنية والمالية المحلية
+Hygiène, informatique et espaces verts;;النظافة وحفظ الصحة والمعلوميات والمساحات الخضراء
+Finances locales;;المالية المحلية
+Génie civil, hygiène, informatique et espaces verts;;الهندسة المدنية والنظافة وحفظ الصحة والمعلوميات والمساحات الخضراء
+Génie civil et finances locales. Au jour de l'examen;;الهندسة المدنية والمالية المحلية. يوم إجراء المباراة
+Hygiène, informatique et espaces verts. Au jour de l'examen;;النظافة وحفظ الصحة والمعلوميات والمساحات الخضراء. يوم إجراء المباراة
+Génie civil et finances locales. Avant 16 h 30;;الهندسة المدنية والمالية المحلية. قبل الساعة 16:30
+Hygiène, informatique et espaces verts. Avant 16 h 30;;النظافة وحفظ الصحة والمعلوميات والمساحات الخضراء. قبل الساعة 16:30
+QCM de mathématiques, d’arabe et de français (3 h, coefficient 3), puis oral (coefficient 2);;أسئلة متعددة الاختيارات في الرياضيات والعربية والفرنسية (3 ساعات، المعامل 3)، ثم اختبار شفوي (المعامل 2)
+QCM d’économie et finances, d’arabe et de français (3 h, coefficient 3), puis oral (coefficient 2);;أسئلة متعددة الاختيارات في الاقتصاد والمالية والعربية والفرنسية (3 ساعات، المعامل 3)، ثم اختبار شفوي (المعامل 2)
+Rédaction ou QCM (3 h, coefficient 3) : SVT, ou mathématiques pour l’informatique, avec arabe et français, puis oral (coefficient 2);;تحرير موضوع أو أسئلة متعددة الاختيارات (3 ساعات، المعامل 3): علوم الحياة والأرض، أو الرياضيات بالنسبة للمعلوميات، مع العربية والفرنسية، ثم اختبار شفوي (المعامل 2)
+Hygiène 140, informatique 160, espaces verts 30;;النظافة وحفظ الصحة 140، المعلوميات 160، المساحات الخضراء 30
+Bac déjà obtenu : la copie du diplôme est demandée au dépôt;;يجب الحصول على البكالوريا قبل الترشيح: نسخة الشهادة مطلوبة عند الإيداع
+Pas de convocation : les listes publiées sur www.emploi-public.ma en tiennent lieu;;لا تُرسل استدعاءات: اللوائح المنشورة في www.emploi-public.ma تقوم مقامها
+Un formulaire envoyé ne peut plus être modifié. S'il manque une pièce, le dossier est rejeté;;لا يمكن تعديل الاستمارة بعد إرسالها. ويُرفض الملف إذا نقصت منه وثيقة
+Externat : pas d'internat;;نظام خارجي: لا توجد داخلية
+À partir de 8 h 30;;ابتداء من الساعة 8:30
+QCM de mathématiques, QCM de français et d’arabe avec traduction (de 9 h à 12 h 30);;أسئلة متعددة الاختيارات في الرياضيات، وأسئلة متعددة الاختيارات في الفرنسية والعربية مع الترجمة (من 9:00 إلى 12:30)
+Choisir un seul institut : Meknès, Oujda, Tétouan ou Smara;;اختيار معهد واحد: مكناس أو وجدة أو تطوان أو السمارة
+Liste d'attente : inscription le 25 septembre 2026;;لائحة الانتظار: التسجيل يوم 25 شتنبر 2026
+Bac scientifique exigé pour l'artillerie, le génie, les transmissions, le matériel et les infirmiers militaires;;بكالوريا علمية إلزامية للمدفعية والهندسة العسكرية والإشارة والعتاد والتمريض العسكري
+Le concours se passe dans le centre de la spécialité : Ben Guérir, Meknès, Fès, Benslimane, Tamesna, Kénitra, Bouknadel ou Témara;;تُجرى المباراة في مركز التخصص: ابن جرير أو مكناس أو فاس أو بنسليمان أو تامسنا أو القنيطرة أو بوقنادل أو تمارة
+À la date de la rentrée scolaire;;عند تاريخ الدخول المدرسي
+Au jour du concours;;يوم إجراء المباراة
+Internat. Formation en alternance : à l'institut et en entreprise;;داخلية. تكوين بالتناوب بين المعهد والمقاولة
+Bac professionnel agricole : l’avis du concours ne le cite pas, le ministère l’accepte. À voir avec l’institut;;البكالوريا المهنية الفلاحية: لا يذكرها إعلان المباراة، وتقبلها الوزارة. يجب الاستفسار لدى المعهد
+À 7 h 30, à la faculté des sciences de Meknès;;على الساعة 7:30 بكلية العلوم بمكناس
+À 8 h, à la faculté des sciences de Meknès;;على الساعة 8:00 بكلية العلوم بمكناس
+Notes de l'examen national et de l'examen régional. Pas de présélection pour le bac sciences agronomiques de l’année et le bac professionnel agricole;;نقط الامتحانين الوطني والجهوي. لا يخضع للانتقاء الأولي حاملو بكالوريا العلوم الزراعية لنفس السنة والبكالوريا المهنية الفلاحية
+Notes de l'examen national et de l'examen régional. Pas de présélection pour le bac sciences agronomiques de l’année;;نقط الامتحانين الوطني والجهوي. لا يخضع للانتقاء الأولي حاملو بكالوريا العلوم الزراعية لنفس السنة
+Présélection, puis test de sélection;;انتقاء أولي، ثم اختبار الانتقاء
+Première session. Avant 23 h 59;;الدورة الأولى. قبل الساعة 23:59
+Deuxième session, sans la filière de l’eau. Avant 23 h 59;;الدورة الثانية، دون شعبة الماء. قبل الساعة 23:59
+Première session : trois jours, à 9 h;;الدورة الأولى: ثلاثة أيام، على الساعة 9:00
+Deuxième session, à 8 h 30;;الدورة الثانية، على الساعة 8:30
+Présélection, puis écrit, oral ou les deux;;انتقاء أولي، ثم اختبار كتابي أو شفوي أو هما معا
+Notes du bac qui comptent : mathématiques, physique-chimie, SVT ou sciences de l’ingénieur, français;;نقط البكالوريا المعتمدة: الرياضيات، الفيزياء والكيمياء، علوم الحياة والأرض أو علوم المهندس، الفرنسية
+Note finale : moitié présélection, moitié test. Bac sciences agronomiques ou professionnel agricole : accès direct à l’oral;;النقطة النهائية: نصفها للانتقاء الأولي ونصفها للاختبار. بكالوريا العلوم الزراعية أو البكالوريا المهنية الفلاحية: ولوج مباشر للاختبار الشفوي
+Coefficients, plantes aromatiques : mathématiques 2, physique-chimie 2, SVT 4, français 2;;معاملات الأعشاب العطرية: الرياضيات 2، الفيزياء والكيمياء 2، علوم الحياة والأرض 4، الفرنسية 2
+Coefficients, techniques de laboratoire : mathématiques 2, physique-chimie 3, SVT 3, français 2;;معاملات تقنيات المختبر: الرياضيات 2، الفيزياء والكيمياء 3، علوم الحياة والأرض 3، الفرنسية 2
+Filière de l'eau;;شعبة الماء
+Le bac demandé change selon la filière : scientifique, technique ou économique;;البكالوريا المطلوبة حسب الشعبة: علمية أو تقنية أو اقتصادية
+Internat gratuit : hébergement et repas. Formation en alternance : à l'institut et dans des entreprises agricoles;;داخلية مجانية: الإيواء والإطعام. تكوين بالتناوب بين المعهد والمقاولات الفلاحية
+L'avis donne une seule taille;;يحدد الإعلان قامة واحدة
+Début des épreuves;;بداية الاختبارات
+Échouer à une seule étape élimine;;الرسوب في مرحلة واحدة إقصائي
+Épreuve physique : 30 sauts à la corde, grimper 3 m à la corde, porter 35 kg sur 25 m, équitation et 1 500 m. Écrit de 3 h. Entretien et test psychotechnique;;اختبار بدني: 30 قفزة على الحبل، الصعود 3 أمتار على الحبل، حمل 35 كيلوغراما على مسافة 25 مترا، ركوب الخيل وسباق 1500 متر. اختبار كتابي مدته 3 ساعات. مقابلة واختبار بسيكوتقني
+Entendre un chuchotement à 50 cm et une voix forte à 5 m;;القدرة على سماع الهمس على بعد 50 سنتيمترا وسماع صوت مرتفع على بعد 5 أمتار
+Coefficients de la présélection : mathématiques 3, physique-chimie 2, SVT 3 (sciences de l’ingénieur pour SM-B), français du régional 2;;معاملات الانتقاء الأولي: الرياضيات 3، الفيزياء والكيمياء 2، علوم الحياة والأرض 3 (علوم المهندس بالنسبة للعلوم الرياضية ب)، الفرنسية في الجهوي 2
+Aquaculture et technologies de l'eau;;تربية الأحياء المائية وتكنولوجيات الماء
+Production horticole, conditionnement et espaces verts;;الإنتاج البستاني والتعبئة والمساحات الخضراء
+Production horticole, conditionnement et espaces verts : l’avis accepte aussi un « bac technique », sans dire lequel. À voir avec le complexe;;الإنتاج البستاني والتعبئة والمساحات الخضراء: يقبل الإعلان أيضا « بكالوريا تقنية » دون تحديدها. يجب الاستفسار لدى المركب
+Avant midi;;قبل منتصف النهار
+Écrit et oral, à 8 h 30;;الكتابي والشفوي، على الساعة 8:30
+"Notes qui comptent : français au régional ; mathématiques, physique-chimie, SVT et anglais au national";;النقط المعتمدة: الفرنسية في الجهوي؛ الرياضيات والفيزياء والكيمياء وعلوم الحياة والأرض والإنجليزية في الوطني
+Présélection sur dossier, épreuves sportives, écrit, puis oral;;انتقاء أولي للملفات، اختبارات رياضية، اختبار كتابي، ثم اختبار شفوي

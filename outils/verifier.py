@@ -38,12 +38,12 @@ sources = {l['Identifiant']: l for _, l in lire('sources.csv')}
 formations = {l['Identifiant'] for _, l in lire('formations.csv')}
 AIDES = {'logement-universitaire', 'minhaty'}
 
-DATES = ['ouverture', 'clôture', 'présélection', 'convocation', 'écrit', 'oral début', 'oral fin',
+DATES = ['ouverture', 'clôture', 'présélection', 'convocation', 'concours début', 'concours fin', 'écrit', 'oral début', 'oral fin',
          'résultats', 'confirmation début', 'confirmation fin', 'inscription début', 'inscription fin',
          'amélioration des choix', "liste d'attente fin", 'dossier papier limite']
 # (avant, après) : l'ordre qui doit toujours être respecté
 ORDRE = [('ouverture', 'clôture'), ('clôture', 'présélection'), ('clôture', 'écrit'), ('clôture', 'résultats'),
-         ('présélection', 'écrit'), ('écrit', 'résultats'), ('oral début', 'oral fin'), ('oral fin', 'résultats'),
+         ('présélection', 'écrit'), ('clôture', 'concours début'), ('concours début', 'concours fin'), ('concours début', 'résultats'), ('écrit', 'résultats'), ('oral début', 'oral fin'), ('oral fin', 'résultats'),
          ('confirmation début', 'confirmation fin'), ('inscription début', 'inscription fin'),
          ('inscription début', "liste d'attente fin")]
 STATUTS = {'1': {'Confirmée', 'Année précédente', 'Incertaine', 'Absente'}, '2': {'Incertaine', 'Absente'}, '3': {'Incertaine', 'Absente'}}
@@ -315,7 +315,7 @@ for nom, n in (('prive-reconnu.csv', 'Page du guide'), ('prive-universites-autor
             erreurs.append(f'{nom}, ligne {i} : page du guide manquante')
 
 # Règle du commanditaire (2026-12-26) : seulement l'entrée après le bac, aucun concours ouvert par un DEUG ou un autre diplôme obtenu après le bac
-INTERDIT = re.compile(r'\b(DEUG|DEUP|DEUST)\b|bac ?\+ ?[2-9]|باك ?\+|passerelle|titulaires? d.un(e)? (DUT|BTS|DTS|licence)|(troisième|quatrième) année', re.I)
+INTERDIT = re.compile(r'\b(DEUG|DEUP|DEUST)\b|bac ?\+ ?[2-9]|باك ?\+|passerelle(?!\.chagadir)|titulaires? d.un(e)? (DUT|BTS|DTS|licence)|(troisième|quatrième) année', re.I)
 for nom in ('faits.csv', 'pieces.csv', 'places.csv', 'coefficients.csv', 'formations.csv', 'traductions.csv', 'centres.csv', 'bts-specialites.csv', 'cpge-filieres.csv', 'ispits-specialites.csv', 'ofppt-filieres.csv', 'ofppt-villes.csv', 'licence-education-places.csv'):
     for i, l in lire(nom):
         if any(INTERDIT.search(v) for c, v in l.items() if c != 'Remarque' and not c.startswith('Le guide')):

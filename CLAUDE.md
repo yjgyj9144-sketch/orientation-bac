@@ -46,7 +46,8 @@ Sa règle : une petite erreur peut détruire l'avenir d'un élève.
 - Une donnée ancienne ou incertaine n'est jamais affichée comme sûre et n'écarte jamais une voie en silence. Une donnée douteuse n'est pas complétée par déduction : elle n'est pas affichée ; pour la date limite, le bac et l'âge, l'élève est envoyé vers le site officiel de l'école.
 - Avant toute démarche importante, l'élève est renvoyé vers la source officielle pour confirmer.
 - Tests automatiques : clôture avant ouverture, date impossible, note hors échelle, source ou page manquante.
-- Avant livraison : relecture humaine des données critiques par le commanditaire ou un spécialiste de l'orientation. Ne jamais annoncer un site « sans erreur ».
+- Ne jamais demander au commanditaire de relire tout le contenu (2026-12-29 : « rien vous fais donc si je dois relir tous le contenus »). L'assistant rouvre lui-même les documents, relit chaque date, condition et adresse, et corrige. Il ne laisse au commanditaire qu'une liste de quelques lignes : ce qu'aucun document officiel ne prouve. `RELECTURE.xlsx` reste un outil facultatif.
+- Dire honnêtement que cette relecture est faite par l'assistant. Ne jamais annoncer un site « sans erreur ».
 
 ## Méthode créative (étape 2)
 1. Décrire en 5 lignes le site évident : interdit. 2. Une phrase de tension, propre au Maroc et au PDF. 3. Au moins 15 idées, dont la moitié hors web et école. 4. Trois idées incompatibles. 5. Un essai fonctionnel de chacune, vraies données. 6. Garder celle qui passe : substitution, mémoire (10 s), retrait, usage répété. 7. La tenir partout : erreurs, attentes, écrans vides, partage, impression.

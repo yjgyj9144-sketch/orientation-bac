@@ -5,7 +5,7 @@ Rien n'est en ligne aujourd'hui. Cette liste dit ce qui doit être vrai avant, p
 ## 1. Ce qui doit être vrai avant
 | | À vérifier | Qui | Comment |
 |---|---|---|---|
-| ☐ | **Dates, conditions et adresses relues par une personne** | Vous, ou un conseiller en orientation | `RELECTURE.xlsx`, feuilles 1, 2 et 3. Aucun « non » ni « doute » restant |
+| ☑ | **Dates, conditions et adresses relues sur les documents** | L'assistant, le 29 décembre 2026 | Journal du 2026-12-29. Une relecture par une personne reste un plus : `RELECTURE.xlsx`, facultatif |
 | ☐ | **Arabe relu** | Une personne qui enseigne en arabe | Feuille 5 |
 | ☐ | **Cinq élèves ont essayé** | Un professeur | `ESSAI-ELEVES.md`. Les cinq savent que les dates de l'année passée ne sont pas les prochaines |
 | ☐ | **Recherche récente** | La personne qui met à jour | `MISE-A-JOUR.md`. En décembre : avis de l'IFPS et de l'ITSGC |

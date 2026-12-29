@@ -180,8 +180,8 @@ def donnees():
     for d in [*D.values(), *aide.values()]: seulement_sur(d)
     zp, zz, ce = centres(D, tr, trad, tous, pro)
     for i, d in D.items():
-        # diplôme : sûr seulement quand la durée des études l'est aussi ; spécialités : seulement avec un document officiel
-        if 'durée' not in d['f']: d.pop('di', None)
+        # diplôme : sûr quand la durée des études l'est aussi, ou quand un avis l'écrit (champ « diplôme ») ; spécialités : seulement avec un document officiel
+        if not {'durée', 'diplôme'} & set(d['f']): d.pop('di', None)
         if d.get('ss') and not all(OFFICIEL.match(natures[s]) for s in d['ss'][0]): del d['ss']
         if not d.get('ss'): d.pop('sp', None)
     lic = {}

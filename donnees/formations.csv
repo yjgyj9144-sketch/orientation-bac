@@ -15,7 +15,7 @@ isss;Santé;ISSS;Institut supérieur des sciences de la santé;المعهد ال
 ena;Architecture et aménagement;ENA;Écoles nationales d'architecture;المدرسة الوطنية للهندسة المعمارية;Bac;Rabat, Marrakech, Tétouan, Fès, Agadir, Oujda;20;;
 inau;Architecture et aménagement;INAU;Institut national d'aménagement et d'urbanisme;المعهد الوطني للتهيئة والتعمير;Bac;Rabat;21;Rabat;
 iftsau;Architecture et aménagement;IFTSAU;Institut de formation des techniciens spécialisés en architecture et en urbanisme;معهد تكوين التقنيين المتخصصين في التعمير والهندسة المعمارية;Bac;voir centres.csv;22;;
-itsgc;Architecture et aménagement;ITSGC;Institut des techniciens spécialisés en génie civil, travaux des collectivités territoriales;معاهد تكوين التقنيين المتخصصين في الهندسة المدنية تخصص أشغال الجماعات الترابية;Bac;"17 instituts ; liste incomplète";23;Oujda, Casablanca, Marrakech, Fès, Salé, Meknès, Settat, Béni Mellal, Al Hoceima, Imouzzer Kandar;Incomplète
+itsgc;Architecture et aménagement;ITSGC;Instituts de formation des techniciens spécialisés du ministère de l'Intérieur;معاهد تكوين التقنيين المتخصصين التابعة لوزارة الداخلية;Bac;"17 instituts ; liste incomplète";23;Oujda, Casablanca, Marrakech, Fès, Salé, Meknès, Settat, Béni Mellal, Al Hoceima, Imouzzer Kandar;Incomplète
 istp;Architecture et aménagement;ISTP;Institut de formation des techniciens spécialisés en travaux publics;معهد تكوين التقنيين المتخصصين في الأشغال العمومية;Bac;voir centres.csv;;;
 arm;Armée et sécurité;ARM;Académie royale militaire;الأكاديمية الملكية العسكرية;Bac;Meknès;25;Meknès;
 ern;Armée et sécurité;ERN;École royale navale;المدرسة الملكية البحرية;Bac;Casablanca;26;Casablanca;
