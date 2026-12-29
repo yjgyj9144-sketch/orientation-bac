@@ -100,7 +100,10 @@ wb = Workbook(); m = wb.active; m.title = "Mode d'emploi"; faites = []
 pages = lambda f: int(re.match(r'\d+', f['Page de la source'] or '0').group()) if re.match(r'\d+', f['Page de la source'] or '') else 0
 rang = {s: n for n, s in enumerate(sources)}
 cle = lambda f: (rang.get(f['Source'], 999), pages(f), f['ligne'])
-officiels = sorted((f for f in faits if f['Preuve'] == '1' and f['Valeur'] and f['Champ'] != 'adresse de candidature'), key=cle)
+# le site n'affiche pas une donnée pas sûre, ni la valeur plus ancienne qu'elle remplace
+douteux = lambda f: f['Statut'] in ('Incertaine', 'Absente')
+cache = lambda f: douteux(f) or f['Champ'] not in ('règle', 'séries') and any(douteux(g) and (g['Formation'], g['Champ']) == (f['Formation'], f['Champ']) and g['Année'] >= f['Année'] for g in faits)
+officiels = sorted((f for f in faits if f['Preuve'] == '1' and not cache(f) and f['Valeur'] and f['Champ'] != 'adresse de candidature'), key=cle)
 COL = [('Document à ouvrir', 48), ('Page du PDF', 9), ('Formation', 20), ('Information', 20), ('Ce que le site affiche', 30), ('Précision affichée', 34), ('Ligne de faits.csv', 10), ('Juste ? oui, non ou doute', 12), ('Si non : ce que dit le document', 34)]
 ligne = lambda f: [(copie(f['Source']), titre(f['Source'])), f['Page de la source'], nom(f['Formation']), f['Champ'], valeur(f), f['Précision'], f['ligne']]
 
@@ -110,7 +113,7 @@ ad = [f for f in faits if f['Champ'] == 'adresse de candidature' and f['Valeur']
 url = lambda v: ('https' if v.split('/')[0] in https else 'http') + '://' + v
 faites.append(feuille(wb, '3 Adresses', "Priorité 1. Toucher chaque adresse. Est-ce bien le site officiel où l'élève dépose sa candidature ?",
     [('Adresse', 34), ('Formation', 34), ('Statut dans le site', 22), ('Source', 40), ('Page', 8), ('Ligne de faits.csv', 10), ("S'ouvre et c'est le bon site ? oui, non ou doute", 16), ('Si non : bonne adresse', 34)],
-    [[(url(f['Valeur']) if '@' not in f['Valeur'] and ' ' not in f['Valeur'] else '', f['Valeur']), nom(f['Formation']), 'lien' if f['Statut'] != 'Incertaine' else 'texte, « non confirmé »', titre(f['Source']), f['Page de la source'], f['ligne']] for f in ad], None, 1))
+    [[(url(f['Valeur']) if '@' not in f['Valeur'] and ' ' not in f['Valeur'] else '', f['Valeur']), nom(f['Formation']), 'pas affichée' if cache(f) else 'lien', titre(f['Source']), f['Page de la source'], f['ligne']] for f in ad], None, 1))
 pi = numerotees('pieces.csv')
 faites.append(feuille(wb, '4 Pièces', "Priorité 2. Une pièce oubliée peut faire rejeter un dossier. Vérifier aussi qu'aucune pièce du document ne manque ici.",
     [('Document à ouvrir', 48), ('Page du PDF', 9), ('Formation', 20), ('Quand', 22), ('Pièce', 44), ('En arabe', 40), ('Ligne de pieces.csv', 10), ('Juste ? oui, non ou doute', 12), ('Si non : ce que dit le document', 34)],
@@ -121,9 +124,9 @@ for ou, l in (('Site', textes()), ('Données', [(t['Affichage français si diff�
         if (f, a) not in vus: vus.add((f, a)); ar.append([ou, f, a])
 faites.append(feuille(wb, '5 Arabe', "Priorité 2. Pour une personne qui enseigne en arabe : sens exact, langue simple, mots en usage au Maroc. {0}, {1} : mots ajoutés par le site.",
     [('Où', 10), ('Français', 62), ('Arabe affiché', 62), ('Bon ? oui, non ou doute', 12), ('Phrase arabe à mettre', 50)], ar, None, None, arabe=(3, 5)))
-nc = sorted((f for f in faits if f['Preuve'] != '1' and f['Champ'] != 'adresse de candidature' and (f['Valeur'] or f['Précision'])), key=lambda f: f['ligne'])
-faites.append(feuille(wb, '6 Non confirmé', "Priorité 3. Le site affiche déjà ces informations comme « non confirmé ». Un document officiel permettrait de les confirmer ou de les corriger.",
-    [('Lu dans', 48), ('Page', 9), ('Formation', 20), ('Information', 20), ('Ce que le site affiche', 30), ('Précision affichée', 34), ('Ligne de faits.csv', 10), ('Confirmé ? oui, non ou doute', 12), ('Document officiel trouvé : titre et page', 34)], [ligne(f) for f in nc], None, 1))
+nc = sorted((f for f in faits if cache(f) and f['Champ'] != 'adresse de candidature' and (f['Valeur'] or f['Précision'])), key=lambda f: f['ligne'])
+faites.append(feuille(wb, '6 Pas affiché', "Priorité 3. Le site n'affiche pas ces informations, car aucun document officiel récent ne les prouve. Avec un document officiel, elles pourront être affichées.",
+    [('Lu dans', 48), ('Page', 9), ('Formation', 20), ('Information', 20), ('Valeur notée dans les données', 30), ('Précision', 34), ('Ligne de faits.csv', 10), ('Confirmé ? oui, non ou doute', 12), ('Document officiel trouvé : titre et page', 34)], [ligne(f) for f in nc], None, 1))
 
 m.sheet_view.showGridLines = False
 for c, l in zip('ABCDEFG', (30, 14, 14, 14, 14, 14, 40)): m.column_dimensions[c].width = l

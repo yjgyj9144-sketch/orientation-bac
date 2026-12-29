@@ -18,12 +18,12 @@ jobs:
         with: { python-version: '3.12' }
       - uses: actions/setup-node@v4
         with: { node-version: '22' }
-      - run: pip install fonttools brotli openpyxl
+      - run: pip install openpyxl
       - run: npm install --no-save --no-package-lock playwright@1.63.0 && npx playwright install --with-deps chromium
       - name: Contrôler, construire, essayer
         run: python outils/mettre-a-jour.py
       - uses: actions/upload-artifact@v4
-        with: { name: site, path: site/index.html, retention-days: 30 }
+        with: { name: site, path: site/reperes-post-bac.html, retention-days: 30 }
       - name: Classeur de relecture humaine
         run: python outils/relecture.py
       - uses: actions/upload-artifact@v4
@@ -44,5 +44,5 @@ jobs:
         with: { name: site, path: site }
       - run: npm install --no-save --no-package-lock playwright@1.63.0 && npx playwright install --with-deps ${{ matrix.navigateur }}
       - name: Essayer avec ${{ matrix.navigateur }}
-        run: node outils/essayer.js
+        run: node outils/essayer.js site/reperes-post-bac.html
         env: { NAVIGATEUR: '${{ matrix.navigateur }}' }

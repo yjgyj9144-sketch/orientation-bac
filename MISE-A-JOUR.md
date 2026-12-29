@@ -3,9 +3,9 @@
 Pour la personne qui s'occupe des données. Il faut un tableur et un compte GitHub. Compter une demi-heure pour la première note, moins ensuite.
 
 ## La règle à retenir
-- **Une date nouvelle : ajouter une ligne.** L'ancienne reste. Le site montre les deux années.
+- **Une date nouvelle : ajouter une ligne.** L'ancienne reste dans le fichier. Le site montre seulement la plus récente, sans écrire l'année.
 - **Une autre information qui change** (places, conditions, pièces) : **remplacer la ligne**, avec sa nouvelle source, sa page et son année.
-- **Rien sans document.** Une date lue sur un site privé s'inscrit, mais comme « non confirmé ».
+- **Rien sans document.** Une date lue sur un site privé s'inscrit, mais avec le statut « Incertaine » : le site ne l'affiche pas. La ligne disparaît. Pour la date limite, le bac demandé et l'âge, il écrit « À voir sur le site officiel de l'école ».
 - **Seulement l'entrée après le bac.** Aucun concours ouvert avec un DEUG, un DUT, un BTS, une licence ou un autre diplôme obtenu après le bac. Le contrôle refuse ces lignes.
 
 ## Le calendrier de l'année
@@ -33,13 +33,13 @@ Pour la personne qui s'occupe des données. Il faut un tableur et un compte GitH
 | Source | note-2027-encg |
 | Page de la source | 5 |
 | Preuve | 1 : note officielle ; 2 : site privé ou presse ; 3 : guide |
-| Statut | « Confirmée » pour la note de l'année ; « Année précédente » pour une note plus ancienne ; « Incertaine » pour une preuve 2 ou 3, ou dès qu'une personne doute : le site affiche alors « non confirmé » |
+| Statut | « Confirmée » pour la note de l'année ; « Année précédente » pour une note plus ancienne ; « Incertaine » pour une preuve 2 ou 3, ou dès qu'une personne doute : le site n'affiche alors pas l'information, ni la valeur plus ancienne du même champ |
 
 L'exemple montre la forme. Ce n'est pas une vraie date.
 
-**4. Dans `reglages.csv`, écrire la date du jour** à « dernière recherche ». Elle s'affiche en bas de chaque page. La changer aussi quand la recherche n'a rien donné : après 45 jours sans changement, le site prévient l'élève qu'il est peut-être dépassé, et après le 1er octobre de l'année préparée il ne donne plus aucun conseil daté.
+**4. Dans `reglages.csv`, écrire la date du jour** à « dernière recherche ». La changer aussi quand la recherche n'a rien donné : après 45 jours sans changement, une phrase en haut de chaque page demande à l'élève de tout vérifier sur le site officiel.
 
-Une adresse de dépôt lue dans une note officielle devient un lien ; les autres restent du texte « non confirmé ». Si l'adresse nouvelle commence par `https`, l'ajouter à « sites en https » dans `reglages.csv`. Essayer le lien sur un téléphone.
+Si l'adresse nouvelle commence par `https`, l'ajouter à « sites en https » dans `reglages.csv`. Essayer le lien sur un téléphone.
 
 Si la note contient un texte nouveau, écrire aussi sa version arabe dans `traductions.csv`. Sinon la construction s'arrête et donne la phrase qui manque.
 
@@ -48,7 +48,7 @@ Si la note contient un texte nouveau, écrire aussi sa version arabe dans `tradu
 **Sans rien installer, par GitHub**
 1. Ouvrir le fichier dans `donnees/`, cliquer sur le crayon, corriger, enregistrer. Pour un fichier préparé au tableur : bouton « Add file », puis « Upload files ».
 2. Ouvrir l'onglet « Actions ». Le contrôle démarre seul et dure quelques minutes.
-3. Vert : ouvrir la ligne et télécharger `site`, en bas de page. Il contient `index.html`, le site complet. À côté, `relecture` contient le classeur `RELECTURE.xlsx`, refait avec les nouvelles données.
+3. Vert : ouvrir la ligne et télécharger `site`, en bas de page. Il contient `reperes-post-bac.html`, le site complet en un seul fichier. À côté, `relecture` contient le classeur `RELECTURE.xlsx`, refait avec les nouvelles données.
 4. Rouge : ouvrir la ligne et lire la phrase qui commence par `ERREUR` ou `ÉCHEC`. Elle donne le fichier et la ligne à corriger.
 
 Ce contrôle **ne met rien en ligne**. La mise en ligne reste une décision à part.
@@ -68,7 +68,7 @@ Seulement quand la saison est finie et qu'au moins 15 clôtures officielles de l
 - « année des notes » : 2027 ;
 - « année préparée » : 2028.
 
-Ajouter les quatre lignes de 2028 dans `calendrier-bac.csv`. Si elles ne sont pas encore publiées, ne rien inventer : le site écrit lui-même qu'elles manquent. Le titre, le chronogramme, les comptes et le dossier changent seuls. Si les notes de l'année manquent, le contrôle refuse le changement.
+Ajouter les quatre lignes de 2028 dans `calendrier-bac.csv`. Si elles ne sont pas encore publiées, ne rien inventer : le site écrit lui-même qu'elles manquent. Les pages, les dates et les comptes changent seuls. Si les notes de l'année manquent, le contrôle refuse le changement.
 
 ## À quoi sert chaque fichier de `donnees/`
 | Fichier | Contenu |
@@ -91,7 +91,7 @@ Ajouter les quatre lignes de 2028 dans `calendrier-bac.csv`. Si elles ne sont pa
 | `provinces.csv` | Les 12 régions et leurs provinces. Casablanca y compte pour ses 8 directions |
 | `bts-specialites.csv`, `cpge-filieres.csv`, `ispits-specialites.csv` | Séries admises et règles de chaque spécialité |
 | `ofppt-filieres.csv`, `ofppt-villes.csv` | Filières de l'OFPPT et villes où elles existent, d'après www.myway.ac.ma |
-| `prive-*.csv` | Enseignement supérieur privé, d'après le guide |
+| `prive-*.csv` | Enseignement supérieur privé, d'après le guide seulement. Gardé ici, mais pas affiché sur le site : il faut d'abord la liste officielle du ministère |
 | `traductions.csv` | Chaque texte français et sa version arabe |
 | `formations.csv`, `series.csv`, `domaines.csv` | Les listes de base : y toucher rarement |
 

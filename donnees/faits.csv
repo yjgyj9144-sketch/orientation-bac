@@ -329,7 +329,7 @@ fa-officiers;règle;Mention assez bien à la première session;;2026;avis-2026-f
 fa-officiers;sélection;Présélection, visite médicale, tests physiques et psychotechniques, puis oral;La moyenne du bac compte pour la présélection, puis pour le classement;2026;avis-2026-fa-officiers;2;1;Année précédente;;31;Non comparé;Œil, deux fois;;
 sof-terre;séries;TOUTES;Bac scientifique exigé pour l'artillerie, le génie, les transmissions, le matériel et la santé militaire;2024;avis-2024-sof-terre;1;1;Année précédente;Le guide ajoute le transport aux spécialités réservées aux bacs scientifiques;27;À confirmer;Œil et machine;;
 sof-terre;âge minimum;18;;2024;avis-2024-sof-terre;1;1;Année précédente;18;27;Identique;Œil et machine;;
-sof-terre;âge maximum;23;"Au 16 août 2024, dans l'avis de 2024 ; le guide dit à la date du concours";2024;avis-2024-sof-terre;1;1;Année précédente;23;27;Identique;Œil et machine;;
+sof-terre;âge maximum;23;Au 16 août 2024;2024;avis-2024-sof-terre;1;1;Année précédente;23;27;Identique;Œil et machine;;
 sof-terre;année du bac;Année du concours ou deux années précédentes;;2024;avis-2024-sof-terre;1;1;Année précédente;Année du concours ou deux années précédentes;27;Identique;Œil et machine;;
 sof-terre;taille hommes;1,70;;2024;avis-2024-sof-terre;1;1;Année précédente;1,70;27;Identique;Œil et machine;;
 sof-terre;taille femmes;1,60;;2024;avis-2024-sof-terre;1;1;Année précédente;1,60;27;Identique;Œil et machine;;
@@ -338,7 +338,7 @@ sof-terre;adresse de candidature;recrutement.far.ma;;2024;avis-2024-sof-terre;1;
 sof-terre;nombre de choix;3;Trois spécialités, par ordre de priorité;2024;avis-2024-sof-terre;1;1;Année précédente;3;27;Identique;Œil et machine;;
 sof-terre;clôture;2026-05-29;Même date sur deux sites privés;2026;croise-sof-terre;;2;Incertaine;;;Absent du guide;Extraits de recherche web;Second site : https://tawjih.pro/fr/concours-sous-officiers-forces-royales-terre;
 sof-terre;sélection;Présélection, visite médicale, tests physiques et psychotechniques, puis oral;La présélection se fait sur la moyenne du bac;2024;avis-2024-sof-terre;1;1;Année précédente;Présélection, visite médicale, tests physiques et psychologiques, puis oral;27;Identique;Œil, deux fois;"Le guide dit aussi classement final selon la moyenne du bac ; l'avis ne le dit pas";
-sof-air;séries;SM-A, SM-B, SP, SVT, SAGR;« Bac scientifique » : liste exacte non donnée;2026;avis-2026-sof-air;1;1;Année précédente;Pas de série exigée;28;À confirmer;Œil et machine;;
+sof-air;séries;SM-A, SM-B, SP, SVT, SAGR;L'avis écrit « bac scientifique »;2026;avis-2026-sof-air;1;1;Année précédente;Pas de série exigée;28;À confirmer;Œil et machine;;
 sof-air;âge minimum;18;;2026;avis-2026-sof-air;1;1;Année précédente;18;28;Identique;Œil et machine;;
 sof-air;âge maximum;23;Au 16 août 2026;2026;avis-2026-sof-air;1;1;Année précédente;23;28;Identique;Œil et machine;;
 sof-air;année du bac;Année du concours ou deux années précédentes;;2026;avis-2026-sof-air;1;1;Année précédente;Année du concours ou deux années précédentes;28;Identique;Œil et machine;;
@@ -347,7 +347,7 @@ sof-air;taille femmes;1,60;;2026;avis-2026-sof-air;1;1;Année précédente;1,60;
 sof-air;clôture;2026-05-29;;2026;avis-2026-sof-air;1;1;Année précédente;;28;Absent du guide;Œil et machine;;
 sof-air;adresse de candidature;recrutement.far.ma;;2026;avis-2026-sof-air;1;1;Année précédente;recrutement.far.ma;28;Identique;Œil et machine;;
 sof-air;sélection;Présélection, visite médicale, tests physiques et psychotechniques, puis oral;La présélection se fait sur la moyenne du bac;2026;avis-2026-sof-air;1;1;Année précédente;;28;Non comparé;Œil, deux fois;"Le guide dit aussi classement final selon la moyenne du bac ; l'avis ne le dit pas";
-sof-marine;séries;SM-A, SM-B, SP, SVT, SAGR;« Bac scientifique » : liste exacte non donnée;2026;avis-2026-sof-marine;1;1;Année précédente;SM-A, SM-B, SP, SVT, SAGR;29;Identique;Œil et machine;;
+sof-marine;séries;SM-A, SM-B, SP, SVT, SAGR;L'avis écrit « bac scientifique »;2026;avis-2026-sof-marine;1;1;Année précédente;SM-A, SM-B, SP, SVT, SAGR;29;Identique;Œil et machine;;
 sof-marine;âge minimum;18;;2026;avis-2026-sof-marine;1;1;Année précédente;18;29;Identique;Œil et machine;;
 sof-marine;âge maximum;23;Au 16 août 2026;2026;avis-2026-sof-marine;1;1;Année précédente;23;29;Identique;Œil et machine;;
 sof-marine;année du bac;Année du concours ou deux années précédentes;;2026;avis-2026-sof-marine;1;1;Année précédente;Année du concours ou deux années précédentes;29;Identique;Œil et machine;;
@@ -599,7 +599,7 @@ ifmeree-ts;oral début;2026-09-02;;2026;avis-2026-ifmeree-ts;1;1;Année précéd
 ifmeree-ts;oral fin;2026-09-11;;2026;avis-2026-ifmeree-ts;1;1;Année précédente;;70;Absent du guide;Œil et machine;;
 ifmeree-ts;résultats;2026-09-12;;2026;avis-2026-ifmeree-ts;1;1;Année précédente;;70;Absent du guide;Œil et machine;;
 ifmeree-ts;adresse de candidature;inscription.ifmeree.ac.ma;;2026;avis-2026-ifmeree-ts;1;1;Année précédente;inscription.ifmeree.ac.ma;70;Identique;Œil et machine;Le guide donne aussi www.ifmeree.ma, qui est faux;
-ifmeree-ts;séries;SM-A, SM-B, SP, SVT, SAGR, STE, STM, PRO;Bac professionnel : « professionnel industriel » seulement, liste non donnée;2026;avis-2026-ifmeree-ts;1;1;Année précédente;SM-A, SM-B, SP, SVT, SAGR, STE, STM, PRO;70;Identique;Œil, deux fois;;
+ifmeree-ts;séries;SM-A, SM-B, SP, SVT, SAGR, STE, STM, PRO-AERO, PRO-FABM, PRO-MAIN, PRO-ELEC, PRO-MIR, PRO-SEN, PRO-AUTO, PRO-STRM, PRO-DESB, PRO-CHAN, PRO-ENR, PRO-FROID, PRO-MODE;Bac professionnel : « professionnel industriel » seulement;2026;avis-2026-ifmeree-ts;1;1;Année précédente;SM-A, SM-B, SP, SVT, SAGR, STE, STM, PRO;70;Identique;Œil, deux fois;« Professionnel industriel » : séries des services et de l’agriculture non comptées;
 ifmeree-ts;durée;2 ans;;2026;avis-2026-ifmeree-ts;1;1;Année précédente;;70;Absent du guide;Œil, deux fois;Ajouté à l'étape 4;
 ifmeree-ts;sélection;Présélection sur dossier, puis entretien oral;Admission : points de l'examen national et note de l'entretien;2026;avis-2026-ifmeree-ts;1;1;Année précédente;;70;Absent du guide;Œil, deux fois;Ajouté à l'étape 4;
 ifmeree-ts;inscription début;2026-09-14;;2026;avis-2026-ifmeree-ts;1;1;Année précédente;;70;Absent du guide;Œil, deux fois;Ajouté à l'étape 4;
@@ -608,7 +608,7 @@ ifmeree-ts;liste d'attente fin;2026-09-25;Liste d'attente publiée le 19 septemb
 iftl;séries;SM-A, SM-B, SP, SVT, SAGR, STE, STM, PRO;Technicien spécialisé. « Bac scientifique, technique ou professionnel »;2024;avis-2024-iftl;2;1;Année précédente;Toutes les séries;76;Erreur du guide;Œil et machine;;
 iftl;frais de dossier;150;DH;2024;avis-2024-iftl;2;1;Année précédente;;76;Absent du guide;Œil et machine;;
 iftl;âge maximum;30;Au début de la formation;2024;avis-2024-iftl;2;1;Année précédente;30;76;Identique;Œil et machine;;
-iftl;clôture;2024-07-02;Avis de 2024 : pas d'avis plus récent trouvé;2024;avis-2024-iftl;2;1;Année précédente;;76;Absent du guide;Œil et machine;;
+iftl;clôture;2024-07-02;;2024;avis-2024-iftl;2;1;Année précédente;;76;Absent du guide;Œil et machine;Pas d'avis plus récent trouvé;
 iftl;écrit;2024-07-10;Avis de 2024;2024;avis-2024-iftl;2;1;Année précédente;;76;Absent du guide;Œil, deux fois;;
 iftl;adresse de candidature;www.iftl.ma/candidature;;2026;guide-2026;76;3;Incertaine;www.iftl.ma/candidature;76;Guide seul;Œil et machine;;
 iftl;sélection;Présélection sur dossier, écrit, puis oral;;2024;avis-2024-iftl;2;1;Année précédente;Présélection, examen, puis entretien;76;Identique;Œil, deux fois;;
@@ -715,9 +715,9 @@ irfcjs;places;50;Entraînement sportif;2024;avis-2024-irfcjs;1;1;Année précéd
 irfcjs;note éliminatoire;7;Moins de 7/20;2024;avis-2024-irfcjs;1;1;Année précédente;7;88;Identique;Œil et machine;;
 irfcjs;clôture;2024-08-30;Avant 15 h. Avis de 2024;2024;avis-2024-irfcjs;1;1;Année précédente;;88;Absent du guide;Œil et machine;;
 irfcjs;adresse de candidature;www.irfc.ma;Avis de 2024;2024;avis-2024-irfcjs;1;1;Année précédente;irfc.men.gov.ma pour candidater, www.irfc.ma pour les résultats;88;À confirmer;Œil et machine;;
-irfcjs;séries;SM-A, SM-B, SP, SVT, SAGR;Entraînement sportif. « Bac scientifique » : liste exacte non donnée. Toutes les séries pour les sportifs de haut niveau;2024;avis-2024-irfcjs;1;1;Année précédente;SM-A, SM-B, SP, SVT, SAGR;88;Identique;Œil et machine;;
+irfcjs;séries;SM-A, SM-B, SP, SVT, SAGR;Entraînement sportif. L'avis écrit « bac scientifique ». Toutes les séries pour les sportifs de haut niveau;2024;avis-2024-irfcjs;1;1;Année précédente;SM-A, SM-B, SP, SVT, SAGR;88;Identique;Œil et machine;;
 irfcjs;séries;TOUTES;Protection de l'enfance et éducation de la petite enfance;2026;guide-2026;88;3;Incertaine;TOUTES;88;Guide seul;Œil et machine;;
-irfcjs;règle;Dossier papier à déposer à Salé : un dossier envoyé par la poste est rejeté;Avis de 2024. Le guide, plus récent, dit le contraire : à vérifier auprès de l'institut;2024;avis-2024-irfcjs;1;1;Année précédente;Candidature en ligne seulement;88;À confirmer;Œil et machine;;Candidature
+irfcjs;règle;Dossier papier à déposer à Salé : un dossier envoyé par la poste est rejeté;Avis de 2024. Le guide, plus récent, dit le contraire : à vérifier auprès de l'institut;2024;avis-2024-irfcjs;1;1;Incertaine;Candidature en ligne seulement;88;À confirmer;Œil et machine;;Candidature
 irfcjs;sélection;Présélection sur dossier, écrit, puis oral;Pour l'entraînement sportif, épreuves sportives avant l'écrit;2026;guide-2026;88;3;Incertaine;Présélection sur dossier, écrit, puis oral;88;Guide seul;Œil, deux fois;;
 iss-settat;séries;SM-A, SAGR, SVT, SP;Entraînement sportif;2026;avis-2026-iss-settat-es;2;1;Année précédente;;;Non comparé;Œil et machine;;
 iss-settat;séries;PRO-LOG, PRO-COM, PRO-COMPTA, SGC, ECO, SP, SM-A, SVT;Management du sport;2026;avis-2026-iss-settat-ms;2;1;Année précédente;Sciences économiques non citées;89;À confirmer;Œil et machine;;

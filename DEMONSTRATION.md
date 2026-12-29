@@ -1,32 +1,21 @@
-# Démonstration de 3 minutes
+# Montrer le site en 3 minutes
 
-Deux façons de faire :
-- **montrer la vidéo** `demonstration.mp4` : 3 minutes, sans son, légendes en français et en arabe ;
-- **faire les gestes soi-même** sur `index.html`, en disant le texte ci-dessous. La vidéo suit le même ordre.
-
-La vidéo est faite de captures du vrai site. Rien n'est retouché. L'élève est inventée pour l'exemple : aucune personne réelle.
+Ouvrir `reperes-post-bac.html` sur un téléphone ou un ordinateur, puis suivre ces gestes. L'ancienne vidéo montrait l'ancien site : ne plus l'utiliser.
 
 | Temps | Geste | À dire |
 |---|---|---|
-| 0:00 | Ouvrir le site, descendre un peu | Une candidature peut fermer avant la fin du bac. En 2026, dans les documents officiels lus, 18 candidatures sur 40 fermaient avant les résultats du rattrapage. Attendre ses résultats pouvait donc fermer des portes. |
-| 0:18 | Série : SVT. Province : Nador. Domaine : Santé | Voici une élève de SVT à Nador, attirée par la santé. Elle fait trois choix. Aucun compte, aucun nom demandé. Ses réponses restent sur son téléphone. |
-| 0:42 | Descendre jusqu'au chronogramme | Elle voit six formations. Chaque barre est une période de dépôt. Les traits numérotés sont les dates du bac. |
-| 1:00 | Ouvrir « Facultés de médecine », puis descendre | Chaque date porte le numéro du document et la page. On peut vérifier. Plus bas, le site prévient : l'ISPITS fermait le 13 juillet, avant la réponse de médecine, le 21. Il fallait déposer sans attendre. |
-| 1:28 | Ajouter au dossier, ajouter ISPITS, ouvrir le dossier | Son dossier donne une seule prochaine action, avec une période. La date de 2027 n'est pas connue : le site l'écrit. Il dit « vérifier », jamais « dernier jour ». |
-| 1:54 | Cocher deux pièces | Elle coche les pièces qu'elle a déjà. Elle peut imprimer la liste ou l'envoyer à sa famille. |
-| 2:12 | Toucher « العربية », puis revenir | Tout existe en arabe, avec les mêmes dates et les mêmes sources. |
-| 2:28 | Série : Lettres. Chercher « médecine » | Un élève de Lettres cherche médecine. Le site ne renvoie pas une page vide : il donne la raison, puis ce qui lui est ouvert dans la santé. |
-| 2:46 | Ouvrir « Sources » | Enfin, le site écrit ses limites. Il n'est pas officiel. La note du ministère ou de l'école reste la seule qui décide. |
+| 0:00 | Ouvrir le site | Tout ce qu'un bachelier peut faire après le bac, dans tout le Maroc. Aucun compte, aucun nom demandé. Le site n'est pas officiel, et c'est écrit en haut. |
+| 0:20 | Montrer la bande avec la cloche | Certaines inscriptions ferment avant les résultats du bac. Attendre ses résultats peut donc coûter une année. |
+| 0:40 | Toucher un domaine, puis une école | D'abord le domaine, puis l'école. La page suit toujours le même ordre : le bac, l'inscription, la sélection, les études, le diplôme et le métier. |
+| 1:15 | Toucher « Voir toutes les dates et les papiers » | Les dates et les papiers s'ouvrent dans une fenêtre. Ce sont les dates de la dernière session ; celles de la prochaine ne sont pas encore connues, et le site l'écrit. |
+| 1:40 | Toucher « Toutes les écoles », écrire le nom d'une ville | Toutes les écoles sont dans une seule liste. On cherche par école, par ville ou par métier. |
+| 2:00 | Ouvrir « Villes », tourner la carte avec le doigt, toucher une épingle | Chaque épingle ouvre les écoles de la ville. |
+| 2:25 | Toucher « العربية » | Tout existe en arabe, avec les mêmes informations. |
+| 2:45 | Ouvrir « Sources » dans une école | Chaque information vient d'un document. Une information pas sûre ne s'affiche pas. Pour la date limite, le bac demandé et l'âge, le site envoie l'élève vers le site officiel de l'école. L'annonce de l'école reste la seule qui décide. |
 
 ## Si on vous pose une question
-- **« Ces dates sont-elles celles de 2027 ? »** Non. Ce sont celles de 2026. Elles aident à prévoir la période.
+- **« Ces dates sont-elles celles de l'année prochaine ? »** Non. Ce sont celles de la dernière session. Elles aident à prévoir la période.
 - **« Est-ce un site du ministère ? »** Non, et c'est écrit en haut de chaque page.
-- **« Les données sont-elles sûres ? »** Chaque date officielle a été contrôlée trois fois par une intelligence artificielle. La relecture par une personne reste à faire : voir `RELECTURE.xlsx`.
-- **« Que faites-vous des données des élèves ? »** Rien n'est envoyé. Tout reste sur l'appareil, et un bouton efface tout.
+- **« Les données sont-elles sûres ? »** Elles ont été contrôlées par une intelligence artificielle. La relecture par une personne reste à faire : voir `RELECTURE.xlsx`.
+- **« Que faites-vous des données des élèves ? »** Rien n'est envoyé. La liste et la série choisies restent sur l'appareil.
 - **« Qui le mettra à jour ? »** Une personne avec un tableur. Il n'y a pas à programmer : voir `MISE-A-JOUR.md`.
-
-Refaire la vidéo après un changement de données, sur un ordinateur équipé :
-
-```bash
-node outils/demonstration.js
-```

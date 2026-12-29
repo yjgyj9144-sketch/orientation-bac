@@ -3,7 +3,7 @@
 Les dix élèves de l'étape 4 ont été joués par l'auteur du site. Cela trouve des défauts, mais ne prouve pas qu'un élève perdu s'y retrouve. Cinq vrais élèves suffisent pour voir l'essentiel.
 
 **Durée** : 20 minutes par élève, un seul élève à la fois.
-**Matériel** : son propre téléphone, le fichier `index.html` envoyé par message, une feuille par élève.
+**Matériel** : son propre téléphone, le fichier `reperes-post-bac.html` envoyé par message, une feuille par élève.
 
 ## Qui choisir
 1. Une élève ou un élève de sciences qui hésite.
@@ -44,7 +44,7 @@ En plus, si possible : un parent arabophone.
 Trois questions à la fin :
 - As-tu appris quelque chose que tu ignorais ? Quoi ?
 - Ces dates sont-elles sûres pour l'année prochaine ? *(La bonne réponse est non.)*
-- Que veut dire « non confirmé » ?
+- Que fais-tu quand tu lis « À voir sur le site officiel de l'école » ?
 
 ## Quand dire que c'est réussi
 - Au moins 4 élèves sur 5 donnent une prochaine action précise, avec une période.
@@ -54,4 +54,4 @@ Trois questions à la fin :
 Un défaut vu chez deux élèves est un défaut du site, pas des élèves.
 
 ## Relire l'arabe
-Demander à une personne qui enseigne en arabe de lire cinq écrans : l'accueil, une fiche, la comparaison, le dossier, « المصادر ». Noter chaque phrase lourde, fausse ou peu marocaine, avec la phrase à mettre à la place.
+Demander à une personne qui enseigne en arabe de lire cinq écrans : l'accueil, la page d'une école, sa fenêtre des dates, « لائحتي » et « المصادر ». Noter chaque phrase lourde, fausse ou peu marocaine, avec la phrase à mettre à la place.

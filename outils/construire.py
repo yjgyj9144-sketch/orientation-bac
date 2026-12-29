@@ -13,9 +13,27 @@ MOMENTS = ['Pour se porter candidat', "Le jour de l'épreuve", "Pour s'inscrire,
 # de quelle province dépend l'élève : celle du bac, celle où il habite, ou la zone du centre
 REGLES = {'cpge': 'rZon', 'bts': 'rZon', 'ifps': 'rRes'}
 
+OFFICIEL = re.compile(r'Note|Avis|Annexe|Calendrier|Communiqué|Rapport officiel|Plateforme officielle|Pages des sites des écoles')
+
+
 def certain(ligne):
-    """'I' : le site écrit « non confirmé » à côté. 'A' : vient d'un document officiel, quelle que soit son année."""
-    return 'I' if ligne['Statut'] == 'Incertaine' else 'A'
+    """Vient d'un document officiel, quelle que soit son année."""
+    return ligne['Statut'] not in ('Incertaine', 'Absente')
+
+
+def seulement_sur(d):
+    """Règle du site : ce qui n'est pas sûr ou pas trouvé n'est jamais envoyé à la page.
+    Un champ dont la donnée la plus récente n'est pas sûre disparaît en entier : une date plus ancienne serait trompeuse.
+    La page écrit elle-même « À voir sur le site officiel de l'école » pour la date limite, le bac demandé et l'âge."""
+    for c, l in list(d['f'].items()):
+        if c == 'règle': l = [e for e in l if e[5]]
+        elif c == 'séries':
+            if any(e[5] for e in l) and any(not e[5] for e in l): d['sv'] = 1  # d'autres spécialités restent à voir
+            l = [e for e in l if e[5]]
+        else:
+            der = max(e[2] for e in l); l = l if all(e[5] and e[0] for e in l if e[2] == der) else []
+        if l: d['f'][c] = [e[:5] + e[6:] for e in l if e[0]]
+        else: del d['f'][c]
 
 
 def centres(D, tr, trad, tous, pro):
@@ -83,6 +101,8 @@ def ofppt(D, tr, regions):
     return {'f': fi, 'v': villes}
 
 
+# Les trois fichiers prive-*.csv viennent seulement du guide : rien ne prouve qu'une école y est encore reconnue.
+# Ils sont gardés et contrôlés, mais pas envoyés au site.
 def donnees():
     an, proch, recherche = reglages()
     faits, series = lire('faits.csv'), {s['Code']: s for s in lire('series.csv')}
@@ -101,7 +121,7 @@ def donnees():
         D[f['Identifiant']] = {'n': [f['Nom français'], f['Nom arabe']], 'sigle': f['Sigle'], 'niveau': f['Niveau exigé'],
                                'dom': familles.index(dom[f['Domaine']]), 'series': None, 'f': {},
                                'v': [[v, 0] for v in f['Villes sur la carte'].split(', ') if v]}
-        if f['Liste des villes'] == 'Incomplète': D[f['Identifiant']]['li'] = 1
+        if f['Liste des villes'] == 'Incomplète': D[f['Identifiant']]['v'] = []  # une liste incomplète tromperait l'élève
     for p in lire('presentations.csv'):
         d = D[p['Formation']]
         d['pr'] = [p['Présentation'], p['التعريف']]
@@ -113,7 +133,6 @@ def donnees():
             d['sp'] = [list(x) for x in zip(fr, ar)]
         if p['Source des spécialités']: d['ss'] = [p['Source des spécialités'].split(', '), p['Page des spécialités'].strip('-')]
         if p['Adresse']: d['ad'] = [p['Adresse'], p['العنوان']]
-        if p['Durée']: d['du'] = [p['Durée'], p['المدة']]
         d['pg'] = p['Page du guide']
     for e in lire('est-filieres.csv'):
         d = D['est']; d.setdefault('es', {}).setdefault(tr(e['Ville']), []).append([tr(e['Filière']), int(e['Places'])])
@@ -124,9 +143,8 @@ def donnees():
     for a in lire('facultes.csv'):
         d = D[a['Formation']]; d['v'].append([a['Ville'], 0]); d.setdefault('web', {})[a['Ville']] = sites[a['Université']]
         d.setdefault('un', {})[a['Ville']] = [tr(a['Université']), a['Nom exact si différent'], a['الاسم بالعربية']]
-    for e in lire('ingenieurs-filieres.csv'):
-        D[e['Formation']].setdefault('es', {}).setdefault(tr(e['Ville']), []).append([tr(e['Filière'])])
-        if e['Liste'] != 'Complète' and e['Ville'] not in D[e['Formation']].setdefault('inc', []): D[e['Formation']]['inc'].append(e['Ville'])
+    for e in lire('ingenieurs-filieres.csv'):  # seulement les listes entières, lues sur la page de l'école
+        if e['Liste'] == 'Complète' and e['Lecture'] == 'Page ouverte': D[e['Formation']].setdefault('es', {}).setdefault(tr(e['Ville']), []).append([tr(e['Filière'])])
     for s in lire('seuils.csv'):
         l = D[s['Formation']].setdefault('se', [])
         if not l or l[-1][0] != [s['Pour'], s['الفئة']]: l.append([[s['Pour'], s['الفئة']], []])
@@ -138,7 +156,7 @@ def donnees():
         if not d: continue
         d['f'].setdefault(c, []).append([tr(r['Valeur']) if c in TEXTES else r['Valeur'], '' if c == 'durée' else tr(r['Précision']),
                                          r['Année'], r['Source'], r['Page de la source'], certain(r)] + ([r['Rubrique']] if c == 'règle' else []))
-        if c == 'séries' and r['Valeur'] and i in D:
+        if c == 'séries' and r['Valeur'] and i in D and certain(r):
             l = []
             for s in r['Valeur'].split(', '): l += tous if s == 'TOUTES' else pro if s == 'PRO' else [s]
             d['series'] = sorted(set((d['series'] or []) + l), key=tous.index)
@@ -158,16 +176,19 @@ def donnees():
         g = D[c['Formation']].setdefault('co', {}).setdefault(tr(c['Groupe de filières']), [{}, c['Source'], []])
         g[0].setdefault(c['Coefficient'], []).append(c['Série du bac'])
         if c['Page de la source'] not in g[2]: g[2].append(c['Page de la source'])
+    natures = {s['Identifiant']: s['Nature'] for s in lire('sources.csv')}
+    for d in [*D.values(), *aide.values()]: seulement_sur(d)
     zp, zz, ce = centres(D, tr, trad, tous, pro)
+    for i, d in D.items():
+        # diplôme : sûr seulement quand la durée des études l'est aussi ; spécialités : seulement avec un document officiel
+        if 'durée' not in d['f']: d.pop('di', None)
+        if d.get('ss') and not all(OFFICIEL.match(natures[s]) for s in d['ss'][0]): del d['ss']
+        if not d.get('ss'): d.pop('sp', None)
     lic = {}
     for l in lire('licence-education-places.csv'):
         if n := l['Places']: lic.setdefault(tr(l['Filière']), []).append([tr(l['Ville']), int(n), tr(l["Type d'établissement"])])
     of = ofppt(D, tr, [z[0] for z in zp])
-    vl = lambda v: tr({'BERRECHID': 'Berrechid', 'Beni-Mellal': 'Béni Mellal', 'Mohammadia': 'Mohammedia', 'Salé El Jadida': 'Sala El Jadida', 'Salé (Commune Bouknadel)': 'Bouknadel'}.get(v, v))
-    prive = {'R': [[p['Établissement'], vl(p['Ville']), p['Fin de la reconnaissance'], p['Page du guide']] for p in lire('prive-reconnu.csv')],
-             'U': [[p['Établissement'], vl(p['Ville']), p['Université'], p["Année d'effet"], p['Page du guide']] for p in lire('prive-universites-autorisees.csv')],
-             'E': [[p['École'] or p['Sigle'], vl(p['Ville']), p['Sigle'] if p['École'] else '', p["Date d'autorisation"][:4], p['Page du guide']] for p in lire('prive-ecoles-autorisees.csv')]}
-    utiles = {x[3] for d in [*D.values(), *aide.values()] for v in d['f'].values() for x in v} | {'presse-reconnaissance', 'guide-2026'}
+    utiles = {x[3] for d in [*D.values(), *aide.values()] for v in d['f'].values() for x in v} | {'guide-2026'}
     utiles |= {x[3] for d in [*D.values(), *aide.values()] for x in d.get('pc', []) + d.get('pl', [])} | {g[1] for d in D.values() for g in d.get('co', {}).values()} | {q[0] for g in ce.values() for q in g['q']} | {'site-myway-2026'} | {x for d in D.values() if 'ss' in d for x in d['ss'][0]}
     src = {s['Identifiant']: [s['Titre'], s['Adresse de la copie lue (site privé)'], s['Année'], s['Nature'], s['Émetteur'], s['Émetteur en arabe'], s['Numéro'], s['Date de la note'], s['Second site']] for s in lire('sources.csv') if s['Identifiant'] in utiles}
     bac = {a: [[e['Début'], e['Fin'], certain(e), e['Adresse de la page']] for e in lire('calendrier-bac.csv') if e['Année'] == a] for a in (an, proch)}
@@ -181,15 +202,15 @@ def donnees():
     metiers = {m['Identifiant']: {'n': [m['Métier'], m['المهنة']], 't': [m['Ce qu’il fait'], m['ماذا يفعل']], 'e': m['Écoles'].split(', ')} for m in lire('metiers.csv')}
     for i, m in metiers.items():
         if set(m['e']) - set(D): raise FichierAbime(f"metiers.csv : école inconnue pour {i}")
-    cles = dict(zip([f[0] for f in familles] + ['Écoles privées', 'Bourse et logement'], 'gsbmacupfjrh'))
-    photos = {cles[p['Domaine']]: ['img/' + p['Fichier'], p['Légende'], p['التعليق'], p['Auteur'], p['Licence'], p['Adresse']] for p in lire('photos.csv')}
-    if len(photos) != 12: raise FichierAbime('photos.csv : il faut une photo pour chacun des 12 domaines')
+    cles = dict(zip([f[0] for f in familles] + ['Bourse et logement'], 'gsbmacupfjh'))
+    photos = {cles[p['Domaine']]: ['img/' + p['Fichier'], p['Légende'], p['التعليق'], p['Auteur'], p['Licence'], p['Adresse']] for p in lire('photos.csv') if p['Domaine'] in cles}
+    if len(photos) != len(cles): raise FichierAbime(f'photos.csv : il faut une photo pour chacun des {len(cles)} domaines')
     if manque:
         print('ERREUR   : textes sans version arabe dans traductions.csv :', *sorted(manque), sep='\n  '); sys.exit(1)
     nb = len(faits) + sum(len(lire(f)) for f in ('pieces.csv', 'places.csv', 'coefficients.csv', 'centres.csv', 'licence-education-places.csv', 'ofppt-filieres.csv', 'ofppt-villes.csv'))
     return {'F': D, 'aide': aide, 'S': {k: [s['Nom français'], s['Nom arabe'], s['Famille']] for k, s in series.items() if k in tous},
             'DOM': familles, 'jour': str(date.today()), 'vu': recherche, 'relu': relecture(), 'ht': sites_https(), 'AN': an, 'nf': nb, 'B': bac[an], 'B7': bac[proch],
-            'V': villes, 'carte': carte, 'M': metiers, 'PH': photos, 'ZP': zp, 'ZZ': zz, 'CE': ce, 'LE': lic, 'OF': of, 'PV': prive, 'src': src, 'X': textes}
+            'V': villes, 'carte': carte, 'M': metiers, 'PH': photos, 'ZP': zp, 'ZZ': zz, 'CE': ce, 'LE': lic, 'OF': of, 'src': src, 'X': textes}
 
 def principal():
     j = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
