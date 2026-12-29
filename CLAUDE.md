@@ -63,6 +63,7 @@ Concept, nom, forme, visuel et technologies sont libres.
 - Carte du Maroc en relief, que l'élève tourne avec le doigt ou la souris. Pas de boutons de rotation (« pas professionnel »). La feuille imprimée garde la carte plate.
 - Traiter chaque résultat comme un brouillon : critiquer et continuer.
 - Façade : l'utilisateur a donné le site d'un centre public (crmefcasablancasettat.ma) comme exemple de style professionnel, puis « je veux plus que ça ». On en garde l'ordre (bandeau blanc, menu bleu, grande photo, alerte, chiffres, pied en colonnes), jamais ses logos, ses textes ni ses photos.
+- Mouvement de l'accueil (commanditaire, 2026-12-29, exemple : collectivites-territoriales.gov.ma, « les images d'accueil et l'écriture font un mouvement très bon ») : la photo avance lentement, le titre arrive mot par mot, la photo suivante vient seule. Un bouton l'arrête ; rien ne bouge si l'appareil demande moins de mouvement ou économise les données.
 - Accueil : grande photo avec flèches, recherche, alerte des inscriptions fermées avant le bac, 12 domaines, carte par domaine, chiffres, seuils.
 - Carte par domaine (`atlas()`) : un domaine choisi fait monter ou descendre les épingles ; un clic sur une ville montre ses écoles à côté, sans changer de page.
 - Page « Quand s'inscrire ? » (`calendrier()`) : une ligne par date limite, dans l'ordre, avec une barre sur les mois. Les écoles sans date sûre sont citées en bas, sous « À voir sur le site officiel de l'école ». Le détail s'ouvre dans une fenêtre. Textes très courts.
