@@ -106,7 +106,7 @@ const voirL = i => { const d = formation(i) || {}, e = siteO(i)[0] || (d.web ? 0
 const marque = e => e[2] < AN ? ` <span class="nc">${t('avisDe', e[2])}</span>` : '';
 const f = (d, c) => { const l = d.f[c] || []; if (l.length < 2) return l; const m = l.reduce((a, e) => e[2] > a ? e[2] : a, ''); /* un avis plus ancien reste montré s'il parle d'une autre spécialité que l'avis récent */ const n = l.filter(e => e[2] === m); return l.filter(e => e[2] === m || (e[1] && n.every(z => z[1] && z[1] !== e[1]))); };
 /* l'année de l'avis est déjà dite par marque() : la précision ne la répète pas */
-const prec = e => { let z = e[1] && !/^En \d{4} : bac /.test(e[1]) ? x(e[1]) : ''; if (e[2] < AN) z = z.replace(/(^|\. ?)(Avis de|إعلان) \d{4}\.?$/, ''); return z ? `<small>${esc(z)}</small>` : ''; };
+const prec = e => { let z = e[1] && !/^En \d{4} : bac /.test(e[1]) ? x(e[1]) : ''; if (e[2] < AN) z = z.replace(/(^|\. ?)(Avis de|إعلان) \d{4}\.?$/, ''); /* « 16 h 30 » reste sur une seule ligne */ return z ? `<small>${esc(z).replace(/\d+\sh(\s\d\d)?(?!\d)/g, '<span class="hr">$&</span>')}</small>` : ''; };
 const ligne = (c, h) => h ? `<div><dt>${t(c)}</dt><dd>${h}</dd></div>` : '';
 const dl = (...l) => { const h = l.join(''); return h ? `<dl>${h}</dl>` : ''; };
 const regles = (d, r) => (d.f['règle'] || []).filter(e => e[5] === r);

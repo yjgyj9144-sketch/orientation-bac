@@ -189,7 +189,7 @@ dl{margin:0 0 14px}dl>div{display:grid;grid-template-columns:170px 1fr;gap:16px;
 dt{font-weight:700}dd{margin:0}dd small,.pts small,.sites small{display:block}
 .pts,.puces{list-style:disc;padding-inline-start:20px;margin-bottom:12px}.pts li{padding:3px 0}
 .cases{list-style:disc;padding-inline-start:20px;columns:2 260px}.cases li{padding:4px 0;break-inside:avoid}
-.nc{color:#555;font-size:.875rem}.nc::before{content:"("}.nc::after{content:")"}
+.hr{white-space:nowrap}.nc{color:#555;font-size:.875rem}.nc::before{content:"("}.nc::after{content:")"}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:26px}
 .villes li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #cfd5da;padding:6px 0}
 .tab{border-collapse:collapse;width:100%;margin-bottom:10px}.tab th,.tab td{border:1px solid #cfd5da;padding:8px 12px;text-align:start}.tab thead th{background:#eef1f4}
