@@ -1,7 +1,7 @@
 /* ---------- pages ---------- */
 /* une photo n'est téléchargée que lorsqu'elle va être vue : « tot » la demande tout de suite */
-const photo = (c, tot) => {
-  const p = D.PH[c];
+const photo = (c, tot, i) => {
+  const p = i && F[i].ph + 1 ? D.PE[F[i].ph] : D.PH[c];
   return `<img ${tot ? '' : 'data-'}src="${p[0]}" alt="${esc(p[1 + k()])}" width="900" height="600" decoding="async">`;
 };
 const venir = m => {
@@ -24,14 +24,14 @@ const vigie =
 const photos = z => z.querySelectorAll('img[data-src]:not(.vues img)').forEach(m => (vigie ? vigie.observe(m) : venir(m)));
 const M = D.M,
   metDe = i => Object.keys(M).filter(m => M[m].e.includes(i)),
-  metDom = n => Object.keys(M).filter(m => F[M[m].e[0]].dom === n);
+  /* les métiers auxquels mène un domaine ; « seul » range chaque métier dans un seul domaine */
+  metDom = (n, seul) => Object.keys(M).filter(m => (seul ? M[m].e.slice(0, 1) : M[m].e).some(i => F[i].dom === n));
 let LISTE = (lireL('liste') || '').split(' ').filter(i => F[i]);
 const fil = (...l) =>
   `<nav class="fil" aria-label="${t('filL')}"><a href="#/">${t('nDom')}</a>${l.map(([h, n]) => ` <span aria-hidden="true">/</span> <a href="${h}">${esc(n)}</a>`).join('')}</nav>`;
 const enTete = i => (sig(i) ? `${k() ? lat(sig(i)) : esc(sig(i))}` : '');
 const uneEcole = (i, C) => {
   const d = F[i],
-    du = f(d, 'durée')[0],
     z = seuilT(i);
   return `<li data-c="${DOMS[d.dom].c}"><a href="#/ecole/${i}"><span class="qui">${sig(i) ? `<b>${enTete(i)}</b> <span>${esc(nom(i))}</span>` : `<b>${esc(nom(i))}</b>`}${verdict(i, 'em')}</span>${C.map(
     ([c]) =>
@@ -45,7 +45,7 @@ const uneEcole = (i, C) => {
                 )
               )
             : '',
-        du: () => (du ? dureeT(du[0]) : ''),
+        du: () => dureeC(i),
         di: () => (d.di ? esc(bi(d.di)) : ''),
         se: () => (z ? `<i>${t('fSeuil')} </i><b>${z[0]}</b> <small>(${z[1]})</small>` : '')
       }[c]()}</span>`
@@ -128,7 +128,7 @@ const choixBac = q0 =>
     .join('')}</select></label>`;
 const nombre = d =>
   d.l.some(i => F[i].un)
-    ? t('univNb', new Set(d.l.flatMap(i => Object.values(F[i].un || {}).map(u => u[0]))).size)
+    ? t('univNb', new Set(d.l.flatMap(i => Object.values(F[i].un || {}).map(u => u[0]))).size, compte('ecoles', d.l.length))
     : d.n < 10
       ? compte('ecoles', d.l.filter(i => accepte(i) !== false).length)
       : bi(T.minhaty);
@@ -193,7 +193,16 @@ const calendrier = () => {
     pos = (z, fin) =>
       ((+z.slice(5, 7) - m0 + (+z.slice(8) - (fin ? 0 : 1)) / new Date(+z.slice(0, 4), +z.slice(5, 7), 0).getDate()) / nb) * 100,
     sans = TOUTES.filter(i => !L.some(z => z.i === i));
-  return `<div class="cal" style="--nb:${nb}"><div class="cam" aria-hidden="true"><span></span><ol>${Array.from({ length: nb }, (_, j) => `<li>${k() ? MOIS[m0 - 1 + j][1] : MC[m0 - 1 + j]}</li>`).join('')}</ol></div><ol class="cal1">${L.map(({ i, e, a, b }) => `<li data-c="${DOMS[F[i].dom].c}"><a href="#/ecole/${i}/ins">${sig(i) ? `<b>${enTete(i)}</b> ` : ''}<span>${esc(nom(i))}</span></a><p><b class="date">${a ? periode(a, b) : t('jusqu', jour(b))}</b>${marque(e)}${prec(e)}</p><div class="axe" aria-hidden="true"><i style="${a ? `inset-inline-start:${pos(a).toFixed(2)}%;width:${(pos(b, 1) - pos(a)).toFixed(2)}%` : `inset-inline-start:calc(${pos(b, 1).toFixed(2)}% - 7px)`}"></i></div></li>`).join('')}</ol></div>${sans.length ? `<h2>${t('voirO')}</h2><ul class="noms longs">${sans.map(i => `<li><a href="#/ecole/${i}">${sig(i) ? `<b>${enTete(i)}</b> ` : ''}${esc(nom(i))}</a></li>`).join('')}</ul>` : ''}`;
+  return `<div class="cal" style="--nb:${nb}"><div class="cam" aria-hidden="true"><span></span><ol>${Array.from({ length: nb }, (_, j) => `<li>${k() ? MOIS[m0 - 1 + j][1] : MC[m0 - 1 + j]}</li>`).join('')}</ol></div><ol class="cal1">${L.map(({ i, e, a, b }) => `<li data-c="${DOMS[F[i].dom].c}"><a href="#/ecole/${i}/ins">${sig(i) ? `<b>${enTete(i)}</b> ` : ''}<span>${esc(nom(i))}</span></a><p><b class="date">${a ? periode(a, b) : t('jusqu', jour(b))}</b>${marque(e)}${prec(e)}</p><div class="axe" aria-hidden="true"><i style="${a ? `inset-inline-start:${pos(a).toFixed(2)}%;width:${(pos(b, 1) - pos(a)).toFixed(2)}%` : `inset-inline-start:calc(${pos(b, 1).toFixed(2)}% - 7px)`}"></i></div></li>`).join('')}</ol></div>${[
+    ['facL', sans.filter(i => F[i].un)],
+    ['voirO', sans.filter(i => !F[i].un)]
+  ]
+    .filter(z => z[1].length)
+    .map(
+      ([c, l]) =>
+        `<h2>${t(c)}</h2><ul class="noms longs">${l.map(i => `<li><a href="#/ecole/${i}">${sig(i) ? `<b>${enTete(i)}</b> ` : ''}${esc(nom(i))}</a></li>`).join('')}</ul>`
+    )
+    .join('')}`;
 };
 /* « Ma liste » : les écoles gardées, côte à côte */
 const comparer = l =>
@@ -223,17 +232,17 @@ const pages = {
   ],
   tous: () => [
     t('nTous'),
-    `<h1 tabindex="-1">${t('nTous')}</h1><p class="chapo">${t('tousS', TOUTES.length)}</p><div class="outils"><label class="champ large"><span>${t('cherL')}</span><input id="qe" type="search" placeholder="${t('cherEx')}" autocomplete="off"></label></div><div class="blocs" id="tous">${tous('')}</div>`
+    `<h1 tabindex="-1">${t('nTous')}</h1><p class="chapo">${t('tousS', compte('ecoles', TOUTES.length))}</p><div class="outils"><label class="champ large"><span>${t('cherL')}</span><input id="qe" type="search" placeholder="${t('cherEx')}" autocomplete="off"></label></div><div class="blocs" id="tous">${tous('')}</div>`
   ],
   metiers: () => [
     t('nMet'),
     `<h1 tabindex="-1">${t('nMet')}</h1><p class="chapo">${t('hMetS')}</p><div class="blocs trois">${DOMS.slice(0, 10)
-      .filter(d => metDom(d.n).length)
+      .filter(d => metDom(d.n, 1).length)
       .map(d =>
         bloc(
           d,
           '',
-          metDom(d.n)
+          metDom(d.n, 1)
             .map(m => `<li><a href="#/metier/${m}"><span>${esc(bi(M[m].n))}</span></a></li>`)
             .join('')
         )
@@ -249,7 +258,7 @@ const pages = {
     ];
   },
   villes: () => [t('nVil'), `<h1 tabindex="-1">${t('nVil')}</h1><p>${t('atS')}</p><h2 class="vh">${t('parVille')}</h2>${atlas()}`],
-  dates: () => [t('datesT'), `<h1 tabindex="-1">${t('datesT')}</h1><p class="note">${t('pasEnc', PROCH)}</p>${calendrier()}`],
+  dates: () => [t('datesT'), `<h1 tabindex="-1">${t('datesT')}</h1><p class="note">${t('derN', PROCH)}</p>${calendrier()}`],
   ville: v => [
     t('villeH', nomV(v)),
     `${fil(['#/villes', t('nVil')])}<h1 tabindex="-1">${esc(t('villeH', nomV(v)))}</h1><p>${t('villeS')}</p><div class="outils">${choixBac()}</div>${ecoles(dansVille(v))}`
@@ -264,7 +273,7 @@ const pages = {
       g = LISTE.includes(i);
     return [
       tit(i),
-      `<div data-c="${m.c}">${fil(['#/' + m.r, bi(m.nom)])}<div class="tetiere bande"><div><h1 tabindex="-1">${sig(i) ? `<b>${enTete(i)}</b> ` : ''}${esc(nom(i))}</h1><p class="chapo">${esc(bi(d.pr))}</p><p class="actes"><button type="button" class="bt" id="garder" aria-pressed="${g}">${t(g ? 'garde' : 'garder')}</button><button type="button" class="lien" id="impr">${t('imprimer')}</button><button type="button" class="lien" data-f="src" aria-haspopup="dialog">${t('fSrc')}</button></p></div>${photo(m.c, 1)}</div>${essentiel(i)}
+      `<div data-c="${m.c}">${fil(['#/' + m.r, bi(m.nom)])}<div class="tetiere bande"><div><h1 tabindex="-1">${sig(i) ? `<b>${enTete(i)}</b> ` : ''}${esc(nom(i))}</h1><p class="chapo">${esc(bi(d.pr))}</p><p class="actes"><button type="button" class="bt" id="garder" aria-pressed="${g}">${t(g ? 'garde' : 'garder')}</button><button type="button" class="lien" id="impr">${t('imprimer')}</button><button type="button" class="lien" data-f="src" aria-haspopup="dialog">${t('fSrc')}</button></p></div>${photo(m.c, 1, i)}</div>${essentiel(i)}
 <div class="page${d.v.length ? '' : ' seule'}"><section><h2>${t('parc')}</h2>${parcours(i)}</section>${d.v.length ? `<section class="ou2"><h2>${t('ouE')}</h2>${lieux(i)}</section>` : ''}</div>
 <h2>${t('autres')}</h2><ul class="noms longs">${m.l
         .filter(j => j !== i)
@@ -283,9 +292,7 @@ const pages = {
   ],
   apropos: () => [
     t('apropos'),
-    `<div class="texte"><h1 tabindex="-1">${t('apropos')}</h1>${T.ap[k()].map(p => `<p>${fin(p).replace('{0}', PROCH)}</p>`).join('')}<p>${D.relu ? t('relu', jour(D.relu, 1)) : t('reluN')}</p><h2>${t('credits')}</h2><p>${t('photosS')}</p><ul>${Object.values(
-      D.PH
-    )
+    `<div class="texte"><h1 tabindex="-1">${t('apropos')}</h1>${T.ap[k()].map(p => `<p>${fin(p).replace('{0}', PROCH)}</p>`).join('')}<p>${D.relu ? t('relu', jour(D.relu, 1)) : t('reluN')}</p><h2>${t('credits')}</h2><p>${t('photosS')}</p><ul>${[...Object.values(D.PH), ...D.PE]
       .map(
         p =>
           `<li>${esc(p[1 + k()])}${k() ? ': ' : '\u00a0: '}<bdi lang="en">${esc(p[3])}</bdi>, <a href="${esc(p[5])}" target="_blank" rel="noopener noreferrer"><bdi lang="en">${esc(p[4])}</bdi><span class="vh"> (${t('nouvelle')})</span></a></li>`

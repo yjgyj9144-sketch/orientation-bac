@@ -1050,6 +1050,12 @@ p.gris {
   color: #ffe98a;
   line-height: 1.35;
 }
+/* sur le bleu de l’étape, la remarque garde la couleur du texte */
+.qd .nc,
+.qd .nc::before,
+.qd .nc::after {
+  color: inherit;
+}
 .qd small {
   display: block;
   color: #fff;
@@ -1150,9 +1156,6 @@ p.gris {
 [data-c] .noms a,
 [data-c] .villes a {
   color: var(--d);
-}
-.lm li {
-  padding: 2px 0;
 }
 .carteB {
   display: block;
@@ -1449,6 +1452,10 @@ p.gris {
 .atv h3 small {
   font-weight: 400;
   margin-inline-start: 6px;
+}
+/* une adresse courte ne se coupe jamais en deux lignes */
+bdi.un {
+  white-space: nowrap;
 }
 @media (min-width: 1000px) {
   .atv {

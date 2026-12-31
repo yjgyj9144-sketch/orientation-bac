@@ -6,7 +6,7 @@ const aConf = e => (e[2] < AN ? `<small>${t('avisDe', e[2])}</small>` : '');
 function lignes(i) {
   const d = F[i],
     L = [],
-    du = f(d, 'durée')[0],
+    du = dureeC(i),
     sp = [
       ...new Set((parSpe(i) || (d.sp || []).map(z => [bi(z)])).map(z => esc(i === 'cpge' ? z[0].replace(/\s?:.*/, '') : z[0])))
     ];
@@ -23,7 +23,7 @@ function lignes(i) {
       'vCarte'
     ]);
   const plus = regles(d, 'Présentation').length || f(d, 'coût annuel').length;
-  if (du) L.push([plus ? 'etudes' : '', 'duree', dureeT(du[0]) + aConf(du), 'vPlus']);
+  if (du) L.push([plus ? 'etudes' : '', 'duree', du + aConf(f(d, 'durée')[0]), 'vPlus']);
   if (d.di) L.push(['', 'diplome', esc(bi(d.di))]);
   if (i === 'ofppt')
     L.push([
@@ -38,7 +38,7 @@ function lignes(i) {
     'bac',
     'bacs',
     (!n
-      ? i === 'ofppt'
+      ? d.sf
         ? t('serVoir')
         : voir()
       : d.niveau === 'Sans bac'
@@ -63,7 +63,7 @@ function lignes(i) {
     (cl
       ? (new Set(cs.map(e => e[0])).size > 1 ? t('plusD') : t('jusqu', jour(cl[0]))) +
         aConf(cl) +
-        (cl[0] < PROCH ? `<small>${t('pasEnc', PROCH)}</small>` : '')
+        (cl[0] < PROCH ? `<small>${t('derS')}</small>` : '')
       : voir()) + (ad ? `<small>${lat(ad[0])}</small>` : ''),
     'vIns'
   ]);
@@ -72,29 +72,34 @@ function lignes(i) {
 const seuilT = i => {
   const d = F[i];
   if (!d.se) return null;
-  const y = d.se.reduce((m, s) => {
-      const z = s[1][s[1].length - 1][0];
-      return z > m ? z : m;
-    }, ''),
-    v = d.se
-      .flatMap(s => s[1].filter(q => q[0] === y).map(q => q[1]))
-      .sort((p, q) => parseFloat(p.replace(',', '.')) - parseFloat(q.replace(',', '.'))),
+  const y = d.sy,
+    l = d.se.flatMap(s => s[1].filter(q => q[0] === y).map(q => [bi(s[0]), q[1]])),
+    v = l.map(q => q[1]).sort((p, q) => parseFloat(p.replace(',', '.')) - parseFloat(q.replace(',', '.'))),
     z = n => `<bdi dir="ltr">${n}</bdi>`;
-  return [v[0] === v[v.length - 1] ? z(v[0]) : t('a', z(v[0]), z(v[v.length - 1])), y];
+  return [
+    v[0] === v[v.length - 1] ? z(v[0]) + (l.length === 1 ? ` (${esc(l[0][0])})` : '') : t('a', z(v[0]), z(v[v.length - 1])),
+    y,
+    l.length > 1 ? `<ul class="villes n">${l.map(([n, q]) => `<li><span>${esc(n)}</span><b>${z(q)}</b></li>`).join('')}</ul>` : ''
+  ];
 };
 
 /* ---------- la page d'une école : le parcours de l'élève, en cinq étapes datées ---------- */
 const lienF = (w, c) => `<button type="button" class="lien" data-f="${w}" aria-haspopup="dialog">${t(c)}</button>`;
-/* une date passée est toujours présentée comme celle de la dernière session */
-const quand = l => {
-  const u = [...new Set(l.map(z => z[0]))],
-    z = l[0];
-  return !z
+/* à gauche de l'étape : la date, une seule fois, avec sa remarque. Une date passée est toujours celle de la dernière session. */
+const maj = s => s.replace(/^\p{Ll}/u, c => c.toUpperCase()),
+  passee = z => (z[1] || z[0]) < PROCH;
+const quand = l =>
+  !l.length
     ? ''
-    : (u.length > 1 ? t('plusD') : t(z[1], z[3] ? periode(z[0], z[3]) : jour(z[0]))) +
-        (z[0] < PROCH ? `<small>${t('pasEnc', PROCH)}</small>` : '');
-};
+    : l
+        .map(
+          ([a, b, n, e]) =>
+            maj(t(LE[n] || (n === 'dClo' ? 'jusqu' : 'dTel'), b ? periode(a, b) : jour(a))) + marque(e) + prec(e)
+        )
+        .join('<br>') + (l.some(passee) ? `<small>${t('derS')}</small>` : '');
 const LE = { dEcr: 'ecritLe', dCon: 'concLe', dOral: 'oralLe' };
+const deposer = d => ruban(d).filter(z => ['dIns', 'dOuv', 'dClo'].includes(z[2])),
+  epreuvesD = d => ruban(d).filter(z => LE[z[2]]);
 const ETAPES = [
   [
     'e1',
@@ -106,35 +111,34 @@ const ETAPES = [
         nl = noms(d.series || []),
         plus = g.length > 1 || nl.length > 7;
       const l =
-        (!g.length && i !== 'ofppt'
+        (!g.length && !d.sf
           ? voirL(i)
           : d.niveau === 'Sans bac'
             ? t('niveauB')
             : g.length !== 1
-              ? t('serVoir') + (g.length ? '' : '<br>' + lienF('spe', 'vSpe'))
+              ? t('serVoir') + (g.length ? '' : '<br>' + (i === 'ofppt' ? lienF('spe', 'vSpe') : voirL(i)))
               : esc(court(nl, plus ? 4 : 7)) + marque(g[0]) + (g[0][1] && !plus ? prec(g[0]) : '')) +
-        (d.niveau !== 'Bac' && d.niveau !== 'Sans bac' && (g.length || i === 'ofppt')
+        (d.niveau !== 'Bac' && d.niveau !== 'Sans bac' && (g.length || d.sf)
           ? `<br>${t(d.niveau === 'Niveau bac' ? 'niveau' : 'bacOuN')}`
           : '') +
         (a === null ? '' : '<br>' + verdict(i, 'strong')) +
         (plus ? '<br>' + lienF('bac', g.length > 1 ? 'vBac' : 'vSer') : '') +
-        (d.sv ? `<small>${t('voirR')}${k() ? ': ' : '\u00a0: '}${voirL(i)}</small>` : '');
+        (d.sv || d.sx ? `<small>${t(d.sv ? 'voirR' : 'voirA')}${k() ? ': ' : '\u00a0: '}${voirL(i)}</small>` : '');
       return (d.series && (parSp(i) || d.series.length < Object.keys(S).length) ? choixBac(1) : '') + FEN.bac[1](i, l);
     }
   ],
   [
     'e2',
-    i =>
-      quand(
-        ruban(F[i])
-          .filter(z => z[2] === 'dIns' || z[2] === 'dClo')
-          .map(z => [z[1] || z[0], 'jusqu', z[3]])
-      ),
+    i => {
+      const r = deposer(F[i]).filter(z => z[2] !== 'dOuv');
+      return r.length === 1 ? quand(r) : r.length ? t('plusD') + (r.some(passee) ? `<small>${t('derS')}</small>` : '') : '';
+    },
     i => {
       const d = F[i],
         a = (d.f['adresse de candidature'] || []).slice(0, 2),
-        r = ruban(d).filter(z => ['dIns', 'dOuv', 'dClo'].includes(z[2])),
-        seul = r.length === 1 && r[0][2] === 'dClo';
+        r = deposer(d),
+        lim = r.filter(z => z[2] !== 'dOuv'),
+        corps = lim.length === 1 ? r.filter(z => z[2] === 'dOuv') : r;
       return (
         dl(
           ligne('site', a.map(e => `<div>${adr(e) + marque(e) + prec(e)}</div>`).join('')),
@@ -144,20 +148,16 @@ const ETAPES = [
               .map(e => adr(e, 1) + prec(e))
               .join('')
           ),
-          seul && !marque(r[0][3]) && !prec(r[0][3])
-            ? ''
-            : ligne(
-                'periode',
-                r
-                  .map(
-                    ([a0, b0, n, e]) =>
-                      `<b class="date">${b0 ? periode(a0, b0) : n === 'dClo' ? t('jusqu', jour(a0)) : jour(a0)}</b>` +
-                      marque(e) +
-                      prec(e)
-                  )
-                  .join('<br>')
-              ),
-          r.some(z => z[2] !== 'dOuv') ? '' : ligne('dClo', voirL(i)),
+          ligne(
+            lim.length === 1 ? 'dOuv' : 'periode',
+            corps
+              .map(
+                ([a0, b0, n, e]) =>
+                  `<b class="date">${b0 ? periode(a0, b0) : n === 'dClo' ? t('jusqu', jour(a0)) : jour(a0)}</b>` + marque(e) + prec(e)
+              )
+              .join('<br>')
+          ),
+          lim.length ? '' : ligne('dClo', (d.un ? t('facD') + '<br>' : '') + voirL(i)),
           ligne(
             'dConf',
             ruban(d)
@@ -189,11 +189,8 @@ const ETAPES = [
   [
     'e3',
     i => {
-      const l = ruban(F[i])
-          .filter(z => LE[z[2]])
-          .map(z => [z[0], LE[z[2]], z[3], z[1]]),
-        p = l.length ? l[0][1] : '';
-      return quand(l.filter(z => z[1] === p));
+      const l = epreuvesD(F[i]);
+      return l.length < 4 ? quand(l) : t('plusD') + (l.some(passee) ? `<small>${t('derS')}</small>` : '');
     },
     i => {
       const d = F[i],
@@ -201,7 +198,8 @@ const ETAPES = [
         s = f(d, 'sélection'),
         co = Object.keys(d.co || {}).length,
         rg = regles(d, 'Sélection'),
-        dx = ruban(d).filter(y => LE[y[2]]);
+        dx = epreuvesD(d);
+      if (d.un) return ''; /* faculté : accès ouvert, dit en tête de page */
       const lesD = () =>
         dx
           .map(y => `<b class="date">${t(LE[y[2]], y[1] ? periode(y[0], y[1]) : jour(y[0]))}</b>${marque(y[3])}${prec(y[3])}`)
@@ -217,7 +215,7 @@ const ETAPES = [
                   .slice(0, 1)
                   .join('')
           ),
-          dx.length > 1 || dx.some(y => prec(y[3])) ? ligne('dates', lesD()) : '',
+          dx.length > 3 ? ligne('dates', lesD()) : '',
           ligne(
             'epreuves',
             f(d, 'épreuves')
@@ -234,7 +232,7 @@ const ETAPES = [
           z
             ? ligne(
                 'fSeuils',
-                `<b class="imp">${z[0]}</b> ${t('seuilAn', z[1])} <small>${t('seuilsS')}</small>${lienF('seuils', 'vSeuils')}`
+                `${z[2] ? maj(t('seuilAn', z[1])) + z[2] : `<b class="imp">${z[0]}</b> ${t('seuilAn', z[1])}`} <small>${t('seuilsS')}</small>${lienF('seuils', 'vSeuils')}`
               )
             : calculable(d)
               ? ligne('calcH', lienF('seuils', 'vCalc'))
@@ -242,7 +240,7 @@ const ETAPES = [
         ) +
         ul(rg.map(e => (e[1].length > 90 ? [e[0], '', ...e.slice(2)] : e))) +
         (co || rg.some(e => e[1].length > 90) || s.some(e => /%|×/.test(e[0])) ? lienF('sel', 'vSel') : '');
-      return corps || dl(ligne('dates', lesD()));
+      return corps;
     }
   ],
   [
@@ -254,8 +252,9 @@ const ETAPES = [
         z = lignes(i).find(l => l[1] === 'fSpe');
       return (
         dl(
-          ligne('duree', du.map(e => `<b class="imp">${dureeT(e[0])}</b>` + marque(e)).join('<br>')),
+          ligne('duree', du.map(e => `<b class="imp">${dureeT(e[0])}</b>` + marque(e) + prec(e)).join('')),
           z ? ligne('fSpe', z[2] + (z[0] ? '<br>' + lienF('spe', 'vSpe') : '')) : '',
+          ligne('diplome', d.di ? `<b class="imp">${esc(bi(d.di))}</b>` : ''),
           ligne(
             'cout',
             f(d, 'coût annuel')
@@ -265,32 +264,15 @@ const ETAPES = [
         ) + ul(regles(d, 'Présentation'))
       );
     }
-  ],
-  [
-    'e5',
-    () => '',
-    i => {
-      const d = F[i],
-        ms = metDe(i);
-      return dl(
-        ligne('diplome', d.di ? `<b class="imp">${esc(bi(d.di))}</b>` : ''),
-        ms.length
-          ? ligne(
-              'mFi',
-              `<ul class="lm">${ms.map(m => `<li><a href="#/metier/${m}">${esc(bi(M[m].n))}</a>${['fst', 'cpge'].includes(i) && /^Ingénieur/.test(M[m].n[0]) ? ` <small>${t('apI')}</small>` : ''}</li>`).join('')}</ul>`
-            )
-          : ''
-      );
-    }
   ]
 ];
 /* une étape sans aucune information sûre n'est pas montrée */
 const parcours = i =>
-  `<ol class="route">${ETAPES.map(([c, q, g]) => [c, q(i), g(i)])
+  `${ruban(F[i]).some(passee) ? `<p class="note">${t('derN', PROCH)}</p>` : ''}<ol class="route">${ETAPES.map(([c, q, g]) => [c, q(i), g(i)])
     .filter(z => z[1] || z[2])
     .map(
       ([c, q, h], n) =>
-        `<li><div class="qd"><h2><span>${n + 1}</span> ${t(c)}</h2>${q && `<p>${q}</p>`}</div><div class="quoi">${h}</div></li>`
+        `<li><div class="qd"><h2><span>${n + 1}</span> ${t(c === 'e2' && F[i].un ? 'inscr' : c)}</h2>${q && `<p>${q}</p>`}</div><div class="quoi">${h}</div></li>`
     )
     .join('')}</ol>`;
 /* les villes d'une école ; pour une faculté, son nom exact quand il change, et son université */

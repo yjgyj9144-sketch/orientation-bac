@@ -38,7 +38,9 @@ const bi = e => fin(e[k()]),
     const e = D.X[v];
     return fin(sansAn(String(e ? e[k()] : v)));
   };
-const lat = s => `<bdi dir="ltr" lang="fr">${esc(s).replace(/\./g, '<wbr>.')}</bdi>`;
+/* une adresse courte reste sur une seule ligne ; une adresse longue se coupe avant un point */
+const lat = s =>
+  `<bdi dir="ltr" lang="fr"${s.length < 26 ? ' class="un"' : ''}>${s.length < 26 ? esc(s) : esc(s).replace(/\./g, '<wbr>.')}</bdi>`;
 const nb = n => String(n).replace(/\B(?=(\d{3})+$)/g, k() ? '' : '\u00a0');
 const compte = (c, n) => {
   const [f, a] = T[c];
@@ -145,8 +147,8 @@ const provinces = i => {
         .join('')}</ul>`
     : '';
 };
-/* « non accepté » ne se dit jamais quand le bac d'une autre spécialité reste à voir */
-const accepte = i => (!BAC || !F[i].series ? null : F[i].series.includes(BAC) || (F[i].sv ? null : false));
+/* « non cité » ne se dit jamais quand le bac d'une autre spécialité reste à voir, ni quand l'avis laisse un doute sur cette série */
+const accepte = i => (!BAC || !F[i].series ? null : F[i].series.includes(BAC) || (F[i].sv || codes((F[i].sx || []).join(', ')).includes(BAC) ? null : false));
 
 const parSp = (i, bac) => {
   const g = F[i].f['séries'] || [];
@@ -170,11 +172,12 @@ const voir = c => `<span class="voir">${t(c || 'voirO')}</span>`;
 const siteO = i => ((formation(i) || {}).f || {})['site officiel'] || [];
 const voirL = i => {
   const d = formation(i) || {},
+    o = d.un ? 'voirU' : 'voirO',
     e = siteO(i)[0] || (d.web ? 0 : ((d.f || {})['adresse de candidature'] || [])[0]);
   return e
-    ? `<a class="voir" href="${url(e[0])}" target="_blank" rel="noopener noreferrer">${t('voirO')}<span class="vh"> (${t('nouvelle')})</span></a>`
+    ? `<a class="voir" href="${url(e[0])}" target="_blank" rel="noopener noreferrer">${t(o)}<span class="vh"> (${t('nouvelle')})</span></a>`
     : d.web
-      ? `<a class="voir" href="#/ecole/${i}/carte">${t('voirO')}</a>`
+      ? `<a class="voir" href="#/ecole/${i}/carte">${t(o)}</a>`
       : voir(F[i] ? '' : 'voirS');
 };
 const marque = e => (e[2] < AN ? ` <span class="nc">${t('avisDe', e[2])}</span>` : '');

@@ -1,13 +1,21 @@
-﻿Domaine;Fichier;Légende;التعليق;Auteur;Licence;Adresse
-Ingénierie, commerce et technologie;grandes-ecoles.webp;Remise de diplômes;حفل تسليم الدبلومات;Chuck Redden;CC BY 2.0;https://www.flickr.com/photos/redden-mcallister/7168905169
-Santé;sante.webp;Médecins et étudiants à l'hôpital;أطباء وطلبة في المستشفى;UHMed;CC BY 2.0;https://www.flickr.com/photos/uhmed/8362721478
-Architecture et bâtiment;batiment.webp;Levage d'un mur sur un chantier;رفع جدار في ورش بناء;U.S. Army Corps of Engineers;CC BY 2.0;https://www.flickr.com/photos/usacehq/4888261783
-Armée et sécurité;armee.webp;Officiers marocains et américains, Maroc, 2009;ضباط مغاربة وأمريكيون بالمغرب، 2009;US Army Africa;CC BY 2.0;https://www.flickr.com/photos/usarmyafrica/4189094989
-Arts, médias et tourisme;arts.webp;Équipe de tournage au travail;فريق تصوير أثناء العمل;UC Davis Arboretum and Public Garden;CC BY 2.0;https://www.flickr.com/photos/goodlifegarden/15025100000
-Classes préparatoires et BTS;prepas-bts.webp;Professeur de mathématiques;أستاذ الرياضيات;US Department of Education;CC BY 2.0;https://www.flickr.com/photos/departmentofed/8507745978/
-Universités;universite.webp;Amphithéâtre plein;مدرج مليء بالطلبة;Yusuke Kawasaki;CC BY 2.0;https://www.flickr.com/photos/u-suke/8666925159
-Formation professionnelle;formation-pro.webp;Soudeur au travail;لحام أثناء العمل;Dennis Yang;CC BY 2.0;https://www.flickr.com/photos/dennis/65688404
-Agriculture;agriculture.webp;Récolte de tomates;جني الطماطم;CasalMALY;CC BY 2.0;https://www.flickr.com/photos/casalmaly/3255733780
-Sport;sport.webp;Match de football;مباراة في كرة القدم;U.S. Army Corps of Engineers Europe District;CC BY 2.0;https://www.flickr.com/photos/europedistrict/4574585486
-Écoles privées;prive.webp;Étudiants pendant une conférence;طلبة خلال محاضرة;Studio Roosegaarde;CC BY 2.0;https://www.flickr.com/photos/studioroosegaarde/6325511070
-Bourse et logement;bourse.webp;Résidence d'étudiants;إقامة للطلبة;Ben Garrett;CC BY 2.0;https://www.flickr.com/photos/bengarrett77/10756266144
+﻿Domaine;Fichier;Légende;التعليق;Auteur;Licence;Adresse;Écoles
+Ingénierie, commerce et technologie;grandes-ecoles.webp;Remise de diplômes;حفل تسليم الدبلومات;Chuck Redden;CC BY 2.0;https://www.flickr.com/photos/redden-mcallister/7168905169;
+Santé;sante.webp;Médecins et étudiants à l'hôpital;أطباء وطلبة في المستشفى;UHMed;CC BY 2.0;https://www.flickr.com/photos/uhmed/8362721478;
+Architecture et bâtiment;batiment.webp;Levage d'un mur sur un chantier;رفع جدار في ورش بناء;U.S. Army Corps of Engineers;CC BY 2.0;https://www.flickr.com/photos/usacehq/4888261783;
+Armée et sécurité;armee.webp;Officiers marocains et américains, Maroc, 2009;ضباط مغاربة وأمريكيون بالمغرب، 2009;US Army Africa;CC BY 2.0;https://www.flickr.com/photos/usarmyafrica/4189094989;
+Arts, médias et tourisme;arts.webp;Équipe de tournage au travail;فريق تصوير أثناء العمل;UC Davis Arboretum and Public Garden;CC BY 2.0;https://www.flickr.com/photos/goodlifegarden/15025100000;
+Classes préparatoires et BTS;prepas-bts.webp;Professeur de mathématiques;أستاذ الرياضيات;US Department of Education;CC BY 2.0;https://www.flickr.com/photos/departmentofed/8507745978/;
+Universités;universite.webp;Amphithéâtre plein;مدرج مليء بالطلبة;Yusuke Kawasaki;CC BY 2.0;https://www.flickr.com/photos/u-suke/8666925159;
+Formation professionnelle;formation-pro.webp;Soudeur au travail;لحام أثناء العمل;Dennis Yang;CC BY 2.0;https://www.flickr.com/photos/dennis/65688404;
+Agriculture;agriculture.webp;Récolte de tomates;جني الطماطم;CasalMALY;CC BY 2.0;https://www.flickr.com/photos/casalmaly/3255733780;
+Sport;sport.webp;Match de football;مباراة في كرة القدم;U.S. Army Corps of Engineers Europe District;CC BY 2.0;https://www.flickr.com/photos/europedistrict/4574585486;
+Écoles privées;prive.webp;Étudiants pendant une conférence;طلبة خلال محاضرة;Studio Roosegaarde;CC BY 2.0;https://www.flickr.com/photos/studioroosegaarde/6325511070;
+Bourse et logement;bourse.webp;Résidence d'étudiants;إقامة للطلبة;Ben Garrett;CC BY 2.0;https://www.flickr.com/photos/bengarrett77/10756266144;
+;textile.webp;Fils tissés;خيوط منسوجة;rjp;CC BY 2.0;https://www.flickr.com/photos/zimpenfish/1880721484;esith-licence, esith-ts
+;tourisme.webp;Cours pratique dans une école d'hôtellerie;درس تطبيقي في مدرسة للفندقة;Department of Foreign Affairs and Trade;CC BY 2.0;https://www.flickr.com/photos/dfataustralianaid/10674786305;isitt
+;patrimoine.webp;Volubilis, site archéologique près de Meknès;وليلي، موقع أثري قرب مكناس;fredsharples;CC BY 2.0;https://www.flickr.com/photos/ballena/53212278;insap
+;beaux-arts.webp;Étudiants en art;طلبة الفنون;John Pavelka;CC BY 2.0;https://www.flickr.com/photos/28705377@N04/4643484509/;inba, esba, ensad
+;calligraphie.webp;Cours de calligraphie arabe;درس في الخط العربي;Hussein Alazaat;CC BY 2.0;https://www.flickr.com/photos/alazaat/15734921353;aat
+;logistique.webp;Terminal de conteneurs;محطة للحاويات;Richard W Sinyem;CC BY 2.0;https://www.flickr.com/photos/richardsinyem/1183289327;ismtl, iftl
+;solaire.webp;Panneaux solaires;ألواح شمسية;Saginaw Future Inc.;CC BY 2.0;https://www.flickr.com/photos/saginawfuture/4323586866;ifmeree-ts
+;topographie.webp;Appareil de topographie sur le terrain;جهاز للمسح الطبوغرافي في الميدان;LouisvilleUSACE;CC BY 2.0;https://www.flickr.com/photos/louisvilleusace/3636450040;imt

@@ -86,7 +86,7 @@ const FEN = {
       const d = F[i],
         du = f(d, 'durée'),
         c = f(d, 'coût annuel');
-      return `<p class="chapo">${esc(bi(d.pr))}</p>${dl(ligne('duree', du.map(e => dureeT(e[0]) + marque(e)).join('<br>')), ligne('diplome', d.di ? esc(bi(d.di)) : ''), ligne('cout', c.map(e => nb(e[0]) + '\u00a0' + esc(x(e[1])) + marque(e)).join('<br>')))}${regles(d, 'Présentation').length ? `<h3>${t('aSavoir')}</h3>${ul(regles(d, 'Présentation'))}` : ''}`;
+      return `<p class="chapo">${esc(bi(d.pr))}</p>${dl(ligne('duree', du.map(e => dureeT(e[0]) + marque(e) + prec(e)).join('<br>')), ligne('diplome', d.di ? esc(bi(d.di)) : ''), ligne('cout', c.map(e => nb(e[0]) + '\u00a0' + esc(x(e[1])) + marque(e)).join('<br>')))}${regles(d, 'Présentation').length ? `<h3>${t('aSavoir')}</h3>${ul(regles(d, 'Présentation'))}` : ''}`;
     }
   ],
   bac: [
@@ -96,12 +96,17 @@ const FEN = {
         mi = f(d, 'âge minimum'),
         ma = f(d, 'âge maximum'),
         g = d.f['séries'] || [];
-      const age =
-        mi.length === 1 && ma.length === 1
-          ? t('ageMM', mi[0][0], ma[0][0]) + marque(ma[0]) + prec(ma[0])
-          : [...ma.map(e => t('ageM', e[0]) + marque(e) + prec(e)), ...mi.map(e => t('agem', e[0]) + marque(e) + prec(e))].join(
-              '<br>'
-            ) || voirL(i);
+      /* « moins de 25 ans à la date du concours » dit déjà tout : l'âge n'est pas répété. L'accès aux facultés ne dépend pas de l'âge. */
+      const moins = e => /^Moins de/.test(e[1]);
+      const age = d.un
+        ? ''
+        : (mi.length === 1 && ma.length === 1 && !moins(ma[0])
+            ? t('ageMM', mi[0][0], ma[0][0]) + marque(ma[0]) + (prec(ma[0]) || prec(mi[0]))
+            : [
+                ...ma.map(e => (moins(e) ? esc(x(e[1])) + marque(e) : t('ageM', e[0]) + marque(e) + prec(e))),
+                ...mi.map(e => t('agem', e[0]) + marque(e) + prec(e)),
+                ...f(d, 'âge libre').map(e => esc(x(e[0])))
+              ].join('<br>')) || voirL(i);
       const ta = ['hommes', 'femmes']
         .map((z, n) => (d.f['taille ' + z] || []).slice(-1).map(e => t(n ? 'tF' : 'tH', esc(e[0])) + marque(e))[0])
         .filter(Boolean)
@@ -110,11 +115,12 @@ const FEN = {
         ? (g.length === 1
             ? puces(codes(g[0][0])) + marque(g[0]) + prec(g[0])
             : g.map(e => `<h4>${esc(x(e[1]) || t('bacs'))}${marque(e)}</h4>${puces(codes(e[0]))}`).join('')) +
+          (d.sx ? `<h4>${t('voirP')}</h4>${puces(codes(d.sx.join(', ')))}<p>${voirL(i)}</p>` : '') +
           (d.sv ? `<h4>${t('voirR')}</h4><p>${voirL(i)}</p>` : '')
         : !F[i]
           ? ''
-          : i === 'ofppt'
-            ? `<p>${t('serVoir')}</p>`
+          : d.sf
+            ? `<p>${t('serVoir')}</p>${i === 'ofppt' ? '' : `<p>${voirL(i)}</p>`}`
             : `<p>${voirL(i)}</p>`;
       const reste = dl(
         court1 ? ligne('bacs', court1) : '',
@@ -134,7 +140,7 @@ const FEN = {
         ligne('taille', ta)
       );
       if (court1) return reste + ul(regles(d, 'Conditions'));
-      return `${F[i] && d.niveau !== 'Bac' && (g.length || i === 'ofppt') ? `<p class="fort">${t(d.niveau === 'Sans bac' ? 'niveauB' : d.niveau === 'Niveau bac' ? 'niveau' : 'bacOuN')}</p>` : ''}${ser ? `<h3>${t('bacs')}</h3>${ser}` : ''}${reste}${regles(d, 'Conditions').length ? `<h3>${t('autresC')}</h3>${ul(regles(d, 'Conditions'))}` : ''}`;
+      return `${F[i] && d.niveau !== 'Bac' && (g.length || d.sf) ? `<p class="fort">${t(d.niveau === 'Sans bac' ? 'niveauB' : d.niveau === 'Niveau bac' ? 'niveau' : 'bacOuN')}</p>` : ''}${ser ? `<h3>${t('bacs')}</h3>${ser}` : ''}${reste}${regles(d, 'Conditions').length ? `<h3>${t('autresC')}</h3>${ul(regles(d, 'Conditions'))}` : ''}`;
     }
   ],
   seuils: [
@@ -219,7 +225,7 @@ const FEN = {
               .map(e => adr(e, 1) + prec(e))
               .join('')}</div>`
           : ''
-      }<h3>${t('dates')}</h3>${ru.length ? `<p class="gris">${der.slice(0, 4) < PROCH ? t('datesS', PROCH) : t('datesS2')}</p>` : ''}<ol class="ruban">${clos ? '' : `<li><b class="date">${voirL(i)}</b><span>${t('dClo')}</span></li>`}${ru.map(([a0, b0, n, e, e0]) => `<li><b class="date">${b0 ? periode(a0, b0) : jour(a0)}</b><span>${t(n)}${marque(e)}</span>${prec(e)}${e0 && e0 !== e && e0[1] && !prec(e).includes(prec(e0).slice(7, -8)) ? prec(e0) : ''}</li>`).join('')}</ol>${ul(regles(d, 'Dates'))}${dl(
+      }<h3>${t('dates')}</h3>${ru.length ? `<p class="gris">${der.slice(0, 4) < PROCH ? t('datesS', PROCH) : t('datesS2')}</p>` : ''}<ol class="ruban">${clos ? '' : `<li><b class="date">${voirL(i)}</b><span>${t(d.un ? 'facD' : 'dClo')}</span></li>`}${ru.map(([a0, b0, n, e, e0]) => `<li><b class="date">${b0 ? periode(a0, b0) : jour(a0)}</b><span>${t(n)}${marque(e)}</span>${prec(e)}${e0 && e0 !== e && e0[1] && !prec(e).includes(prec(e0).slice(7, -8)) ? prec(e0) : ''}</li>`).join('')}</ol>${ul(regles(d, 'Dates'))}${dl(
         ligne(
           'frais',
           f(d, 'frais de dossier')
@@ -259,7 +265,7 @@ const FEN = {
       if (d.pg) aj('guide-2026', d.pg);
       if (d.sg) aj('guide-2026', d.sg);
       const off = s =>
-        /^(Note|Avis|Guide du candidat|Annexe|Calendrier|Communiqué|Rapport officiel|Plateforme officielle)/i.test(s[3]) &&
+        /^(Note|Avis|Guide du candidat|Annexe|Calendrier|Communiqué|Rapport officiel|Plateforme officielle|Texte en vigueur|Répertoire officiel|Règlement officiel)/i.test(s[3]) &&
         !/priv/i.test(s[3]);
       return `<p class="note">${t('srcS')}</p><ul class="src">${[...v]
         .map(([s, p]) => {
@@ -276,7 +282,12 @@ const dureeT = v => {
   const m = /^(\d+) (ans?|mois)$/.exec(v);
   if (!m) return esc(x(v));
   const n = +m[1];
-  return k() ? (m[2] === 'mois' ? n + ' شهرا' : n === 2 ? 'سنتان' : n + ' سنوات') : fin(v);
+  return k() ? (m[2] === 'mois' ? n + ' شهرا' : n === 1 ? 'سنة واحدة' : n === 2 ? 'سنتان' : n + ' سنوات') : fin(v);
+};
+/* « 5 ans ou 6 ans » quand la durée change avec le diplôme */
+const dureeC = i => {
+  const u = [...new Set(f(F[i], 'durée').map(e => e[0]))].sort();
+  return u.length > 1 ? t('ou', parseInt(u[0]), dureeT(u[1])) : u.length ? dureeT(u[0]) : '';
 };
 const selT = i => {
   const d = F[i],
@@ -336,13 +347,15 @@ const anSpe = d => (d.ss && D.src[d.ss[0][0]][2]) || '';
 const speNote = d => (+anSpe(d) < AN ? t('speAnc', isole(esc(anSpe(d)))) : '');
 function specialites(i) {
   const d = F[i],
-    p = parSpe(i);
+    p = parSpe(i),
+    reste = d.es ? d.v.filter(v => !d.es[v[0]]).map(v => esc(nomV(v[0]))) : [];
   if (i === 'ofppt') return ofppt();
   if (CE[i] && CE[i].s.length) return centres(i);
   if (p)
     return (
       (/^site-/.test(d.ss && d.ss[0][0]) ? '' : `<p class="gris">${t('places', AN)}</p>`) +
-      p.map(([n, h]) => plier(esc(n), h)).join('')
+      p.map(([n, h]) => plier(esc(n), h)).join('') +
+      (reste.length ? `<p class="gris">${t('autV', reste.join(vg()))}</p>` : '')
     );
   if (!d.sp) return '';
   return `<ul class="cases">${d.sp.map(s => `<li>${esc(bi(s))}</li>`).join('')}</ul>${(n => n && `<p class="gris">${n}</p>`)(speNote(d))}`;

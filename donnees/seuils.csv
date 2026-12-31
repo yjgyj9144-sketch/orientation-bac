@@ -36,18 +36,18 @@ enam;2023;Sciences physiques;العلوم الفيزيائية;14,80;93
 enam;2024;Sciences physiques;العلوم الفيزيائية;16,43;93
 enam;2023;Sciences agronomiques;العلوم الزراعية;12,09;93
 enam;2024;Sciences agronomiques;العلوم الزراعية;12,02;93
-ensam;2022;Sciences mathématiques;العلوم الرياضية;12,90;93
-ensam;2023;Sciences mathématiques;العلوم الرياضية;12,25;93
-ensam;2024;Sciences mathématiques;العلوم الرياضية;12,25;93
-ensam;2022;STE, STM;العلوم والتكنولوجيات الكهربائية والميكانيكية;12,90;93
-ensam;2023;STE, STM;العلوم والتكنولوجيات الكهربائية والميكانيكية;12,25;93
-ensam;2024;STE, STM;العلوم والتكنولوجيات الكهربائية والميكانيكية;12,25;93
-ensam;2022;Sciences physiques;العلوم الفيزيائية;16,50;93
-ensam;2023;Sciences physiques;العلوم الفيزيائية;16,25;93
-ensam;2024;Sciences physiques;العلوم الفيزيائية;16,17;93
-ensam;2022;SVT, bac professionnel;علوم الحياة والأرض، البكالوريا المهنية;16,50;93
-ensam;2023;SVT, bac professionnel;علوم الحياة والأرض، البكالوريا المهنية;17,25;93
-ensam;2024;SVT, bac professionnel;علوم الحياة والأرض، البكالوريا المهنية;16,17;93
+ensam;2022;Meknès : sciences mathématiques;مكناس: العلوم الرياضية;12,90;93
+ensam;2023;Meknès : sciences mathématiques;مكناس: العلوم الرياضية;12,25;93
+ensam;2024;Meknès : sciences mathématiques;مكناس: العلوم الرياضية;12,25;93
+ensam;2022;Meknès : STE, STM;مكناس: العلوم والتكنولوجيات الكهربائية والميكانيكية;12,90;93
+ensam;2023;Meknès : STE, STM;مكناس: العلوم والتكنولوجيات الكهربائية والميكانيكية;12,25;93
+ensam;2024;Meknès : STE, STM;مكناس: العلوم والتكنولوجيات الكهربائية والميكانيكية;12,25;93
+ensam;2022;Meknès : sciences physiques;مكناس: العلوم الفيزيائية;16,50;93
+ensam;2023;Meknès : sciences physiques;مكناس: العلوم الفيزيائية;16,25;93
+ensam;2024;Meknès : sciences physiques;مكناس: العلوم الفيزيائية;16,17;93
+ensam;2022;Meknès : SVT, bac professionnel;مكناس: علوم الحياة والأرض، البكالوريا المهنية;16,50;93
+ensam;2023;Meknès : SVT, bac professionnel;مكناس: علوم الحياة والأرض، البكالوريا المهنية;17,25;93
+ensam;2024;Meknès : SVT, bac professionnel;مكناس: علوم الحياة والأرض، البكالوريا المهنية;16,17;93
 ensa;2023;Sciences mathématiques;العلوم الرياضية;12,00;93
 ensa;2024;Sciences mathématiques;العلوم الرياضية;12,00;93
 ensa;2024;STE, STM;العلوم والتكنولوجيات الكهربائية والميكانيكية;14,40;93
@@ -63,18 +63,13 @@ encg;2023;Sciences physiques, SVT, agronomiques;العلوم الفيزيائي�
 encg;2024;Sciences physiques, SVT, agronomiques;العلوم الفيزيائية والحياة والأرض والزراعية;14,00;94
 encg;2023;Économie, gestion comptable;العلوم الاقتصادية والتدبير المحاسباتي;12,00;94
 encg;2024;Économie, gestion comptable;العلوم الاقتصادية والتدبير المحاسباتي;12,00;94
-encg;2024;Bac pro commerce, comptabilité, logistique;البكالوريا المهنية: التجارة، المحاسبة، اللوجستيك;14,00;94
+encg;2024;Bac professionnel : commerce, comptabilité, logistique;البكالوريا المهنية: التجارة، المحاسبة، اللوجستيك;14,00;94
 ensck;2023;Sciences mathématiques;العلوم الرياضية;14,5;94
 ensck;2024;Sciences mathématiques;العلوم الرياضية;14,00;94
 ensck;2023;Sciences physiques;العلوم الفيزيائية;16,00;94
 ensck;2024;Sciences physiques;العلوم الفيزيائية;16,00;94
 ensck;2023;SVT;علوم الحياة والأرض;16,5;94
 ensck;2024;SVT;علوم الحياة والأرض;17,00;94
-isitt;2024;Hôtellerie : sciences économiques, management touristique;الفندقة: العلوم الاقتصادية، التدبير السياحي;12;94
-isitt;2025;Hôtellerie : sciences économiques, management touristique;الفندقة: العلوم الاقتصادية، التدبير السياحي;12;94
-isitt;2024;Tourisme : maths, physique, SVT, lettres, sciences humaines;السياحة: الرياضيات، الفيزياء، علوم الحياة، الآداب، العلوم الإنسانية;14;94
-isitt;2025;Tourisme : maths, physique, SVT, lettres, sciences humaines;السياحة: الرياضيات، الفيزياء، علوم الحياة، الآداب، العلوم الإنسانية;14;94
-isitt;2025;Tourisme : sciences économiques, management touristique;السياحة: العلوم الاقتصادية، التدبير السياحي;14;94
 itsgrt;2017;Topographie : maths, physique, SVT, technique;الطوبوغرافيا: الرياضيات، الفيزياء، علوم الحياة، التقنية;14,52;94
 itsgrt;2019;Topographie : maths, physique, SVT, technique;الطوبوغرافيا: الرياضيات، الفيزياء، علوم الحياة، التقنية;15,20;94
 itsgrt;2017;Topographie : agronomie;الطوبوغرافيا: العلوم الزراعية;10;94

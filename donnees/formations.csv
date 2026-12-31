@@ -33,7 +33,7 @@ ismac;Médias et arts;ISMAC;Institut supérieur des métiers de l'audiovisuel et
 inba;Médias et arts;INBA;Institut national des beaux-arts;المعهد الوطني للفنون الجميلة;Bac;Tétouan, Agadir, Rabat-Salé, Oujda;38;;
 esba;Médias et arts;ESBA;École supérieure des beaux-arts;المدرسة العليا للفنون الجميلة;Bac;Casablanca;39;Casablanca;
 ensad;Médias et arts;ENSAD;École nationale supérieure d'art et de design;المدرسة الوطنية العليا للفن والتصميم;Bac;Mohammedia;40;;
-esith-licence;Textile;ESITH;École supérieure des industries du textile et de l'habillement, licence professionnelle;المدرسة العليا لصناعات النسيج والألبسة;Bac;Casablanca;41;Casablanca;
+esith-licence;Textile;ESITH;École supérieure des industries du textile et de l'habillement, licence;المدرسة العليا لصناعات النسيج والألبسة، سلك الإجازة;Bac;Casablanca;41;Casablanca;
 aat;Médias et arts;AAT;Académie des arts traditionnels;أكاديمية الفنون التقليدية;Niveau bac;Casablanca;42;Casablanca;
 isitt;Tourisme et patrimoine;ISITT;Institut supérieur international de tourisme;المعهد العالي الدولي للسياحة;Bac;Tanger;43;Tanger;
 insap;Tourisme et patrimoine;INSAP;Institut national des sciences de l'archéologie et du patrimoine;المعهد الوطني لعلوم الآثار والتراث;Bac;Rabat;44;Rabat;
@@ -53,7 +53,7 @@ ifmeree-ts;Énergie et mines;IFMEREE;Institut de formation aux métiers des éne
 ismtl;Transport et logistique;ISMTL;Institut spécialisé dans les métiers du transport routier et de la logistique;المعهد المتخصص في مهن النقل الطرقي واللوجستيك;Bac ou niveau bac;voir centres.csv;71;;
 ifmbtp;Bâtiment;IFMBTP;Institut de formation aux métiers du bâtiment et des travaux publics;معهد التكوين في مهن البناء والأشغال العمومية;Bac;Fès;72;Fès;
 ismc;Médias et arts;ISMC;Institut spécialisé dans les métiers du cinéma;المعهد المتخصص في مهن السينما;Bac ou niveau bac;Ouarzazate;73;Ouarzazate;
-esith-ts;Textile;ESITH;Technicien spécialisé des industries textiles;التقني المتخصص في صناعات النسيج;Bac;Casablanca;75;Casablanca;
+esith-ts;Textile;ESITH;École supérieure des industries du textile et de l'habillement, technicien spécialisé;المدرسة العليا لصناعات النسيج والألبسة، سلك التقني المتخصص;Bac;Casablanca;75;Casablanca;
 iftl;Transport et logistique;IFTL;Institut de formation aux métiers du transport et des services logistiques;معهد التكوين في مهن النقل والخدمات اللوجستية;Bac;Nouaceur;76;Nouaceur;
 iav;Agriculture;IAV;Institut agronomique et vétérinaire Hassan II, année préparatoire;معهد الحسن الثاني للزراعة والبيطرة;Bac;Rabat;78;Rabat;
 enam;Agriculture;ENAM;École nationale d'agriculture;المدرسة الوطنية للفلاحة;Bac;Meknès;79;Meknès;
