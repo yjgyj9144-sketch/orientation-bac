@@ -2,7 +2,8 @@
 """Construit site/index.html à partir de donnees/ et site/src/.
 Ne corrige rien et n'invente rien : s'arrête si un texte n'a pas sa version arabe.
 Usage : python3 outils/construire.py"""
-import base64, gzip, json, re, subprocess, sys
+import base64, gzip, hashlib, json, re, subprocess, sys
+from collections import Counter
 from datetime import date
 from pathlib import Path
 from commun import FichierAbime, dire_et_sortir, lire, reglages, relecture, sites_https
@@ -150,11 +151,12 @@ def donnees():
         if not l or l[-1][0] != [s['Pour'], s['الفئة']]: l.append([[s['Pour'], s['الفئة']], []])
         l[-1][1].append([s['Année'], s['Seuil']]); D[s['Formation']]['sg'] = s['Page du guide']
     aide = {'logement-universitaire': {'f': {}}, 'minhaty': {'f': {}}}
+    seule = Counter(r['Formation'] for r in faits if r['Champ'] == 'durée')  # deux durées : la précision dit laquelle est laquelle
     for r in faits:
         i, c = r['Formation'], r['Champ']
         d = D.get(i) or aide.get(i)
         if not d: continue
-        d['f'].setdefault(c, []).append([tr(r['Valeur']) if c in TEXTES else r['Valeur'], '' if c == 'durée' else tr(r['Précision']),
+        d['f'].setdefault(c, []).append([tr(r['Valeur']) if c in TEXTES else r['Valeur'], '' if c == 'durée' and seule[i] < 2 else tr(r['Précision']),
                                          r['Année'], r['Source'], r['Page de la source'], certain(r)] + ([r['Rubrique']] if c == 'règle' else []))
         if c == 'séries' and r['Valeur'] and i in D and certain(r):
             l = []
@@ -214,13 +216,19 @@ def donnees():
 
 def principal():
     j = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
-    app, css, page = ((SRC / n).read_text(encoding='utf8') for n in ('app.js', 'style.css', 'gabarit.html'))
+    css, page = ((SRC / n).read_text(encoding='utf8') for n in ('style.css', 'gabarit.html'))
+    app = '\n'.join(p.read_text(encoding='utf8') for p in sorted((SRC / 'js').glob('*.js')))  # dans l'ordre des numéros
     d = donnees(); app = app.replace('@AN', d['AN'])
     page = page.replace('/*STYLE*/', css)
-    (R / 'site' / 'index.html').write_text(page.replace('/*APP*/', f'const D={j(d)};\n' + app), encoding='utf8')
+    def finir():
+        """Met le programme dans la page et l'empreinte de ce programme dans la règle de sécurité : aucun autre programme ne peut s'exécuter."""
+        code = f'const D={j(d)};\n' + app
+        empreinte = base64.b64encode(hashlib.sha256(f'\n{code}\n'.encode()).digest()).decode()
+        return page.replace('/*HACHE*/', 'sha256-' + empreinte).replace('/*APP*/', code)
+    (R / 'site' / 'index.html').write_text(finir(), encoding='utf8')
     # version en un seul fichier, photos comprises : elle s'ouvre sans connexion
     for p in d['PH'].values(): p[0] = 'data:image/webp;base64,' + base64.b64encode((R / 'site' / p[0]).read_bytes()).decode()
-    seul = page.replace('/*APP*/', f'const D={j(d)};\n' + app); (R / 'site' / 'reperes-post-bac.html').write_text(seul, encoding='utf8')
+    seul = finir(); (R / 'site' / 'reperes-post-bac.html').write_text(seul, encoding='utf8')
     print(f"site/index.html construit ; version en un seul fichier : {len(seul.encode()) // 1024} Ko ; {len(d['F'])} formations")
 
 if __name__ == '__main__':

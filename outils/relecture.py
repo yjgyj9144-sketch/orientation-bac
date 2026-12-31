@@ -91,7 +91,7 @@ def textes():
         const v=new Function(s.slice(a,b+1).join('\\n')+'\\nreturn '+n)();const p=(f,r)=>{if(typeof f==='string'&&typeof r==='string'){if(f.trim())o.push([f,r])}else if(Array.isArray(f)&&Array.isArray(r))f.forEach((x,i)=>p(x,r[i]))};
         for(const k in v)if(Array.isArray(v[k])&&v[k].length===2)p(v[k][0],v[k][1])}
       console.log(JSON.stringify(o))"""
-    o = json.loads(subprocess.run(['node', '-e', js, str(R / 'site/src/app.js')], capture_output=True, text=True, check=True).stdout)
+    o = json.loads(subprocess.run(['node', '-e', js, str(R / 'site/src/js/1-textes.js')], capture_output=True, text=True, check=True).stdout)
     an = lambda t: re.sub(r'<[^>]+>', '', t.replace('@AN', AN)).replace('\u00a0', ' ')
     return [(an(f), an(a)) for f, a in o]
 
