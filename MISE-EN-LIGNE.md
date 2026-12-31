@@ -23,7 +23,7 @@ Les deux premières lignes sont indispensables. Une date fausse peut coûter une
 ## 3. Comment faire, le jour où vous l'autorisez
 Le plus simple est GitHub Pages, gratuit, avec le compte qui existe déjà.
 1. Vous écrivez votre accord.
-2. J'ajoute au dépôt un programme qui publie seulement `index.html` et ses photos.
+2. J'ajoute au dépôt un programme qui publie seulement `index.html`, ses photos et les pages faites par `node outils/pages.js` : une page simple par école et par langue, pour que les moteurs de recherche trouvent les écoles.
 3. Sur GitHub, vous ouvrez Settings, puis Pages, et vous choisissez « GitHub Actions ».
 4. Nous ouvrons l'adresse sur deux téléphones, en arabe et en français, et nous touchons les liens officiels.
 

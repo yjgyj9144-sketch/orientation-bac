@@ -37,6 +37,16 @@ Pour la personne qui s'occupe des données. Il faut un tableur et un compte GitH
 
 L'exemple montre la forme. Ce n'est pas une vraie date.
 
+**Bac demandé : n'écrire que les séries nommées dans l'avis.** Si l'avis dit seulement « bac scientifique », écrire ces mots dans « Précision ». Ajouter une seconde ligne « séries » avec les séries en doute, le statut « Incertaine » et une « Précision » vide : le site les nomme sous « L'avis ne précise pas si ces bacs sont acceptés ».
+
+**Âge.** Si l'avis ne fixe aucune limite, écrire le champ « âge libre ». « Moins de 25 ans » s'écrit 24, avec « Moins de 25 ans … » dans « Précision ».
+
+**Date écrite de deux façons.** Garder la plus proche, et citer les mots de l'avis dans « Précision ».
+
+**Photo.** Une école dont le métier est loin de la photo de son domaine a la sienne : son identifiant dans la colonne « Écoles » de `photos.csv`.
+
+**Texte de loi ou répertoire.** Dans `sources.csv`, la nature « Texte en vigueur », « Répertoire officiel » ou « Règlement officiel » évite que le site le présente comme un ancien avis.
+
 Quand l'avis donne une date de concours sans dire si l'épreuve est écrite ou orale : champ « concours début », et « concours fin » s'il dure plusieurs jours. Quand deux avis parlent de deux spécialités différentes, écrire la spécialité au début de « Précision », pour l'ouverture comme pour la clôture : le site montre alors les deux.
 
 Deux champs donnent une adresse. « adresse de candidature » : la page où l'élève s'inscrit. « site officiel » : le site de l'école, ou de l'administration qui la gère ; il faut alors le dire dans « Précision ». Quand cette adresse est remplie, la phrase « À voir sur le site officiel de l'école » devient un lien. Sans cette adresse, la phrase ouvre la liste des sites, ville par ville (`adresses.csv`), ou le site d'inscription.
