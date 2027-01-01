@@ -321,5 +321,5 @@ const lieux = i => {
     l = F[i].v,
     z = zonee(i);
   if (!d.v.length) return '';
-  return `${z && !d.un ? `<p class="note">${t(CE[i].r)}</p>` : ''}${relief(l, { fen: true })}${i === 'ofppt' ? lienF('spe', 'ofBtn') : z && !d.un ? lienF(CE[i].s.length ? 'spe' : 'carte', CE[i].s.length ? 'vCen' : 'vProv') : ''}${listeV(i, l)}${d.ad ? `<p>${esc(bi(d.ad))}</p>` : ''}`;
+  return `${z && !d.un ? `<p class="note">${t(CE[i].r)}</p>` : ''}${relief(l, { fen: true })}${i === 'ofppt' ? lienF('spe', 'ofBtn') : z && !d.un ? lienF(CE[i].s.length ? 'spe' : 'carte', CE[i].s.length ? 'vCen' : 'vProv') : ''}${listeV(i, l)}${d.ad ? `<p>${esc(bi(d.ad))}</p>` : ''}${d.un ? ul(regles(d, 'Où étudier')) : ''}`;
 };

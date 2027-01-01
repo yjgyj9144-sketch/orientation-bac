@@ -142,7 +142,7 @@ Avant minuit. Après les résultats de la session normale, mais avant ceux du ra
 Liste principale;;اللائحة الرئيسية
 Dernier tour, sur place, de 9 h à 11 h : MPSI le 21 septembre, PCSI et TSI le 22, ECS et ECT le 23;;الدور الأخير، حضوريا، من 9:00 إلى 11:00: MPSI يوم 21 شتنبر، PCSI وTSI يوم 22، ECS وECT يوم 23
 Un élève reçu au rattrapage peut entrer par la liste d'attente, à condition d'avoir candidaté avant la clôture;;يمكن للناجح في الدورة الاستدراكية الولوج عبر لائحة الانتظار، بشرط أن يكون قد ترشح قبل الإغلاق
-En liste d'attente, cliquer sur « se préinscrire » à chaque tour : le clic ne s'annule pas;;في لائحة الانتظار، يجب الضغط على « التسجيل القبلي » في كل دور: لا يمكن التراجع عن الضغط
+En liste d'attente, cliquer sur « se préinscrire » à chaque tour : le clic ne s'annule pas;;في لائحة الانتظار، اضغط على «التسجيل القبلي» (se préinscrire) في كل دورة: لا يمكن إلغاء هذا الضغط
 En 2026 : 17-18 juillet, 1er-2 septembre, 12-14 septembre;;في 2026: 17 و18 يوليوز، 1 و2 شتنبر، من 12 إلى 14 شتنبر
 Mention assez bien exigée, sauf séries SM, STE et STM;;تُشترط ميزة مستحسن، ما عدا شعبة العلوم الرياضية وشعبة العلوم والتكنولوجيات
 À la fin de septembre 2026;;عند متم شتنبر 2026
@@ -176,7 +176,7 @@ Moins de 5/20 à l'écrit;;أقل من 5/20 في الكتابي
 Bac non exigé : niveau deuxième année du bac;;البكالوريا غير مطلوبة: مستوى السنة الثانية بكالوريا
 Au 30 septembre 2026;;في 30 شتنبر 2026
 Minuit. Techniciens : 6 juillet, par courriel;;منتصف الليل. التقنيون: 6 يوليوز، بالبريد الإلكتروني
-Topographie 33, électromécanique et systèmes automatisés 33;;الطبوغرافيا 33، الكهروميكانيك والأنظمة الآلية 33
+Topographie 33, électromécanique et systèmes automatisés 33;;الطبوغرافيا 33، الكهروميكانيك والأنظمة الذاتية 33
 Sur dossier, sans épreuve pour les bacheliers;;بناء على الملف، دون اختبار لحاملي البكالوريا
 Au début de la formation;;عند بداية التكوين
 DH, non remboursables;;درهم، لا تُسترجع
@@ -1152,3 +1152,82 @@ Dont 10 places militaires;;منها 10 مقاعد عسكرية
 Choisir plus d'un institut ou plus d'une spécialité, ou n'en choisir aucun, annule la candidature;;اختيار أكثر من معهد أو أكثر من شعبة، أو عدم تحديد الاختيار، يلغي الترشيح
 Un dossier auquel il manque un papier est annulé;;يلغى كل ملف تنقصه وثيقة
 Transport et assistance sanitaire : permis de conduire B ou C obligatoire;;النقل والإسعاف الصحي: رخصة السياقة من نوع «ب» أو «س» إجبارية
+Après la clôture, les choix et leur ordre ne peuvent plus changer;;بعد انتهاء أجل الترشيح، لا يمكن تغيير الاختيارات ولا ترتيبها
+Après la clôture, les choix ne peuvent plus changer;;بعد انتهاء أجل الترشيح، لا يمكن تغيير الاختيارات
+Admis : déposer son dossier à l'école dans le délai, sinon la place est donnée à un autre;;على المقبول إيداع ملف التسجيل بالمدرسة داخل الأجل، وإلا مُنح مقعده لغيره
+Admis : déposer l'original du bac dans le délai, sinon la place est donnée à un autre;;على المقبول إيداع أصل البكالوريا داخل الأجل، وإلا مُنح مقعده لغيره
+Pour améliorer son choix : cliquer sur « تحسين الاختيار » sur la plateforme;;لتحسين الاختيار: اضغط على زر «تحسين الاختيار» في المنصة
+D'autres listes d'attente peuvent sortir : regarder souvent www.cursussup.gov.ma;;قد تعلن لوائح انتظار إضافية: راجع www.cursussup.gov.ma بانتظام
+Choisir la langue de l'écrit dès l'inscription en ligne;;اختر لغة الاختبار الكتابي عند التسجيل الإلكتروني
+Lycée militaire (Kénitra, Ifrane) : c'est la province de la famille qui compte;;الثانوية العسكرية بالقنيطرة وإفران: يعتمد إقليم سكن العائلة
+Filières « sans tronc commun » : ouvertes à tous, quelle que soit la province du bac;;المسالك «بدون جذع مشترك» مفتوحة للجميع مهما كان إقليم البكالوريا
+Après la confirmation en ligne, plus rien ne peut être changé;;بعد تأكيد التسجيل الإلكتروني، لا يمكن تغيير أي شيء
+Une information fausse annule la candidature;;كل معلومة خاطئة تلغي الترشيح
+Pas de convocation : la liste publiée sur ispits.sante.gov.ma en tient lieu;;لا تُرسل استدعاءات: اللائحة المنشورة في ispits.sante.gov.ma تقوم مقامها
+Admis : déposer son dossier dans les 5 jours à partir de la rentrée, sinon la place va à la liste d'attente;;على المقبول إيداع ملف التسجيل داخل 5 أيام ابتداء من أول يوم للدخول، وإلا مُنح مقعده للائحة الانتظار
+Pas de convocation : la liste publiée sur www.sante.gov.ma en tient lieu;;لا تُرسل استدعاءات: اللائحة المنشورة في www.sante.gov.ma تقوم مقامها
+Nationalité marocaine exigée;;الجنسية المغربية شرط
+Admis : rejoindre l'institut dans les 5 jours après la rentrée, sinon la place va à la liste d'attente;;على المقبول الالتحاق بالمعهد داخل 5 أيام من تاريخ الدخول، وإلا مُنح مقعده للائحة الانتظار
+Un seul institut, un seul niveau, une seule spécialité : en choisir plusieurs, ou oublier de choisir, annule la candidature;;معهد واحد وسلك واحد وشعبة واحدة: اختيار أكثر من واحد أو نسيان الاختيار يلغي الترشيح
+Une information manquante ou peu précise fait rejeter la candidature;;كل معلومة ناقصة أو غير دقيقة تؤدي إلى رفض الترشيح
+Dates du paiement, de l'écrit et de l'oral : publiées plus tard sur www.groupeiscae.ma;;تواريخ الأداء والاختبارين الكتابي والشفوي تنشر لاحقا في www.groupeiscae.ma
+Bac français ou étranger : ajouter ses notes par le lien reçu par courriel, après les résultats;;بكالوريا فرنسية أو أجنبية: أضف نقطك بعد النتائج عبر الرابط الذي يصلك بالبريد الإلكتروني
+Première liste le 9 à 11 h, deuxième le 14 à 11 h;;اللائحة الأولى يوم 9 على الساعة 11، والثانية يوم 14 على الساعة 11
+Nationalité marocaine, ou autorisation de l'AMCI pour les étrangers;;الجنسية المغربية، أو ترخيص الوكالة المغربية للتعاون الدولي بالنسبة للأجانب
+Bac étranger : déposer un dossier à l'institut avant la date limite;;بكالوريا أجنبية: إيداع ملف بالمعهد قبل آخر أجل
+Regarder souvent son courriel et la plateforme pendant tout le concours;;راجع بريدك الإلكتروني والمنصة بانتظام طيلة مراحل المباراة
+Résultats et dates d'inscription des admis : sur concours-istp.mtpnet.gov.ma;;النتائج وتواريخ تسجيل المقبولين: في concours-istp.mtpnet.gov.ma
+Être célibataire, de nationalité marocaine et sans condamnation judiciaire;;عازب أو عازبة، من جنسية مغربية وبدون سوابق عدلية
+Être apte au service à la mer;;القدرة على الخدمة في البحر
+Bonne audition exigée;;يشترط سمع جيد
+La convocation arrive par SMS et par courriel;;يصل الاستدعاء برسالة نصية وبالبريد الإلكتروني
+Adresse électronique active obligatoire : la convocation arrive par courriel;;بريد إلكتروني مشغل إجباري: يصل الاستدعاء عن طريقه
+Déposer soi-même le dossier au service de police proche de chez soi : par la poste, il est refusé;;إيداع الملف شخصيا لدى مصلحة الأمن القريبة من السكن: الملف المرسل بالبريد مرفوض
+Se présenter à un seul concours de police : une seule candidature est acceptée;;الترشح لمباراة واحدة فقط من مباريات الأمن الوطني: لا يقبل سوى ملف واحد
+Convocation à télécharger sur le site du concours, après un courriel ou un SMS;;الاستدعاء يُحمل من موقع المباراة بعد التوصل ببريد إلكتروني أو رسالة نصية
+Questionnaire médical : à remplir une seule fois sur le site et à imprimer. Il est demandé après l'écrit;;الاستبيان الطبي: يملأ مرة واحدة في الموقع ويطبع، ويُطلب بعد الاختبار الكتابي
+Choisir une seule ville et une seule filière : le choix est définitif, et le concours se passe dans cette ville;;اختر مدينة واحدة ومسلكا واحدا: الاختيار نهائي، وتجرى المباراة في تلك المدينة
+Payer les 500 DH à la banque, par versement ou virement ordinaire : ni espèces, ni application mobile;;يؤدى مبلغ 500 درهم في البنك بإيداع أو تحويل عادي، لا نقدا ولا عبر تطبيق الهاتف
+Écrire le numéro de la carte nationale du candidat sur l'ordre de paiement;;اكتب رقم البطاقة الوطنية للمترشح في أمر الأداء
+Un seul paiement suffit pour se présenter en licence et en technicien spécialisé;;أداء واحد يكفي للترشح للإجازة وللتقني المتخصص معا
+Pas de convocation : la liste publiée sur insap.ac.ma en tient lieu;;لا تُرسل استدعاءات: اللائحة المنشورة في insap.ac.ma تقوم مقامها
+Externat : logement à demander sur logement.onousc.ma;;النظام خارجي: يُطلب السكن عبر logement.onousc.ma
+"Liste des convoqués sur www.isitt.ma ; la convocation se retire à l'institut le jour du concours";;لائحة المستدعين في www.isitt.ma، ويُسحب الاستدعاء من المعهد يوم المباراة
+La convocation arrive par courriel, avec le lieu de l'écrit;;يصل الاستدعاء بالبريد الإلكتروني ويحدد مكان الاختبار الكتابي
+"Cours en français ; certains modules en arabe et en anglais";;الدراسة بالفرنسية، وبعض الوحدات بالعربية والإنجليزية
+Liste des candidats retenus pour l'écrit : sur isic.ac.ma;;لائحة المقبولين لاجتياز الاختبار الكتابي: في isic.ac.ma
+En 2026 : 17-18 juillet (inscription 23-31 juillet), 1er-2 septembre (inscription 8-11 septembre), 12-14 septembre (inscription 17-19 septembre);;في 2026: 17 و18 يوليوز (التسجيل من 23 إلى 31 يوليوز)، 1 و2 شتنبر (التسجيل من 8 إلى 11 شتنبر)، من 12 إلى 14 شتنبر (التسجيل من 17 إلى 19 شتنبر)
+Inscription manquée : elle peut se rattraper au dernier tour, s'il reste des places;;من فاته التسجيل يمكنه التدارك في الدورة الأخيرة إذا بقيت مقاعد شاغرة
+En 2026 : du 12 au 14 septembre;;في 2026: من 12 إلى 14 شتنبر
+Un inscrit absent du centre au jour fixé est rayé de la liste;;يشطب على كل مسجل لم يلتحق بالمركز في اليوم المحدد
+En 2026 : 12 septembre à midi;;في 2026: 12 شتنبر عند منتصف النهار
+Se retirer définitivement ferme toutes les classes préparatoires publiques;;الانسحاب النهائي يمنع من التسجيل في جميع الأقسام التحضيرية العمومية
+Bac étranger préparé dans une mission au Maroc : dossier à envoyer sur www.cpge.ac.ma;;بكالوريا أجنبية محضرة بمؤسسة للبعثات بالمغرب: يُرسل الملف عبر www.cpge.ac.ma
+Les listes d'attente ont chacune leur dernier jour d'inscription;;لكل لائحة انتظار آخر يوم للتسجيل
+En 2026 : 4 septembre, 11 septembre, 21 septembre, puis du 24 au 29 septembre;;في 2026: 4 شتنبر، 11 شتنبر، 21 شتنبر، ثم من 24 إلى 29 شتنبر
+Étranger avec un bac étranger : dossier à déposer à l'AMCI;;أجنبي حاصل على بكالوريا أجنبية: يقدم الملف إلى الوكالة المغربية للتعاون الدولي
+Pas de convocation : la liste publiée sur www.edhh.ma en tient lieu;;لا تُرسل استدعاءات: اللائحة المنشورة في www.edhh.ma تقوم مقامها
+En 2026 : listes du 11 et du 14 juillet;;في 2026: لائحتا 11 و14 يوليوز
+Il faut réussir la récitation du Coran pour passer l'écrit;;يجب النجاح في استظهار القرآن الكريم لاجتياز الاختبار الكتابي
+En 2026 : 22 juillet, récitation à 9 h, écrit à 15 h;;في 2026: 22 يوليوز، الاستظهار على الساعة 9 والكتابي على الساعة 15
+Une information fausse ou manquante annule la candidature;;كل معلومة خاطئة أو ناقصة تلغي الترشيح
+Une pièce manquante ou un faux numéro Massar fait supprimer la candidature;;نقص وثيقة أو رقم مسار خاطئ يؤدي إلى حذف الترشيح
+Jour de l'entretien : publié plus tard sur la plateforme, pour chaque institut;;يوم المقابلة: ينشر لاحقا في المنصة حسب كل معهد
+Technicien vétérinaire spécialisé : les cours sont en espagnol, avec des leçons de langue;;تقني بيطري متخصص: الدروس بالإسبانية مع دعم لغوي
+Le dossier papier doit être complet et arriver avant la clôture, sinon la candidature est rejetée;;يجب أن يكون الملف الورقي كاملا وأن يصل قبل انتهاء الأجل، وإلا رُفض الترشيح
+Pas de convocation : la liste publiée sur www.i2s.uh1.ac.ma en tient lieu;;لا تُرسل استدعاءات: اللائحة المنشورة في www.i2s.uh1.ac.ma تقوم مقامها
+Entraînement sportif : 24 et 25. Management et technologie du sport : 24 et 26;;التدريب الرياضي: 24 و25. تدبير الرياضة وتكنولوجيا الرياضة: 24 و26
+Mettre toutes les pièces dans un seul PDF, dans l'ordre demandé : s'il en manque une, le dossier est rejeté;;اجمع كل الوثائق في ملف PDF واحد وبالترتيب المطلوب: الملف الناقص مرفوض
+Bac d'une mission étrangère : envoyer ses notes à l'adresse écrite dans l'avis, dès les résultats;;بكالوريا البعثات الأجنبية: أرسل نقطك إلى العنوان المكتوب في الإعلان فور صدور النتائج
+Convocation à télécharger sur la plateforme : un courriel prévient quand elle est prête;;الاستدعاء يُحمل من المنصة بعد التوصل ببريد إلكتروني
+Pratique sportive à prouver;;يجب إثبات ممارسة رياضية سابقة
+Pas de convocation : la liste publiée sur www.irfc.ma en tient lieu;;لا تُرسل استدعاءات: اللائحة المنشورة في www.irfc.ma تقوم مقامها
+Demander à l'institut comment déposer le dossier avant de l'envoyer;;اسأل المعهد عن طريقة إيداع الملف قبل إرساله
+Dossier en ligne : une pièce manquante élimine le candidat;;الملف الإلكتروني: نقص وثيقة واحدة يؤدي إلى الإقصاء
+Technicien, et préparateur en pharmacie : test psychotechnique, organisé en quatre sessions nationales;;التقني ومحضر الأدوية: اختبار نفسي تقني ينظم في أربع دورات وطنية
+Technicien : test psychotechnique, organisé en quatre sessions nationales;;التقني: اختبار نفسي تقني ينظم في أربع دورات وطنية
+Ambulancier : permis de conduire depuis plus d'un an;;سائق سيارة الإسعاف: رخصة سياقة منذ أكثر من سنة
+Moniteur d'équitation : certificat médical d'aptitude;;مدرب الفروسية: شهادة طبية تثبت القدرة على ممارستها
+Bac étranger passé hors du Maroc : choisir un groupe de villes, sans pouvoir le changer après la clôture;;بكالوريا أجنبية محصل عليها خارج المغرب: اختر مجموعة مدن واحدة، ولا يمكن تغييرها بعد انتهاء الأجل
+Moniteur d'auto-école : permis B depuis au moins 2 ans et casier judiciaire de moins de 3 mois;;مدرب تعليم السياقة: رخصة سياقة من نوع «ب» منذ سنتين على الأقل وسجل عدلي لا يتجاوز 3 أشهر
+Bac étranger passé hors du Maroc : choisir librement ses facultés, sans pouvoir en changer après la clôture;;بكالوريا أجنبية محصل عليها خارج المغرب: اختر الكليات بحرية، ولا يمكن تغييرها بعد انتهاء الأجل

@@ -36,6 +36,7 @@ sof-marine;Le jour de l'épreuve;Tenue de sport;لوازم الرياضة;2026;a
 fa-officiers;Pour se porter candidat;Adresse électronique et code Massar exacts : la convocation arrive par courriel;بريد إلكتروني ورمز مسار صحيحان: الاستدعاء يصل بالبريد الإلكتروني;2026;avis-2026-fa-officiers;2
 fa-officiers;Le jour de l'épreuve;Tenue de sport;لوازم الرياضة;2026;avis-2026-fa-officiers;2
 sof-terre;Le jour de l'épreuve;Tenue de sport;لوازم الرياضة;2026;avis-2026-sof-terre;1
+sof-terre;Pour se porter candidat;Adresse électronique et code Massar exacts : la convocation arrive par courriel;بريد إلكتروني ورمز مسار صحيحان: الاستدعاء يصل بالبريد الإلكتروني;2026;avis-2026-sof-terre;1
 fa-mokhaznis;Pour se porter candidat;Carte nationale d'identité;البطاقة الوطنية للتعريف;2026;avis-2026-fa-mokhaznis;1
 fa-mokhaznis;Pour se porter candidat;Attestation de niveau scolaire, certifiée par la direction provinciale de l'Éducation nationale;شهادة تثبت المستوى الدراسي مصادق عليها من طرف المديرية الإقليمية للتربية الوطنية;2026;avis-2026-fa-mokhaznis;1
 fa-mokhaznis;Pour se porter candidat;Certificat médical avec la taille et le poids, délivré par un médecin agréé;شهادة طبية تثبت القامة والوزن مسلمة من طرف طبيب معتمد;2026;avis-2026-fa-mokhaznis;1
@@ -48,6 +49,8 @@ police;Pour se porter candidat;Copie du diplôme exigé;نسخة من الشها
 police;Pour se porter candidat;Copie du relevé de notes;نسخة من بيان النقط;2026;avis-2026-police;3
 police;Pour se porter candidat;Copie de la carte nationale d'identité électronique;نسخة للبطاقة الوطنية للتعريف الإلكترونية;2026;avis-2026-police;3
 police;Pour se porter candidat;Après le service militaire : attestation;بعد أداء الخدمة العسكرية: شهادة مسلمة من الجهات المختصة;2026;avis-2026-police;3
+police;Le jour de l'épreuve;Convocation imprimée, avec l'engagement signé;الاستدعاء مطبوعا مع الالتزام الموقع;2026;avis-2026-police;3
+police;Le jour de l'épreuve;Carte nationale d'identité électronique;البطاقة الوطنية للتعريف الإلكترونية;2026;avis-2026-police;3
 isic;Pour se porter candidat;Bac de l'année du concours : relevé de notes de l'examen régional;بكالوريا سنة المباراة: كشف نقط الامتحان الجهوي;2026;avis-2026-isic;1
 isic;Pour se porter candidat;Bac de l'année précédente : relevés régional et national, et baccalauréat;بكالوريا السنة السابقة: كشف نقط الامتحانين الجهوي والوطني وشهادة البكالوريا;2026;avis-2026-isic;1
 isic;Pour se porter candidat;Copie de la carte nationale d'identité;نسخة من البطاقة الوطنية للتعريف;2026;avis-2026-isic;1
@@ -83,9 +86,11 @@ iscae;Pour se porter candidat;Si présélectionné, en un seul PDF : copie de la
 iscae;Le jour de l'épreuve;Carte nationale d'identité;البطاقة الوطنية للتعريف;2026;avis-2026-iscae;1
 inau;Le jour de l'épreuve;Convocation imprimée depuis le site;الاستدعاء مطبوعا من الموقع;2026;avis-2026-inau;2
 inau;Le jour de l'épreuve;À l'oral : carte nationale d'identité;في الاختبار الشفوي: البطاقة الوطنية للتعريف;2026;avis-2026-inau;2
+inau;Le jour de l'épreuve;Reçu du virement de 100 DH, à garder aussi pour l'inscription;وصل تحويل 100 درهم، ويُحتفظ به أيضا للتسجيل;2026;avis-2026-inau;1
 ispits;Pour s'inscrire, si admis;Copie de la carte nationale d'identité électronique;نسخة للبطاقة الوطنية للتعريف الإلكترونية;2026;note-2026-ispits;3
 ispits;Pour s'inscrire, si admis;Baccalauréat original;شهادة البكالوريا الأصلية;2026;note-2026-ispits;3
 ispits;Pour s'inscrire, si admis;Relevé de notes original du bac, délivré par l'académie;كشف نقط البكالوريا الأصلي مسلم من الأكاديمية الجهوية;2026;note-2026-ispits;3
+ispits;Le jour de l'épreuve;Formulaire de candidature imprimé;استمارة الترشيح مطبوعة;2026;note-2026-ispits;2
 ifps;Pour se porter candidat;Copie de la carte nationale d'identité électronique;نسخة من البطاقة الوطنية للتعريف الإلكترونية;2025;note-2025-ifps;2
 ifps;Pour se porter candidat;Certificat de scolarité original : année terminale complète (élève du privé : attestation de l'académie ou de la direction provinciale), ou copie du certificat de qualification professionnelle;شهادة مدرسية أصلية تثبت إتمام السنة الختامية من البكالوريا (التعليم الخاص: شهادة من الأكاديمية أو المديرية الإقليمية)، أو نسخة من شهادة التأهيل المهني;2025;note-2025-ifps;2
 ifps;Pour se porter candidat;Relevé de notes de la terminale, délivré par l'académie ou la direction provinciale;كشف نقط السنة الختامية مسلم من الأكاديمية أو المديرية الإقليمية;2025;note-2025-ifps;2
@@ -144,9 +149,23 @@ irtsef;Pour se porter candidat;Carte nationale d'identité;البطاقة الو
 irtsef;Pour se porter candidat;Relevé de notes global, régional et national;بيان النقط الإجمالي، الجهوي والوطني;2026;avis-2026-irtsef;1
 irtsef;Pour se porter candidat;Baccalauréat;شهادة البكالوريا;2026;avis-2026-irtsef;1
 irtsef;Pour se porter candidat;Certificat médical d'aptitude au métier, avec la taille, la vue et l'audition;شهادة طبية تثبت القدرة البدنية على مزاولة المهنة، وفيها الطول وحدة البصر وقوة السمع;2026;avis-2026-irtsef;1
+irtsef;Pour s'inscrire, si admis;Déclaration sur l'honneur légalisée : les informations données sont exactes;تصريح بالشرف مصادق عليه بصحة المعلومات المقدمة;2026;avis-2026-irtsef;1
 itsmaer;Pour se porter candidat;Copie scannée de l'original du baccalauréat;نسخة ممسوحة ضوئيا من أصل شهادة البكالوريا;2026;avis-2026-itsmaer;1
 itsmaer;Pour se porter candidat;Copie scannée des relevés de notes, national et régional;نسخة ممسوحة ضوئيا من بياني النقط، الوطني والجهوي;2026;avis-2026-itsmaer;1
 itsmaer;Pour se porter candidat;Copie scannée de l'extrait d'acte de naissance de moins de 3 mois, avec le nom en arabe et en français;نسخة ممسوحة ضوئيا من رسم الولادة لا تتعدى 3 أشهر، وفيها الاسم بالعربية والفرنسية;2026;avis-2026-itsmaer;1
 itsmaer;Pour se porter candidat;Copie scannée de la carte nationale d'identité;نسخة ممسوحة ضوئيا من البطاقة الوطنية للتعريف;2026;avis-2026-itsmaer;1
+itsmaer;Pour se porter candidat;Formulaire d'inscription rempli en ligne, imprimé et validé;استمارة التسجيل المملوءة إلكترونيا، مطبوعة ومصادق عليها;2026;avis-2026-itsmaer;1
 itshm;Pour se porter candidat;Fiche de candidature pré-remplie, à télécharger sur la plateforme et à joindre au dossier;بطاقة الترشيح المملوءة مسبقا، تُحمل من المنصة وترفق بالملف;2026;avis-2026-itshm;1
 itsgrt;Pour se porter candidat;Fiche de candidature pré-remplie, à télécharger sur la plateforme et à joindre au dossier;بطاقة الترشيح المملوءة مسبقا، تُحمل من المنصة وترفق بالملف;2026;avis-2026-itsgrt;1
+esith-licence;Pour se porter candidat;Certificat de scolarité de la deuxième année du bac;شهادة مدرسية للسنة الثانية بكالوريا;2026;site-esith-2026;
+esith-licence;Pour se porter candidat;Une photo récente;صورة شمسية حديثة;2026;site-esith-2026;
+esith-licence;Pour se porter candidat;Relevés de notes des trois années du lycée;بيانات نقط السنوات الثلاث للتعليم الثانوي;2026;site-esith-2026;
+esith-licence;Pour se porter candidat;Copie de la carte nationale d'identité;نسخة من البطاقة الوطنية للتعريف;2026;site-esith-2026;
+esith-licence;Pour se porter candidat;Reçu du paiement de 500 DH;وصل أداء 500 درهم;2026;site-esith-2026;
+esith-licence;Pour se porter candidat;Après les résultats du bac : notes de l'examen national;بعد نتائج البكالوريا: نقط الامتحان الوطني;2026;site-esith-2026;
+esith-ts;Pour se porter candidat;Certificat de scolarité de la deuxième année du bac;شهادة مدرسية للسنة الثانية بكالوريا;2026;site-esith-ts-2026;
+esith-ts;Pour se porter candidat;Une photo récente;صورة شمسية حديثة;2026;site-esith-ts-2026;
+esith-ts;Pour se porter candidat;Relevés de notes des trois années du lycée;بيانات نقط السنوات الثلاث للتعليم الثانوي;2026;site-esith-ts-2026;
+esith-ts;Pour se porter candidat;Copie de la carte nationale d'identité;نسخة من البطاقة الوطنية للتعريف;2026;site-esith-ts-2026;
+esith-ts;Pour se porter candidat;Reçu du paiement de 500 DH;وصل أداء 500 درهم;2026;site-esith-ts-2026;
+esith-ts;Pour se porter candidat;Après les résultats du bac : notes de l'examen national;بعد نتائج البكالوريا: نقط الامتحان الوطني;2026;site-esith-ts-2026;

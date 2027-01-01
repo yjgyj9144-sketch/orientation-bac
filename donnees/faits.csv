@@ -15,11 +15,16 @@ encg;liste d'attente fin;2026-08-07;;2026;note-2026-encg;6;1;Année précédente
 encg;places;5100;Première année, 13 écoles;2026;note-2026-encg;2;1;Année précédente;4 850 (page 94);7;Changé depuis;Œil et machine;;
 encg;adresse de candidature;www.cursussup.gov.ma;;2026;note-2026-encg;5;1;Année précédente;www.cursussup.gov.ma;7;Identique;Œil et machine;;
 encg;sélection;75 % examen national + 25 % examen régional;Présélection, puis test TAFEM;2026;note-2026-encg;7;1;Année précédente;75 % examen national + 25 % examen régional;7;Identique;Œil, deux fois;;
+encg;règle;Admis : déposer son dossier à l'école dans le délai, sinon la place est donnée à un autre;;2026;note-2026-encg;6;1;Année précédente;;;Absent du guide;Œil, deux fois;;Après les résultats
 encg;règle;Un choix obtenu annule tous les choix classés après lui;;2026;note-2026-encg;6;1;Année précédente;;7;Absent du guide;Œil et machine;;Après les résultats
 encg;règle;Pour améliorer son choix : cliquer sur « تحسين الاختيار » et déposer son dossier dans l'école déjà obtenue;;2026;note-2026-encg;6;1;Année précédente;;7;Absent du guide;Œil et machine;;Après les résultats
+encg;règle;D'autres listes d'attente peuvent sortir : regarder souvent www.cursussup.gov.ma;;2026;note-2026-encg;6;1;Année précédente;;;Absent du guide;Œil, deux fois;;Après les résultats
 encg;règle;Sans classement, la plateforme applique son propre ordre;;2026;note-2026-encg;6;1;Année précédente;;7;Absent du guide;Œil et machine;;Candidature
+encg;règle;Après la clôture, les choix et leur ordre ne peuvent plus changer;;2026;note-2026-encg;5;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
 encg;qui peut déposer;Élève inscrit en terminale, ou bachelier de l'année précédente;Il n'est pas nécessaire d'avoir déjà ses résultats du bac;2026;note-2026-encg;4;1;Année précédente;;7;Absent du guide;Œil et machine;;
 encg;âge libre;Pas de limite d'âge dans l'avis officiel;;2026;note-2026-encg;4;1;Année précédente;;;Absent du guide;Œil et machine;;
+encg;règle;Lycée militaire (Kénitra, Ifrane) : c'est la province de la famille qui compte;;2026;note-2026-encg;8;1;Année précédente;;;Absent du guide;Œil, deux fois;;Où étudier
+encg;règle;Bac étranger passé hors du Maroc : choisir un groupe de villes, sans pouvoir le changer après la clôture;;2026;note-2026-encg;9;1;Année précédente;;;Absent du guide;Œil, deux fois;;Où étudier
 ensa;durée;5 ans;;2026;note-2026-ensa;2;1;Année précédente;5 ans;8;Identique;Œil et machine;;
 ensa;séries;SM-A, SM-B, SP, SVT, SAGR, STE, STM, PRO-AERO, PRO-FABM, PRO-MAIN, PRO-ELEC, PRO-MIR, PRO-SEN, PRO-AUTO, PRO-STRM, PRO-DESB, PRO-CHAN, PRO-LOG, PRO-ENR;;2026;note-2026-ensa;3;1;Année précédente;SM-A, SM-B, SP, SVT, SAGR, STE, STM, PRO-AERO, PRO-FABM, PRO-MAIN, PRO-ELEC, PRO-MIR, PRO-SEN, PRO-AUTO, PRO-STRM, PRO-DESB, PRO-CHAN, PRO-LOG, PRO-ENR;8;Identique;Œil et machine;;
 ensa;année du bac;Année du concours ou année précédente;En 2026 : bac 2026 ou 2025;2026;note-2026-ensa;3;1;Année précédente;Année du concours ou année précédente;8;Identique;Œil et machine;;
@@ -36,11 +41,16 @@ ensa;liste d'attente fin;2026-08-07;;2026;note-2026-ensa;5;1;Année précédente
 ensa;places;4520;Première année;2026;note-2026-ensa;7;1;Année précédente;;;Non comparé;Œil et machine;;
 ensa;adresse de candidature;www.cursussup.gov.ma;;2026;note-2026-ensa;3;1;Année précédente;www.cursussup.gov.ma;8;Identique;Œil et machine;;
 ensa;sélection;75 % examen national + 25 % examen régional;Présélection, puis écrit;2026;note-2026-ensa;4;1;Année précédente;75 % national + 25 % régional, avec un coefficient selon la série;8;À confirmer;Œil, deux fois;Le coefficient annoncé par le guide n'est écrit ni dans la note 2025 ni dans la note 2026;
+ensa;règle;Admis : déposer son dossier à l'école dans le délai, sinon la place est donnée à un autre;;2026;note-2026-ensa;6;1;Année précédente;;;Absent du guide;Œil, deux fois;;Après les résultats
 ensa;règle;Pour améliorer son choix : cliquer sur « تحسين الاختيار » et déposer son dossier dans l'école déjà obtenue;;2026;note-2026-ensa;6;1;Année précédente;;8;Absent du guide;Œil et machine;;Après les résultats
 ensa;règle;Un choix obtenu annule tous les choix classés après lui;;2026;note-2026-ensa;6;1;Année précédente;;8;Absent du guide;Œil et machine;;Après les résultats
+ensa;règle;D'autres listes d'attente peuvent sortir : regarder souvent www.cursussup.gov.ma;;2026;note-2026-ensa;6;1;Année précédente;;;Absent du guide;Œil, deux fois;;Après les résultats
 ensa;règle;Sans classement, la plateforme applique son propre ordre;;2026;note-2026-ensa;6;1;Année précédente;;8;Absent du guide;Œil et machine;;Candidature
+ensa;règle;Après la clôture, les choix et leur ordre ne peuvent plus changer;;2026;note-2026-ensa;4;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
 ensa;qui peut déposer;Élève inscrit en terminale, ou bachelier de l'année précédente;Il n'est pas nécessaire d'avoir déjà ses résultats du bac;2026;note-2026-ensa;3;1;Année précédente;;8;Absent du guide;Œil et machine;;
 ensa;âge libre;Pas de limite d'âge dans l'avis officiel;;2026;note-2026-ensa;3;1;Année précédente;;;Absent du guide;Œil et machine;;
+ensa;règle;Lycée militaire (Kénitra, Ifrane) : c'est la province de la famille qui compte;;2026;note-2026-ensa;9;1;Année précédente;;;Absent du guide;Œil, deux fois;;Où étudier
+ensa;règle;Bac étranger passé hors du Maroc : choisir un groupe de villes, sans pouvoir le changer après la clôture;;2026;note-2026-ensa;9;1;Année précédente;;;Absent du guide;Œil, deux fois;;Où étudier
 ensam;durée;5 ans;;2026;note-2026-ensam;2;1;Année précédente;5 ans;9;Identique;Œil et machine;;
 ensam;séries;SM-A, SM-B, SP, SVT, SAGR, STE, STM, PRO-AERO, PRO-FABM, PRO-MAIN, PRO-ELEC, PRO-MIR, PRO-SEN, PRO-AUTO, PRO-STRM, PRO-DESB, PRO-CHAN, PRO-LOG, PRO-ENR;;2026;note-2026-ensam;3;1;Année précédente;SM-A, SM-B, SP, SVT, SAGR, STE, STM, PRO-AERO, PRO-FABM, PRO-MAIN, PRO-ELEC, PRO-MIR, PRO-SEN, PRO-AUTO, PRO-STRM, PRO-DESB, PRO-CHAN, PRO-LOG, PRO-ENR;9;Identique;Œil et machine;;
 ensam;année du bac;Année du concours ou année précédente;En 2026 : bac 2026 ou 2025;2026;note-2026-ensam;3;1;Année précédente;Année du concours ou année précédente;9;Identique;Œil et machine;;
@@ -54,12 +64,15 @@ ensam;inscription fin;2026-07-31;28, 29 et 31 juillet;2026;note-2026-ensam;5;1;A
 ensam;amélioration des choix;2026-08-04;;2026;note-2026-ensam;5;1;Année précédente;;9;Absent du guide;Œil et machine;;
 ensam;liste d'attente début;2026-08-05;;2026;note-2026-ensam;5;1;Année précédente;;9;Absent du guide;Œil, deux fois;;
 ensam;liste d'attente fin;2026-08-07;;2026;note-2026-ensam;5;1;Année précédente;;9;Absent du guide;Œil et machine;;
-ensam;règle;Un choix obtenu annule tous les choix classés après lui;;2026;note-2026-ensam;5;1;Année précédente;;9;Absent du guide;Œil et machine;;Après les résultats
+ensam;règle;Admis : déposer son dossier à l'école dans le délai, sinon la place est donnée à un autre;;2026;note-2026-ensam;6;1;Année précédente;;;Absent du guide;Œil, deux fois;;Après les résultats
 ensam;places;1080;Première année : Meknès 500, Casablanca 280, Rabat 300;2026;note-2026-ensam;7;1;Année précédente;;;Non comparé;Œil et machine;;
 ensam;adresse de candidature;www.cursussup.gov.ma;;2026;note-2026-ensam;3;1;Année précédente;www.cursussup.gov.ma;9;Identique;Œil et machine;;
 ensam;sélection;75 % examen national + 25 % examen régional;Présélection, puis écrit;2026;note-2026-ensam;4;1;Année précédente;75 % examen national + 25 % examen régional;9;Identique;Œil, deux fois;;
+ensam;règle;Un choix obtenu annule tous les choix classés après lui;;2026;note-2026-ensam;5;1;Année précédente;;9;Absent du guide;Œil et machine;;Après les résultats
 ensam;règle;Pour améliorer son choix : cliquer sur « تحسين الاختيار » et déposer son dossier dans l'école déjà obtenue;;2026;note-2026-ensam;6;1;Année précédente;;9;Absent du guide;Œil et machine;;Après les résultats
+ensam;règle;D'autres listes d'attente peuvent sortir : regarder souvent www.cursussup.gov.ma;;2026;note-2026-ensam;6;1;Année précédente;;;Absent du guide;Œil, deux fois;;Après les résultats
 ensam;règle;Sans classement, la plateforme applique son propre ordre;;2026;note-2026-ensam;5;1;Année précédente;;9;Absent du guide;Œil et machine;;Candidature
+ensam;règle;Après la clôture, les choix et leur ordre ne peuvent plus changer;;2026;note-2026-ensam;3;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
 ensam;qui peut déposer;Élève inscrit en terminale, ou bachelier de l'année précédente;Il n'est pas nécessaire d'avoir déjà ses résultats du bac;2026;note-2026-ensam;3;1;Année précédente;;9;Absent du guide;Œil et machine;;
 ensam;âge libre;Pas de limite d'âge dans l'avis officiel;;2026;note-2026-ensam;3;1;Année précédente;;;Absent du guide;Œil et machine;;
 ensck;durée;5 ans;;2026;site-ensc-2026;;1;Année précédente;5 ans;10;Identique;Lu sur le site;;
@@ -92,6 +105,8 @@ iscae;frais de dossier;500;DH, non remboursables, payés après la présélectio
 iscae;adresse de candidature;www.groupeiscae.ma;;2026;avis-2026-iscae;1;1;Année précédente;www.groupeiscae.ma;11;Identique;Œil et machine;;
 iscae;épreuves;Anglais, culture générale en français, mathématiques, puis entretien;;2026;guide-2026;11;3;Incertaine;Anglais, culture générale en français, mathématiques, puis entretien;11;Guide seul;Œil et machine;;
 iscae;règle;Candidature ouverte avant les résultats du bac;;2026;avis-2026-iscae;1;1;Année précédente;;11;Absent du guide;Œil et machine;;Candidature
+iscae;règle;Dates du paiement, de l'écrit et de l'oral : publiées plus tard sur www.groupeiscae.ma;;2026;avis-2026-iscae;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
+iscae;règle;Bac français ou étranger : ajouter ses notes par le lien reçu par courriel, après les résultats;;2026;avis-2026-iscae;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
 iscae;année du bac;Toute année;Élève de terminale, ou bac déjà obtenu;2026;avis-2026-iscae;1;1;Année précédente;;11;Absent du guide;Œil, deux fois;Ajouté à l'étape 4;
 iscae;sélection;Présélection sur les notes du bac, écrit, puis oral;;2026;avis-2026-iscae;1;1;Année précédente;;;Absent du guide;Œil et machine;;
 est;durée;2 ans;DUT;2026;note-2026-est;3;1;Année précédente;2 ans;12;Identique;Œil et machine;;
@@ -111,8 +126,11 @@ est;adresse de candidature;www.cursussup.gov.ma;;2026;note-2026-est;4;1;Année p
 est;sélection;(75 % national + 25 % régional) × coefficient de la série;Sur dossier, sans épreuve;2026;note-2026-est;11;1;Année précédente;;;Non comparé;Œil et machine;;
 est;règle;Ne pas répondre à une proposition dans le délai vaut refus définitif : l'élève sort de toute la procédure;;2026;note-2026-est;4;1;Année précédente;;12;Absent du guide;Œil et machine;;Candidature
 est;règle;Un choix obtenu annule tous les choix classés après lui;;2026;note-2026-est;4;1;Année précédente;;12;Absent du guide;Œil et machine;;Après les résultats
+est;règle;Pour améliorer son choix : cliquer sur « تحسين الاختيار » sur la plateforme;;2026;note-2026-est;4;1;Année précédente;;;Absent du guide;Œil, deux fois;;Après les résultats
+est;règle;D'autres listes d'attente peuvent sortir : regarder souvent www.cursussup.gov.ma;;2026;note-2026-est;5;1;Année précédente;;;Absent du guide;Œil, deux fois;;Après les résultats
 est;qui peut déposer;Élève inscrit en terminale, ou bachelier de l'année précédente;;2026;note-2026-est;3;1;Année précédente;;12;Absent du guide;Œil et machine;;
 est;règle;Bac étranger : pièces à déposer avant la clôture générale;Au plus tard le 5 août 2026;2026;note-2026-est;3;1;Année précédente;;12;Absent du guide;Œil, deux fois;Ajouté à l'étape 4;Candidature
+est;règle;Après la clôture, les choix et leur ordre ne peuvent plus changer;;2026;note-2026-est;3;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
 est;âge libre;Pas de limite d'âge dans l'avis officiel;;2026;note-2026-est;3;1;Année précédente;;;Absent du guide;Œil et machine;;
 fst;durée;3 ans;Licence;2026;note-2026-fst;2;1;Année précédente;3 ans;13;Identique;Œil et machine;;
 fst;séries;SM-A, SM-B, SP, SVT, SAGR, STE, STM, PRO-AERO, PRO-MAIN, PRO-FABM, PRO-ELEC, PRO-MIR, PRO-FROID, PRO-SEN, PRO-AUTO, PRO-CHAN, PRO-DESB, PRO-STRM, PRO-AGRI;Selon le tronc commun. Coefficients dans coefficients.csv;2026;note-2026-fst;4, 5, 6;1;Année précédente;SM-A, SM-B, SP, SVT, SAGR, STE, STM, PRO-AERO, PRO-MAIN, PRO-FABM, PRO-ELEC, PRO-MIR, PRO-FROID, PRO-SEN, PRO-AUTO, PRO-CHAN, PRO-DESB, PRO-STRM, PRO-AGRI;13;Identique;Œil et machine;;
@@ -132,8 +150,10 @@ fst;épreuves;Aucune : sélection sur dossier;;2026;note-2026-fst;4;1;Année pr�
 fst;sélection;(75 % national + 25 % régional) × coefficient de la série;Sur dossier, sans épreuve;2026;note-2026-fst;4;1;Année précédente;(75 % national + 25 % régional) × coefficient de la série;13;Identique;Œil, deux fois;;
 fst;règle;Ne pas répondre à une proposition dans le délai vaut refus définitif : l'élève sort de toute la procédure;;2026;note-2026-fst;8;1;Année précédente;;13;Absent du guide;Œil et machine;;Candidature
 fst;règle;Un choix obtenu annule tous les choix classés après lui;;2026;note-2026-fst;8;1;Année précédente;;13;Absent du guide;Œil et machine;;Après les résultats
+fst;règle;D'autres listes d'attente peuvent sortir : regarder souvent www.cursussup.gov.ma;;2026;note-2026-fst;8;1;Année précédente;;;Absent du guide;Œil, deux fois;;Après les résultats
 fst;qui peut déposer;Élève inscrit en terminale, ou bachelier de l'année précédente;;2026;note-2026-fst;4;1;Année précédente;;13;Absent du guide;Œil et machine;;
 fst;règle;Bac étranger : pièces à déposer avant la clôture générale;Au plus tard le 5 août 2026;2026;note-2026-fst;7;1;Année précédente;;13;Absent du guide;Œil, deux fois;Ajouté à l'étape 4;Candidature
+fst;règle;Après la clôture, les choix et leur ordre ne peuvent plus changer;;2026;note-2026-fst;7;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
 fst;âge libre;Pas de limite d'âge dans l'avis officiel;;2026;note-2026-fst;4;1;Année précédente;;;Absent du guide;Œil et machine;;
 eniadb;diplôme;Diplôme d'ingénieur d'État;;2004;decret-universites-2004;12, 13;1;Année précédente;;;Absent du guide;Œil et machine;;
 eniadb;durée;5 ans;2 ans de cycle préparatoire puis 3 ans d'ingénieur;2026;guide-2026;14;3;Incertaine;5 ans;14;Guide seul;Œil et machine;;
@@ -166,11 +186,17 @@ medecine;liste d'attente fin;2026-08-07;;2026;note-2026-medecine;5;1;Année pré
 medecine;places;5790;Dont 380 places militaires;2026;note-2026-medecine;2;1;Année précédente;;;Non comparé;Œil et machine;;
 medecine;adresse de candidature;www.cursussup.gov.ma;;2026;note-2026-medecine;3;1;Année précédente;www.cursussup.gov.ma;16;Identique;Œil et machine;;
 medecine;sélection;75 % examen national + 25 % examen régional;Présélection, puis écrit;2026;note-2026-medecine;4;1;Année précédente;75 % examen national + 25 % examen régional;16;Identique;Œil, deux fois;;
-medecine;règle;Un choix obtenu annule tous les choix classés après lui;;2026;note-2026-medecine;5;1;Année précédente;;16;Absent du guide;Œil et machine;;Après les résultats
+medecine;règle;Admis : déposer son dossier à l'école dans le délai, sinon la place est donnée à un autre;;2026;note-2026-medecine;5;1;Année précédente;;;Absent du guide;Œil, deux fois;;Après les résultats
 medecine;règle;Classer médecine, pharmacie et dentaire. Sans classement, la plateforme applique cet ordre;;2026;note-2026-medecine;5;1;Année précédente;;16;Absent du guide;Œil et machine;;Candidature
+medecine;règle;Après la clôture, les choix et leur ordre ne peuvent plus changer;;2026;note-2026-medecine;3;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
+medecine;règle;Choisir la langue de l'écrit dès l'inscription en ligne;;2026;note-2026-medecine;6;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
+medecine;règle;Un choix obtenu annule tous les choix classés après lui;;2026;note-2026-medecine;5;1;Année précédente;;16;Absent du guide;Œil et machine;;Après les résultats
 medecine;règle;Pour améliorer son choix : cliquer sur « تحسين الاختيار » et déposer son dossier dans la faculté déjà obtenue;;2026;note-2026-medecine;5;1;Année précédente;;16;Absent du guide;Œil et machine;;Après les résultats
+medecine;règle;D'autres listes d'attente peuvent sortir : regarder souvent www.cursussup.gov.ma;;2026;note-2026-medecine;5;1;Année précédente;;;Absent du guide;Œil, deux fois;;Après les résultats
 medecine;qui peut déposer;Élève inscrit en terminale, ou bachelier de l'année précédente;Il n'est pas nécessaire d'avoir déjà ses résultats du bac;2026;note-2026-medecine;3;1;Année précédente;;16;Absent du guide;Œil et machine;;
 medecine;âge libre;Pas de limite d'âge dans l'avis officiel;;2026;note-2026-medecine;3;1;Année précédente;;;Absent du guide;Œil et machine;;
+medecine;règle;Lycée militaire (Kénitra, Ifrane) : c'est la province de la famille qui compte;;2026;note-2026-medecine;9;1;Année précédente;;;Absent du guide;Œil, deux fois;;Où étudier
+medecine;règle;Bac étranger passé hors du Maroc : choisir librement ses facultés, sans pouvoir en changer après la clôture;;2026;note-2026-medecine;9;1;Année précédente;;;Absent du guide;Œil, deux fois;;Où étudier
 pharmacie;durée;6 ans;;2026;note-2026-medecine;2;1;Année précédente;;;Absent du guide;Œil et machine;;
 pharmacie;places;1090;Dont 10 places militaires;2026;note-2026-medecine;2;1;Année précédente;;;Non comparé;Œil et machine;;
 pharmacie;ouverture;2026-06-19;;2026;note-2026-medecine;3;1;Année précédente;;16;Absent du guide;Œil et machine;;
@@ -187,13 +213,19 @@ pharmacie;inscription fin;2026-07-31;28, 29 et 31 juillet;2026;note-2026-medecin
 pharmacie;liste d'attente début;2026-08-05;;2026;note-2026-medecine;5;1;Année précédente;;16;Absent du guide;Œil, deux fois;;
 pharmacie;liste d'attente fin;2026-08-07;;2026;note-2026-medecine;5;1;Année précédente;;16;Absent du guide;Œil, deux fois;;
 pharmacie;sélection;75 % examen national + 25 % examen régional;Présélection, puis écrit;2026;note-2026-medecine;4;1;Année précédente;;16;Absent du guide;Œil, deux fois;;
-pharmacie;règle;Un choix obtenu annule tous les choix classés après lui;;2026;note-2026-medecine;5;1;Année précédente;;16;Absent du guide;Œil et machine;;Après les résultats
+pharmacie;règle;Admis : déposer son dossier à l'école dans le délai, sinon la place est donnée à un autre;;2026;note-2026-medecine;5;1;Année précédente;;;Absent du guide;Œil, deux fois;;Après les résultats
 pharmacie;règle;Classer médecine, pharmacie et dentaire. Sans classement, la plateforme applique cet ordre;;2026;note-2026-medecine;5;1;Année précédente;;16;Absent du guide;Œil et machine;;Candidature
+pharmacie;règle;Après la clôture, les choix et leur ordre ne peuvent plus changer;;2026;note-2026-medecine;3;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
+pharmacie;règle;Choisir la langue de l'écrit dès l'inscription en ligne;;2026;note-2026-medecine;6;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
+pharmacie;règle;Un choix obtenu annule tous les choix classés après lui;;2026;note-2026-medecine;5;1;Année précédente;;16;Absent du guide;Œil et machine;;Après les résultats
 pharmacie;règle;Pour améliorer son choix : cliquer sur « تحسين الاختيار » et déposer son dossier dans la faculté déjà obtenue;;2026;note-2026-medecine;5;1;Année précédente;;16;Absent du guide;Œil et machine;;Après les résultats
+pharmacie;règle;D'autres listes d'attente peuvent sortir : regarder souvent www.cursussup.gov.ma;;2026;note-2026-medecine;5;1;Année précédente;;;Absent du guide;Œil, deux fois;;Après les résultats
 pharmacie;adresse de candidature;www.cursussup.gov.ma;;2026;note-2026-medecine;3;1;Année précédente;;16;Absent du guide;Œil et machine;;
 pharmacie;épreuves;SVT, physique, chimie, mathématiques;2 h, même coefficient, en arabe, français ou anglais au choix;2026;note-2026-medecine;6;1;Année précédente;;16;Absent du guide;Œil et machine;;
 pharmacie;amélioration des choix;2026-08-04;;2026;note-2026-medecine;5;1;Année précédente;;;Absent du guide;Œil et machine;;
 pharmacie;âge libre;Pas de limite d'âge dans l'avis officiel;;2026;note-2026-medecine;3;1;Année précédente;;;Absent du guide;Œil et machine;;
+pharmacie;règle;Lycée militaire (Kénitra, Ifrane) : c'est la province de la famille qui compte;;2026;note-2026-medecine;9;1;Année précédente;;;Absent du guide;Œil, deux fois;;Où étudier
+pharmacie;règle;Bac étranger passé hors du Maroc : choisir librement ses facultés, sans pouvoir en changer après la clôture;;2026;note-2026-medecine;9;1;Année précédente;;;Absent du guide;Œil, deux fois;;Où étudier
 dentaire;durée;6 ans;;2026;note-2026-medecine;2;1;Année précédente;;;Absent du guide;Œil et machine;;
 dentaire;places;460;Dont 10 places militaires;2026;note-2026-medecine;2;1;Année précédente;;;Non comparé;Œil et machine;;
 dentaire;ouverture;2026-06-19;;2026;note-2026-medecine;3;1;Année précédente;;16;Absent du guide;Œil et machine;;
@@ -210,13 +242,19 @@ dentaire;inscription fin;2026-07-31;28, 29 et 31 juillet;2026;note-2026-medecine
 dentaire;liste d'attente début;2026-08-05;;2026;note-2026-medecine;5;1;Année précédente;;16;Absent du guide;Œil, deux fois;;
 dentaire;liste d'attente fin;2026-08-07;;2026;note-2026-medecine;5;1;Année précédente;;16;Absent du guide;Œil, deux fois;;
 dentaire;sélection;75 % examen national + 25 % examen régional;Présélection, puis écrit;2026;note-2026-medecine;4;1;Année précédente;;16;Absent du guide;Œil, deux fois;;
-dentaire;règle;Un choix obtenu annule tous les choix classés après lui;;2026;note-2026-medecine;5;1;Année précédente;;16;Absent du guide;Œil et machine;;Après les résultats
+dentaire;règle;Admis : déposer son dossier à l'école dans le délai, sinon la place est donnée à un autre;;2026;note-2026-medecine;5;1;Année précédente;;;Absent du guide;Œil, deux fois;;Après les résultats
 dentaire;règle;Classer médecine, pharmacie et dentaire. Sans classement, la plateforme applique cet ordre;;2026;note-2026-medecine;5;1;Année précédente;;16;Absent du guide;Œil et machine;;Candidature
+dentaire;règle;Après la clôture, les choix et leur ordre ne peuvent plus changer;;2026;note-2026-medecine;3;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
+dentaire;règle;Choisir la langue de l'écrit dès l'inscription en ligne;;2026;note-2026-medecine;6;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
+dentaire;règle;Un choix obtenu annule tous les choix classés après lui;;2026;note-2026-medecine;5;1;Année précédente;;16;Absent du guide;Œil et machine;;Après les résultats
 dentaire;règle;Pour améliorer son choix : cliquer sur « تحسين الاختيار » et déposer son dossier dans la faculté déjà obtenue;;2026;note-2026-medecine;5;1;Année précédente;;16;Absent du guide;Œil et machine;;Après les résultats
+dentaire;règle;D'autres listes d'attente peuvent sortir : regarder souvent www.cursussup.gov.ma;;2026;note-2026-medecine;5;1;Année précédente;;;Absent du guide;Œil, deux fois;;Après les résultats
 dentaire;adresse de candidature;www.cursussup.gov.ma;;2026;note-2026-medecine;3;1;Année précédente;;16;Absent du guide;Œil et machine;;
 dentaire;épreuves;SVT, physique, chimie, mathématiques;2 h, même coefficient, en arabe, français ou anglais au choix;2026;note-2026-medecine;6;1;Année précédente;;16;Absent du guide;Œil et machine;;
 dentaire;amélioration des choix;2026-08-04;;2026;note-2026-medecine;5;1;Année précédente;;;Absent du guide;Œil et machine;;
 dentaire;âge libre;Pas de limite d'âge dans l'avis officiel;;2026;note-2026-medecine;3;1;Année précédente;;;Absent du guide;Œil et machine;;
+dentaire;règle;Lycée militaire (Kénitra, Ifrane) : c'est la province de la famille qui compte;;2026;note-2026-medecine;9;1;Année précédente;;;Absent du guide;Œil, deux fois;;Où étudier
+dentaire;règle;Bac étranger passé hors du Maroc : choisir librement ses facultés, sans pouvoir en changer après la clôture;;2026;note-2026-medecine;9;1;Année précédente;;;Absent du guide;Œil, deux fois;;Où étudier
 ispits;durée;3 ans;;2013;decret-ispits-2013;5;1;Année précédente;;;Absent du guide;Œil et machine;Six semestres;
 ispits;séries;SM-A, SM-B, SP, SVT, SAGR, STE, STM, ECO, SGC, LET;Selon la spécialité : voir ispits-specialites.csv;2026;note-2026-ispits;5;1;Année précédente;SM-A, SM-B, SP, SVT, SAGR, STE, STM, ECO, SGC, LET;17;Identique;Œil, deux fois;;
 ispits;séries;SH;;2026;note-2026-ispits;5;3;Incertaine;;;Non comparé;;La note écrit « الآداب العصرية », un ancien nom;
@@ -230,7 +268,11 @@ ispits;épreuves;Épreuve de la spécialité (1 h 30, coefficient 2), français 
 ispits;sélection;75 % examen national + 25 % examen régional;Présélection, écrit, puis entretien;2026;note-2026-ispits;2;1;Année précédente;75 % examen national + 25 % examen régional;17;Identique;Œil, deux fois;;
 ispits;adresse de candidature;ispits.sante.gov.ma;;2026;note-2026-ispits;2;1;Année précédente;ispits.sante.gov.ma;17;Identique;Œil et machine;;
 ispits;règle;Choisir plus d'un institut ou plus d'une spécialité, ou n'en choisir aucune, annule la candidature;;2026;note-2026-ispits;2;1;Année précédente;Choisir plus d'un institut ou plus d'une spécialité, ou n'en choisir aucune, annule la candidature;17;Identique;Œil et machine;;Candidature
+ispits;règle;Après la confirmation en ligne, plus rien ne peut être changé;;2026;note-2026-ispits;2;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
+ispits;règle;Une information fausse annule la candidature;;2026;note-2026-ispits;2;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
+ispits;règle;Pas de convocation : la liste publiée sur ispits.sante.gov.ma en tient lieu;;2026;note-2026-ispits;2, 3;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
 ispits;âge libre;Pas de limite d'âge dans l'avis officiel;;2026;note-2026-ispits;2;1;Année précédente;;;Absent du guide;Œil et machine;;
+ispits;règle;Admis : déposer son dossier dans les 5 jours à partir de la rentrée, sinon la place va à la liste d'attente;;2026;note-2026-ispits;3;1;Année précédente;;;Absent du guide;Œil, deux fois;;Après les résultats
 isss;durée;3 ans;;2004;decret-universites-2004;7;1;Année précédente;;;Absent du guide;Œil et machine;Six semestres : règle nationale de la licence;
 isss;séries;SM-A, SM-B, SP, SVT, SAGR;"Infirmier polyvalent, sage-femme, laboratoire, santé et environnement, santé de famille ; aussi radiophysique";2026;avis-2026-isss;1;1;Année précédente;SM-A, SM-B, SP, SVT, SAGR;18;Identique;Œil et machine;;
 isss;séries;SM-A, SM-B, SP, SVT, SAGR, STE, PRO-MAIN, PRO-ELEC, PRO-SEN;Instrumentation et maintenance biomédicale;2026;avis-2026-isss-2;1;1;Année précédente;SVT et sciences agronomiques non citées;18;À confirmer;Œil et machine;;
@@ -241,6 +283,7 @@ isss;épreuves;Mathématiques (30 min), physique-chimie (60 min), français (30 
 isss;sélection;75 % examen national + 25 % examen régional;Présélection, puis écrit;2026;avis-2026-isss;2;1;Année précédente;75 % examen national + 25 % examen régional;18;Identique;Œil, deux fois;;
 isss;adresse de candidature;www.isss.uh1.ac.ma;;2026;avis-2026-isss;1;1;Année précédente;www.isss.uh1.ac.ma;18;Identique;Œil et machine;;
 isss;règle;"Un seul choix de licence ; seul le dernier choix compte";;2026;avis-2026-isss;1;1;Année précédente;"Un seul choix de licence ; seul le dernier choix compte";18;Identique;Œil et machine;;Candidature
+isss;règle;Une information manquante ou peu précise fait rejeter la candidature;;2026;avis-2026-isss;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
 isss;clôture;2026-07-26;"Même date sur deux sites privés ; l'avis de l'institut ne donne aucune date";2026;croise-isss;;2;Incertaine;;;Absent du guide;Extraits de recherche web;Second site : https://orientation-chabab.com/baccalaureat/concours-isss-settat-2026;
 isss;âge libre;Pas de limite d'âge dans l'avis officiel;;2026;avis-2026-isss;1;1;Année précédente;;;Absent du guide;Œil et machine;;
 ena;durée;6 ans;;2025;amci-2025;5;1;Année précédente;;;Absent du guide;Œil et machine;;
@@ -253,12 +296,13 @@ ena;présélection;2026-07-17;À partir de cette date;2026;avis-2026-ena;2;1;Ann
 ena;écrit;2026-07-26;8 h 30;2026;avis-2026-ena;2;1;Année précédente;;20;Absent du guide;Œil et machine;;
 ena;résultats;2026-07-28;À partir de cette date;2026;avis-2026-ena;2;1;Année précédente;;20;Absent du guide;Œil et machine;;
 ena;inscription début;2026-09-07;Ce seul jour, de 9 h à 16 h;2026;avis-2026-ena;2;1;Année précédente;;20;Absent du guide;Œil et machine;;
-ena;liste d'attente fin;2026-09-14;Première liste le 9 septembre, deuxième le 14;2026;avis-2026-ena;2;1;Année précédente;;20;Absent du guide;Œil et machine;;
+ena;liste d'attente fin;2026-09-14;Première liste le 9 à 11 h, deuxième le 14 à 11 h;2026;avis-2026-ena;2;1;Année précédente;;20;Absent du guide;Œil et machine;;
 ena;places;415;Rabat 135, Marrakech 85, Tétouan 75, Fès 60, Agadir 30, Oujda 30;2026;avis-2026-ena;1;1;Année précédente;;;Non comparé;Œil et machine;;
 ena;adresse de candidature;www.concoursena.ma;;2026;avis-2026-ena;2;1;Année précédente;www.concoursena.ma;20;Identique;Œil et machine;;
 ena;règle;Une seule école, impossible à changer après la clôture;;2026;avis-2026-ena;2;1;Année précédente;Une seule école, impossible à changer après la clôture;20;Identique;Œil et machine;;Candidature
 ena;frais de dossier;100;DH. Montant absent de l'avis 2026;2026;guide-2026;20;3;Incertaine;100;20;Guide seul;Œil et machine;;
 ena;sélection;Présélection sur les notes du bac, puis écrit;QCM de 50 questions (50 min, 60 %), puis dessin et expression artistique (60 min, 40 %);2026;avis-2026-ena;4;1;Année précédente;;20;Non comparé;Œil, deux fois;;
+ena;règle;Nationalité marocaine exigée;;2026;avis-2026-ena;3;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
 inau;durée;5 ans;;2026;avis-2026-inau;1;1;Année précédente;5 ans;21;Identique;Œil et machine;;
 inau;séries;SP, SM-A, SM-B, ECO, SVT, SAGR;L'avis cite aussi « sciences appliquées », sans préciser;2026;avis-2026-inau;1;1;Année précédente;Sciences économiques oubliées;21;Erreur du guide;Œil et machine;L’avis cite aussi « sciences appliquées », sans préciser;
 inau;séries;SGC, STE, STM, PRO;;2026;avis-2026-inau;1;3;Incertaine;;;Non comparé;;L'avis cite « sciences économiques » et « sciences appliquées », sans préciser;
@@ -278,6 +322,8 @@ inau;résultats;2026-09-24;;2026;avis-2026-inau;2;1;Année précédente;;21;Abse
 inau;places;35;;2026;avis-2026-inau;2;1;Année précédente;;;Non comparé;Œil et machine;;
 inau;adresse de candidature;www.inau.ac.ma;;2026;avis-2026-inau;1;1;Année précédente;www.inau.ac.ma;21;Identique;Œil et machine;;
 inau;sélection;Présélection sur la moyenne du bac, écrit, puis oral;Écrit : une synthèse (1 h), puis un commentaire de statistiques, de cartes ou de graphiques (1 h);2026;avis-2026-inau;2;1;Année précédente;;21;Non comparé;Œil, deux fois;;
+inau;règle;Nationalité marocaine, ou autorisation de l'AMCI pour les étrangers;;2026;avis-2026-inau;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
+inau;règle;Bac étranger : déposer un dossier à l'institut avant la date limite;;2026;avis-2026-inau;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
 iftsau;diplôme;Diplôme de technicien spécialisé;;2026;note-2026-iftsau;1;1;Année précédente;;;Absent du guide;Œil et machine;;
 iftsau;durée;2 ans;;2026;guide-2026;22;3;Incertaine;2 ans;22;Guide seul;Œil et machine;;
 iftsau;séries;SM-A, SM-B, SP, SVT, SAGR, ECO, SGC, STE, STM, PRO-CHAN, PRO-DESB;Bac professionnel : bâtiment et travaux publics;2026;note-2026-iftsau;1;1;Année précédente;Économie et sciences et technologies oubliées;22;Erreur du guide;Œil, deux fois;;
@@ -295,6 +341,7 @@ iftsau;places;120;30 dans chaque institut : Meknès, Oujda, Tétouan, Smara;2026
 iftsau;épreuves;QCM de mathématiques, QCM de français et d’arabe avec traduction (de 9 h à 12 h 30);;2026;note-2026-iftsau;2;1;Année précédente;Mathématiques et dessin (2 h), texte et traduction (2 h);22;Erreur du guide;Œil, deux fois;;
 iftsau;adresse de candidature;iftsau.matnuhpv.gov.ma;;2026;note-2026-iftsau;1;1;Année précédente;www.muat.gov.ma;22;Erreur du guide;Œil, deux fois;;
 iftsau;règle;Choisir un seul institut : Meknès, Oujda, Tétouan ou Smara;;2026;note-2026-iftsau;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
+iftsau;règle;Regarder souvent son courriel et la plateforme pendant tout le concours;;2026;note-2026-iftsau;2;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
 iftsau;règle;Liste d'attente : inscription le 25 septembre 2026;;2026;note-2026-iftsau;2;1;Année précédente;;;Absent du guide;Œil, deux fois;;Après les résultats
 iftsau;sélection;Présélection, puis écrit;;2026;note-2026-iftsau;1, 2;1;Année précédente;;;Absent du guide;Œil et machine;;
 itsgc;durée;2 ans;;2026;avis-2026-itsgc;2;1;Année précédente;2 ans;23;Identique;Œil, deux fois;;
@@ -333,6 +380,8 @@ istp;clôture;2026-08-31;Avant 16 h 30;2026;avis-2026-istp-genie-civil;1;1;Anné
 istp;adresse de candidature;concours-istp.mtpnet.gov.ma;;2026;avis-2026-istp-genie-civil;1;1;Année précédente;;;Absent du guide;Œil et machine;;
 istp;sélection;Sur dossier, sans épreuve;;2026;avis-2026-istp-genie-civil;1;1;Année précédente;;;Absent du guide;Œil et machine;;
 istp;règle;Choisir un seul institut et une seule filière;;2026;avis-2026-istp-genie-civil;1;1;Année précédente;;;Non comparé;;;Candidature
+istp;règle;Une information fausse annule la candidature;;2026;avis-2026-istp-genie-civil;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
+istp;règle;Résultats et dates d'inscription des admis : sur concours-istp.mtpnet.gov.ma;;2026;avis-2026-istp-genie-civil;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Après les résultats
 arm;durée;4 ans;;2010;decret-arm-2010;7, 8;1;Année précédente;;;Absent du guide;Œil et machine;;
 arm;âge minimum;18;;2026;avis-2026-arm;1;1;Année précédente;18;25;Identique;Œil et machine;;
 arm;âge maximum;22;Au 31 décembre;2026;avis-2026-arm;1;1;Année précédente;22;25;Identique;Œil et machine;;
@@ -341,7 +390,8 @@ arm;taille hommes;1,70;;2026;avis-2026-arm;1;1;Année précédente;1,70;25;Ident
 arm;taille femmes;1,60;;2026;avis-2026-arm;1;1;Année précédente;1,60;25;Identique;Œil et machine;;
 arm;clôture;2026-05-29;Avant les résultats du bac;2026;avis-2026-arm;1;1;Année précédente;;25;Absent du guide;Œil et machine;;
 arm;adresse de candidature;recrutement.far.ma;;2026;avis-2026-arm;1;1;Année précédente;recrutement.far.ma;25;Identique;Œil et machine;;
-arm;règle;Mention assez bien à la session normale. Être célibataire. Code Massar demandé;;2026;avis-2026-arm;1;1;Année précédente;Mention assez bien à la première session, célibataire, code Massar demandé;25;Identique;Œil et machine;;Conditions
+arm;règle;Mention assez bien à la session normale;;2026;avis-2026-arm;1;1;Année précédente;Mention assez bien à la première session, célibataire, code Massar demandé;25;Identique;Œil et machine;;Conditions
+arm;règle;Être célibataire, de nationalité marocaine et sans condamnation judiciaire;;2026;avis-2026-arm;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
 arm;séries;TOUTES;;2026;avis-2026-arm;1;1;Année précédente;TOUTES;25;Identique;Œil et machine;Aucune série demandée;
 arm;sélection;Présélection, visite médicale, tests physiques et psychotechniques, puis oral;La moyenne du bac compte pour la présélection, puis pour le classement;2026;avis-2026-arm;1;1;Année précédente;;25;Non comparé;Œil, deux fois;;
 ern;durée;5 ans;Cycle ingénieur;2014;decret-ern-2014;8, 10;1;Année précédente;;;Absent du guide;Œil et machine;Deux ans de préparation (guide), puis trois ans;
@@ -357,7 +407,7 @@ ern;adresse de candidature;recrutement.far.ma;;2026;avis-2026-ern;1;1;Année pr�
 ern;règle;Mention assez bien à la session normale;;2026;avis-2026-ern;1;1;Année précédente;Mention assez bien à la première session;26;Identique;Œil et machine;;Conditions
 ern;règle;Pour le cycle ingénieur : être orienté vers les classes préparatoires MPSI;;2026;avis-2026-ern;1;1;Année précédente;Pour le cycle ingénieur : être orienté vers les classes préparatoires MPSI;26;Identique;Œil et machine;;Conditions
 ern;sélection;Présélection, visite médicale, tests physiques, tests psychotechniques, tests pour le personnel navigant, puis oral;La moyenne du bac compte pour la présélection, puis pour le classement;2026;avis-2026-ern;1;1;Année précédente;;26;Non comparé;Œil, deux fois;;
-ern;règle;Être célibataire;;2026;avis-2026-ern;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
+ern;règle;Être célibataire, de nationalité marocaine et sans condamnation judiciaire;;2026;avis-2026-ern;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
 era;durée;5 ans;Cycle ingénieur;2014;decret-era-2014;9, 12;1;Année précédente;;;Absent du guide;Œil et machine;Deux ans de préparation (guide), puis trois ans;
 era;durée;4 ans;Cycle licence;2014;decret-era-2014;14, 15;1;Année précédente;;;Absent du guide;Œil et machine;;
 era;séries;SM-A, SM-B, SP;Ingénieur : SM. Licence pilotage : SM ou SP;2026;avis-2026-era;1;1;Année précédente;SM-A, SM-B, SP;32;Identique;Œil et machine;;
@@ -371,7 +421,7 @@ era;adresse de candidature;recrutement.far.ma;;2026;avis-2026-era;1;1;Année pr�
 era;règle;Mention assez bien à la session normale;;2026;avis-2026-era;2;1;Année précédente;Mention assez bien à la première session;32;Identique;Œil et machine;;Conditions
 era;règle;Très bonne acuité visuelle exigée;;2026;avis-2026-era;1;1;Année précédente;;32;Absent du guide;Œil et machine;;Conditions
 era;sélection;Présélection, visite médicale, tests physiques, tests psychotechniques, tests pour le personnel navigant, puis oral;La moyenne du bac compte pour la présélection, puis pour le classement;2026;avis-2026-era;1;1;Année précédente;;32;Non comparé;Œil, deux fois;;
-era;règle;Être célibataire;;2026;avis-2026-era;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
+era;règle;Être célibataire, de nationalité marocaine et sans condamnation judiciaire;;2026;avis-2026-era;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
 era;règle;Pour le cycle ingénieur : être orienté vers les classes préparatoires, option mathématiques et physique;;2026;avis-2026-era;1;1;Année précédente;;;Absent du guide;Œil et machine;;Conditions
 fa-officiers;durée;4 ans;;2010;decret-arm-2010;7, 8;1;Année précédente;;;Absent du guide;Œil et machine;La formation se passe à l'Académie royale militaire : avis 2026, pages 1 et 2;
 fa-officiers;séries;TOUTES;;2026;avis-2026-fa-officiers;1;1;Année précédente;TOUTES;31;Identique;Œil et machine;L'avis demande le bac de l'année, sans citer de série;
@@ -384,7 +434,7 @@ fa-officiers;clôture;2026-05-29;Avant les résultats du bac. L'avis en arabe é
 fa-officiers;adresse de candidature;recrutement.fa.gov.ma;S'inscrire aussi sur recrutement.far.ma;2026;avis-2026-fa-officiers;1;1;Année précédente;recrutement.fa.gov.ma;31;Identique;Œil et machine;;
 fa-officiers;règle;Mention assez bien à la session normale;;2026;avis-2026-fa-officiers;1;1;Année précédente;Mention assez bien à la première session;31;Identique;Œil et machine;;Conditions
 fa-officiers;sélection;Présélection, visite médicale, tests physiques et psychotechniques, puis oral;La moyenne du bac compte pour la présélection, puis pour le classement;2026;avis-2026-fa-officiers;2;1;Année précédente;;31;Non comparé;Œil, deux fois;;
-fa-officiers;règle;Être célibataire;;2026;avis-2026-fa-officiers;2;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
+fa-officiers;règle;Être célibataire, de nationalité marocaine et sans condamnation judiciaire;;2026;avis-2026-fa-officiers;2;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
 sof-terre;séries;TOUTES;Bac scientifique exigé pour l'artillerie, le génie, les transmissions, le matériel et les infirmiers militaires;2026;avis-2026-sof-terre;1;1;Année précédente;Le guide ajoute le transport aux spécialités réservées aux bacs scientifiques;27;Différent;Œil, deux fois;Le guide ajoute le transport aux spécialités réservées aux bacs scientifiques;
 sof-terre;âge minimum;18;;2026;avis-2026-sof-terre;1;1;Année précédente;18;27;Identique;Œil, deux fois;;
 sof-terre;âge maximum;23;Au 16 août 2026;2026;avis-2026-sof-terre;1;1;Année précédente;23;27;Identique;Œil, deux fois;;
@@ -396,7 +446,7 @@ sof-terre;adresse de candidature;recrutement.far.ma;;2026;avis-2026-sof-terre;1;
 sof-terre;nombre de choix;3;Trois spécialités, par ordre de priorité;2026;avis-2026-sof-terre;1;1;Année précédente;3;27;Identique;Œil, deux fois;;
 sof-terre;sélection;Présélection, visite médicale, tests physiques et psychotechniques, puis oral;La présélection se fait sur la moyenne du bac;2026;avis-2026-sof-terre;1;1;Année précédente;Présélection, visite médicale, tests physiques et psychologiques, puis oral;27;Identique;Œil, deux fois;"Le guide dit aussi classement final selon la moyenne du bac ; l'avis ne le dit pas";
 sof-terre;règle;Le concours se passe dans le centre de la spécialité : Ben Guérir, Meknès, Fès, Benslimane, Tamesna, Kénitra, Bouknadel ou Témara;;2026;avis-2026-sof-terre;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
-sof-terre;règle;Être célibataire;;2026;avis-2026-sof-terre;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
+sof-terre;règle;Être célibataire, de nationalité marocaine et sans condamnation judiciaire;;2026;avis-2026-sof-terre;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
 sof-air;séries;SM-A, SM-B, SP, SVT, SAGR;« Bac scientifique »;2026;avis-2026-sof-air;1;1;Année précédente;Pas de série exigée;28;À confirmer;Œil et machine;;
 sof-air;séries;STE, STM, PRO;;2026;avis-2026-sof-air;1;3;Incertaine;;;Non comparé;;L'avis écrit « bac scientifique », sans liste;
 sof-air;âge minimum;18;;2026;avis-2026-sof-air;1;1;Année précédente;18;28;Identique;Œil et machine;;
@@ -407,7 +457,7 @@ sof-air;taille femmes;1,60;;2026;avis-2026-sof-air;1;1;Année précédente;1,60;
 sof-air;clôture;2026-05-29;Avant les résultats du bac;2026;avis-2026-sof-air;1;1;Année précédente;;28;Absent du guide;Œil et machine;;
 sof-air;adresse de candidature;recrutement.far.ma;;2026;avis-2026-sof-air;1;1;Année précédente;recrutement.far.ma;28;Identique;Œil et machine;;
 sof-air;sélection;Présélection, visite médicale, tests physiques et psychotechniques, puis oral;La présélection se fait sur la moyenne du bac;2026;avis-2026-sof-air;1;1;Année précédente;;28;Non comparé;Œil, deux fois;"Le guide dit aussi classement final selon la moyenne du bac ; l'avis ne le dit pas";
-sof-air;règle;Être célibataire;;2026;avis-2026-sof-air;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
+sof-air;règle;Être célibataire, de nationalité marocaine et sans condamnation judiciaire;;2026;avis-2026-sof-air;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
 sof-marine;séries;SM-A, SM-B, SP, SVT, SAGR;« Bac scientifique »;2026;avis-2026-sof-marine;1;1;Année précédente;SM-A, SM-B, SP, SVT, SAGR;29;Identique;Œil et machine;;
 sof-marine;séries;STE, STM, PRO;;2026;avis-2026-sof-marine;1;3;Incertaine;;;Non comparé;;L'avis écrit « bac scientifique », sans liste;
 sof-marine;âge minimum;18;;2026;avis-2026-sof-marine;1;1;Année précédente;18;29;Identique;Œil et machine;;
@@ -418,7 +468,8 @@ sof-marine;taille femmes;1,60;;2026;avis-2026-sof-marine;1;1;Année précédente
 sof-marine;clôture;2026-05-29;Avant les résultats du bac;2026;avis-2026-sof-marine;1;1;Année précédente;;29;Absent du guide;Œil et machine;;
 sof-marine;adresse de candidature;recrutement.far.ma;;2026;avis-2026-sof-marine;1;1;Année précédente;recrutement.far.ma;29;Identique;Œil et machine;;
 sof-marine;sélection;Présélection, visite médicale, tests physiques et psychotechniques, puis oral;La présélection se fait sur la moyenne du bac;2026;avis-2026-sof-marine;1;1;Année précédente;;29;Non comparé;Œil, deux fois;"Le guide dit aussi classement final selon la moyenne du bac ; l'avis ne le dit pas";
-sof-marine;règle;Être célibataire;;2026;avis-2026-sof-marine;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
+sof-marine;règle;Être célibataire, de nationalité marocaine et sans condamnation judiciaire;;2026;avis-2026-sof-marine;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
+sof-marine;règle;Être apte au service à la mer;;2026;avis-2026-sof-marine;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
 sof-fa;durée;2 ans;;2018;decret-fa-2018;6, 7;1;Année précédente;;;Absent du guide;Œil et machine;;
 sof-fa;âge minimum;18;;2026;guide-2026;30;3;Incertaine;18;30;Guide seul;Œil et machine;;
 sof-fa;âge maximum;24;À la date du concours;2026;guide-2026;30;3;Incertaine;24;30;Guide seul;Œil et machine;;
@@ -438,9 +489,11 @@ fa-mokhaznis;séries;TOUTES;Le bac n'est pas demandé;2026;avis-2026-fa-mokhazni
 fa-mokhaznis;taille hommes;1,70;;2026;avis-2026-fa-mokhaznis;1;1;Année précédente;;;Absent du guide;Œil et machine;;
 fa-mokhaznis;adresse de candidature;recrutement.fa.gov.ma;;2026;avis-2026-fa-mokhaznis;1;1;Année précédente;;;Absent du guide;Œil et machine;;
 fa-mokhaznis;sélection;Présélection sur dossier, visite médicale, course, écrit, puis oral;Course : 800 m pour les filles, 1 000 m pour les garçons;2026;avis-2026-fa-mokhaznis;2;1;Année précédente;;30;Non comparé;Œil, deux fois;;
-fa-mokhaznis;règle;Être célibataire;;2026;avis-2026-fa-mokhaznis;2;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
+fa-mokhaznis;règle;Être célibataire, de nationalité marocaine et sans condamnation judiciaire;;2026;avis-2026-fa-mokhaznis;2;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
+fa-mokhaznis;règle;Bonne audition exigée;;2026;avis-2026-fa-mokhaznis;2;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
 fa-mokhaznis;concours début;2026-11-20;;2026;avis-2026-fa-mokhaznis;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;
 fa-mokhaznis;concours fin;2026-12-16;;2026;avis-2026-fa-mokhaznis;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;
+fa-mokhaznis;règle;La convocation arrive par SMS et par courriel;;2026;avis-2026-fa-mokhaznis;2;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
 gendarmerie;séries;TOUTES;;2026;avis-2026-gendarmerie;1;1;Année précédente;TOUTES;33;Identique;Œil et machine;;
 gendarmerie;âge minimum;18;;2026;avis-2026-gendarmerie;1;1;Année précédente;18;33;Identique;Œil et machine;;
 gendarmerie;âge maximum;24;Au 1er septembre 2026;2026;avis-2026-gendarmerie;1;1;Année précédente;24;33;Identique;Œil et machine;;
@@ -451,7 +504,8 @@ gendarmerie;ouverture;2026-03-25;À partir de 8 h;2026;avis-2026-gendarmerie;1;1
 gendarmerie;clôture;2026-04-15;Avant 16 h. Avant les résultats du bac;2026;avis-2026-gendarmerie;1;1;Année précédente;;33;Absent du guide;Œil, deux fois;;
 gendarmerie;adresse de candidature;recrutement.gr.ma;;2026;avis-2026-gendarmerie;1;1;Année précédente;recrutement.gr.ma;33;Identique;Œil et machine;;
 gendarmerie;sélection;Présélection sur dossier, visite médicale, tests psychologiques et sportifs;;2026;avis-2026-gendarmerie;1;1;Année précédente;;33;Non comparé;Œil, deux fois;;
-gendarmerie;règle;Être célibataire;;2026;avis-2026-gendarmerie;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
+gendarmerie;règle;Être célibataire, de nationalité marocaine et sans condamnation judiciaire;;2026;avis-2026-gendarmerie;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
+gendarmerie;règle;Adresse électronique active obligatoire : la convocation arrive par courriel;;2026;avis-2026-gendarmerie;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
 police;durée;1 an;;2019;decret-police-2019;17;1;Année précédente;;;Absent du guide;Œil et machine;;
 police;séries;TOUTES;;2026;avis-2026-police;2;1;Année précédente;TOUTES;34;Identique;Œil et machine;;
 police;âge minimum;21;Pas possible juste après le bac à 18 ans;2026;avis-2026-police;2;1;Année précédente;21;34;Identique;Œil et machine;;
@@ -466,7 +520,13 @@ police;places;4890;;2026;avis-2026-police;2;1;Année précédente;;;Non comparé
 police;adresse de candidature;concours.dgsn.gov.ma;;2026;avis-2026-police;3;1;Année précédente;concours.dgsn.gov.ma;34;Identique;Œil et machine;;
 police;règle;Engagement de servir au moins 8 ans;;2026;avis-2026-police;4;1;Année précédente;;34;Absent du guide;Œil et machine;;Conditions
 police;règle;Vue totale d'au moins 15/10 sans lunettes ni lentilles;;2026;avis-2026-police;2;1;Année précédente;Vue totale d'au moins 15/10 sans lunettes ni lentilles;34;Identique;Œil et machine;;Conditions
+police;règle;Entendre un chuchotement à 50 cm et une voix forte à 5 m;;2026;avis-2026-police;2;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
 police;sélection;Présélection sur dossier, écrit, oral et course de 1 500 m;"Écrit en arabe, 1 h, coefficient 2 ; oral de culture générale, 15 min, coefficient 4 ; course, coefficient 1";2026;avis-2026-police;2;1;Année précédente;;34;Non comparé;Œil, deux fois;;
+police;règle;Déposer soi-même le dossier au service de police proche de chez soi : par la poste, il est refusé;;2026;avis-2026-police;3;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
+police;règle;Se présenter à un seul concours de police : une seule candidature est acceptée;;2026;avis-2026-police;3;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
+police;règle;Une information fausse annule la candidature;;2026;avis-2026-police;3;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
+police;règle;Convocation à télécharger sur le site du concours, après un courriel ou un SMS;;2026;avis-2026-police;3;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
+police;règle;Questionnaire médical : à remplir une seule fois sur le site et à imprimer. Il est demandé après l'écrit;;2026;avis-2026-police;3;1;Année précédente;;;Absent du guide;Œil, deux fois;;Sélection
 isic;durée;3 ans;;2026;site-isic-2026;;1;Année précédente;3 ans;36;Identique;Lu sur le site;;
 isic;séries;TOUTES;;2026;avis-2026-isic;1;1;Année précédente;TOUTES;36;Identique;Œil et machine;;
 isic;âge minimum;17;;2026;avis-2026-isic;1;1;Année précédente;17;36;Identique;Œil et machine;;
@@ -477,7 +537,9 @@ isic;clôture;2026-06-18;Avant minuit;2026;avis-2026-isic;2;1;Année précédent
 isic;écrit;2026-07-12;8 h 30;2026;avis-2026-isic;1;1;Année précédente;;36;Absent du guide;Œil et machine;;
 isic;adresse de candidature;preinscription.isic.ma;;2026;avis-2026-isic;1;1;Année précédente;preinscription.isic.ma;36;Identique;Œil et machine;;
 isic;règle;Trois sections : arabe, français, anglais;;2026;avis-2026-isic;2;1;Année précédente;Deux sections : arabe et français;36;Erreur du guide;Œil et machine;;Présentation
+isic;règle;Externat : pas d'internat;;2026;avis-2026-isic;2;1;Année précédente;;;Absent du guide;Œil, deux fois;;Présentation
 isic;sélection;Présélection sur dossier, écrit, puis oral;Concours en arabe, en français ou en anglais, au choix. Écrit : connaissances et culture;2026;avis-2026-isic;2;1;Année précédente;;36;Non comparé;Œil, deux fois;;
+isic;règle;Liste des candidats retenus pour l'écrit : sur isic.ac.ma;;2026;avis-2026-isic;2;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
 ismac;durée;3 ans;;2012;decret-ismac-2012;6;1;Année précédente;;;Absent du guide;Œil et machine;Six semestres;
 ismac;âge minimum;17;;2026;avis-2026-ismac;2;1;Année précédente;;37;Absent du guide;Œil et machine;;
 ismac;âge maximum;25;À la date du concours;2026;avis-2026-ismac;2;1;Année précédente;25;37;Identique;Œil et machine;;
@@ -491,6 +553,9 @@ ismac;séries;SM-A, SM-B, SP, SVT, STE;Son et image. Bac professionnel : « main
 ismac;séries;PRO-SEN, PRO-MIR;;2026;avis-2026-ismac;2;3;Incertaine;;;Non comparé;;L'avis écrit « الصيانة والأنظمة الرقمية », qui n'est le nom exact d'aucun bac professionnel;
 ismac;année du bac;Année du concours ou année précédente;En 2026 : bac 2026 ou 2025;2026;avis-2026-ismac;2;1;Année précédente;;37;Absent du guide;Œil, deux fois;Ajouté à l'étape 4;
 ismac;sélection;Présélection sur dossier, écrit, puis oral;"Écrit : sujet général (2 h), sujet de la filière en français (2 h), anglais ou espagnol (1 h) ; oral : présenter un projet";2026;avis-2026-ismac;3;1;Année précédente;;37;Non comparé;Œil, deux fois;;
+ismac;règle;La convocation arrive par courriel, avec le lieu de l'écrit;;2026;avis-2026-ismac;3;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
+ismac;règle;"Cours en français ; certains modules en arabe et en anglais";;2026;avis-2026-ismac;3;1;Année précédente;;;Absent du guide;Œil, deux fois;;Présentation
+ismac;règle;Externat : pas d'internat;;2026;avis-2026-ismac;3;1;Année précédente;;;Absent du guide;Œil, deux fois;;Présentation
 inba;durée;3 ans;;2022;decret-inba-2022;7;1;Année précédente;;;Absent du guide;Œil et machine;Six semestres. Le guide dit 4 ans;
 inba;séries;TOUTES;;2026;avis-2026-inba;1;1;Année précédente;TOUTES;38;Identique;Œil et machine;;
 inba;âge minimum;17;;2026;avis-2026-inba;1;1;Année précédente;17;38;Identique;Œil et machine;;
@@ -503,6 +568,7 @@ inba;épreuves;Arabe, français, dessin, peinture;Notées sur 60 en tout. Il fau
 inba;sélection;Épreuves écrites et de dessin, puis oral;;2026;avis-2026-inba;1;1;Année précédente;;;Absent du guide;Œil et machine;;
 inba;règle;Dossier papier : à déposer à l'institut à Tétouan ou à envoyer par la poste;;2026;avis-2026-inba;3;1;Année précédente;;;Non comparé;;;Candidature
 inba;règle;Envoyer aussi le dossier en PDF, par le lien et à l'adresse électronique écrits dans l'avis;;2026;avis-2026-inba;3;1;Année précédente;;;Non comparé;;;Candidature
+inba;règle;Choisir une seule ville et une seule filière : le choix est définitif, et le concours se passe dans cette ville;;2026;avis-2026-inba;1, 3;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
 esba;durée;4 ans;;2025;avis-2025-esba;1;1;Année précédente;4 ans;39;Identique;Œil et machine;;
 esba;séries;TOUTES;;2025;avis-2025-esba;1;1;Année précédente;TOUTES;39;Identique;Œil et machine;;
 esba;âge minimum;17;;2025;avis-2025-esba;1;1;Année précédente;17;39;Identique;Œil et machine;;
@@ -529,8 +595,11 @@ ensad;places;60;Design graphique et numérique 40, métiers du cinéma et de l'a
 ensad;adresse de candidature;www.cursussup.gov.ma;;2026;note-2026-ensad;3;1;Année précédente;www.cursussup.gov.ma;40;Identique;Œil et machine;;
 ensad;règle;Ne pas répondre à une proposition dans le délai vaut refus définitif : l'élève sort de toute la procédure;;2026;note-2026-ensad;4;1;Année précédente;;40;Absent du guide;Œil et machine;;Candidature
 ensad;règle;Un choix obtenu annule tous les choix classés après lui;;2026;note-2026-ensad;4;1;Année précédente;;40;Absent du guide;Œil et machine;;Après les résultats
+ensad;règle;Pour améliorer son choix : cliquer sur « تحسين الاختيار » sur la plateforme;;2026;note-2026-ensad;4;1;Année précédente;;;Absent du guide;Œil, deux fois;;Après les résultats
+ensad;règle;D'autres listes d'attente peuvent sortir : regarder souvent www.cursussup.gov.ma;;2026;note-2026-ensad;4;1;Année précédente;;;Absent du guide;Œil, deux fois;;Après les résultats
 ensad;qui peut déposer;Élève inscrit en terminale, ou bachelier de l'année précédente;;2026;note-2026-ensad;2;1;Année précédente;;40;Absent du guide;Œil et machine;;
 ensad;règle;Bac étranger : pièces à déposer avant la clôture générale;Au plus tard le 5 août 2026;2026;note-2026-ensad;4;1;Année précédente;;40;Absent du guide;Œil, deux fois;Ajouté à l'étape 4;Candidature
+ensad;règle;Après la clôture, les choix et leur ordre ne peuvent plus changer;;2026;note-2026-ensad;3;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
 ensad;sélection;(75 % national + 25 % régional) × coefficient de la série;Sur dossier, sans épreuve;2026;note-2026-ensad;2;1;Année précédente;;40;Non comparé;Œil, deux fois;;
 ensad;âge libre;Pas de limite d'âge dans l'avis officiel;;2026;note-2026-ensad;2;1;Année précédente;;;Absent du guide;Œil et machine;;
 isitt;durée;3 ans;;2025;arrete-isitt-2025;3;1;Année précédente;;;Absent du guide;Œil et machine;Six semestres;
@@ -543,6 +612,7 @@ isitt;présélection;2026-07-15;;2026;avis-2026-isitt;1;1;Année précédente;;4
 isitt;écrit;2026-07-19;;2026;avis-2026-isitt;1;1;Année précédente;;43;Absent du guide;Œil et machine;;
 isitt;adresse de candidature;concours-isitt.tourisme.gov.ma;;2026;avis-2026-isitt;1;1;Année précédente;www.isitt.ma, écrit aussi www.isite.ma par erreur;43;Changé depuis;Œil et machine;;
 isitt;sélection;Présélection sur la moyenne du bac, écrit, puis oral;"Écrit : culture générale, français, anglais (1 h) ; oral en français et en anglais";2026;avis-2026-isitt;1;1;Année précédente;;43;Non comparé;Œil, deux fois;;
+isitt;règle;"Liste des convoqués sur www.isitt.ma ; la convocation se retire à l'institut le jour du concours";;2026;avis-2026-isitt;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
 insap;durée;3 ans;;2011;decret-insap-2011;2;1;Année précédente;;;Absent du guide;Œil et machine;Six semestres;
 insap;âge maximum;25;À la clôture des inscriptions;2026;avis-2026-insap;1;1;Année précédente;25;44;Identique;Œil, deux fois;;
 insap;ouverture;2026-06-10;;2026;avis-2026-insap;1;1;Année précédente;;44;Absent du guide;Œil et machine;;
@@ -551,6 +621,9 @@ insap;écrit;2026-07-26;8 h 30;2026;avis-2026-insap;1;1;Année précédente;;44;
 insap;épreuves;Traduction (coefficient 2), deuxième langue (coefficient 1), test psychotechnique (coefficient 2);;2026;avis-2026-insap;1;1;Année précédente;Traduction (coefficient 2), deuxième langue (coefficient 1), test psychotechnique (coefficient 2);44;Identique;Œil et machine;;
 insap;adresse de candidature;concoursinsap.minculture.gov.ma;;2026;avis-2026-insap;1;1;Année précédente;concoursinsap.minculture.gov.ma;44;Identique;Œil et machine;;
 insap;séries;TOUTES;;2026;avis-2026-insap;1;1;Année précédente;TOUTES;44;Identique;Œil et machine;Aucune série demandée;
+insap;règle;Pas de convocation : la liste publiée sur insap.ac.ma en tient lieu;;2026;avis-2026-insap;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
+insap;règle;Une information fausse annule la candidature;;2026;avis-2026-insap;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
+insap;règle;Externat : logement à demander sur logement.onousc.ma;;2026;avis-2026-insap;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Présentation
 esith-licence;frais de dossier;500;DH;2026;site-esith-2026;;1;Année précédente;500;41;Identique;Lu sur le site;;
 esith-licence;coût annuel;25000;DH : 12 500 à l'inscription et 12 500 en janvier;2026;site-esith-2026;;1;Année précédente;25000;41;Identique;Lu sur le site;;
 esith-licence;séries;SM-A, SM-B, SP, SVT, SAGR, STE, STM, ECO, SGC;"Développement en habillement ; achats et sourcing";2026;site-esith-2026;;1;Année précédente;SM-A, SM-B, SP, SVT, SAGR, STE, STM, ECO, SGC;41;Identique;Lu sur le site;« Accessible aux bacheliers scientifiques ou économiques ». Bac économique : ces deux filières seulement;
@@ -564,6 +637,9 @@ esith-licence;adresse de candidature;konosys.esith.ac.ma;;2026;site-esith-2026;;
 esith-licence;site officiel;www.esith.ac.ma;;2026;site-esith-2026;;1;Année précédente;;;Absent du guide;Lu sur le site;;
 esith-licence;règle;Inscription et assurance : 900 DH. Internat possible pour ceux qui n'habitent pas Casablanca, selon les places;;2026;site-esith-2026;;1;Année précédente;;;Absent du guide;Œil et machine;;Présentation
 esith-licence;âge libre;Pas de limite d'âge dans l'avis officiel;;2026;site-esith-2026;;1;Année précédente;;;Absent du guide;Œil et machine;;
+esith-licence;règle;Payer les 500 DH à la banque, par versement ou virement ordinaire : ni espèces, ni application mobile;;2026;site-esith-2026;;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
+esith-licence;règle;Écrire le numéro de la carte nationale du candidat sur l'ordre de paiement;;2026;site-esith-2026;;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
+esith-licence;règle;Un seul paiement suffit pour se présenter en licence et en technicien spécialisé;;2026;site-esith-2026;;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
 aat;âge minimum;18;;2026;site-aat-2026;;1;Année précédente;18;42;Identique;Lu sur le site;;
 aat;âge maximum;30;À la date du concours;2026;site-aat-2026;;1;Année précédente;30;42;Identique;Lu sur le site;;
 aat;séries;TOUTES;;2026;site-aat-2026;;1;Année précédente;TOUTES;42;Identique;Lu sur le site;;
@@ -572,6 +648,7 @@ aat;écrit;2026-09-19;Date lue dans un extrait du site de l'école;2026;croise-a
 aat;sélection;Présélection, écrit, puis oral;Présélection sur les notes des deux années du bac et sur des œuvres de calligraphie;2026;site-aat-2026;;1;Année précédente;Écrit, puis oral;42;Identique;Lu sur le site;;
 aat;durée;2 ans;;2026;site-aat-2026;;1;Année précédente;;;Absent du guide;Lu sur le site;;
 aat;règle;Le bac n'est pas exigé : il faut avoir le niveau du bac;;2026;site-aat-2026;;1;Année précédente;Le bac n'est pas exigé : il faut avoir terminé l'année de terminale;42;Identique;Lu sur le site;;Conditions
+aat;règle;Nationalité marocaine exigée;;2026;site-aat-2026;;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
 aat;règle;Bourse de 3 000 DH par mois pour les étudiants;;2026;site-aat-2026;;1;Année précédente;;;Absent du guide;Lu sur le site;;Présentation
 aat;places;12;Nombre maximal;2026;site-aat-2026;;1;Année précédente;;;Absent du guide;Lu sur le site;;
 aat;épreuves;Un sujet écrit et un sujet pratique de calligraphie arabe, puis un entretien;;2026;site-aat-2026;;1;Année précédente;;;Absent du guide;Lu sur le site;;
@@ -585,7 +662,7 @@ cpge;inscription début;2026-06-26;;2026;note-2026-cpge;3;1;Année précédente;
 cpge;inscription fin;2026-07-04;;2026;note-2026-cpge;3;1;Année précédente;;46;Absent du guide;Œil et machine;;
 cpge;liste d'attente fin;2026-09-23;Dernier tour, sur place, de 9 h à 11 h : MPSI le 21 septembre, PCSI et TSI le 22, ECS et ECT le 23;2026;note-2026-cpge-annexes;23;1;Année précédente;;46;Absent du guide;Œil et machine;;
 cpge;règle;Un élève reçu au rattrapage peut entrer par la liste d'attente, à condition d'avoir candidaté avant la clôture;;2026;note-2026-cpge;3;1;Année précédente;;46;Absent du guide;Œil et machine;;Après les résultats
-cpge;règle;En liste d'attente, cliquer sur « se préinscrire » à chaque tour : le clic ne s'annule pas;En 2026 : 17-18 juillet, 1er-2 septembre, 12-14 septembre;2026;note-2026-cpge-annexes;16, 17, 20;1;Année précédente;;46;Absent du guide;Œil et machine;;Après les résultats
+cpge;règle;En liste d'attente, cliquer sur « se préinscrire » à chaque tour : le clic ne s'annule pas;En 2026 : 17-18 juillet (inscription 23-31 juillet), 1er-2 septembre (inscription 8-11 septembre), 12-14 septembre (inscription 17-19 septembre);2026;note-2026-cpge-annexes;16, 17, 20, 21, 23, 24, 25;1;Année précédente;;46;Absent du guide;Œil et machine;;Après les résultats
 cpge;places;4979;Première année;2026;note-2026-cpge;1;1;Année précédente;;;Non comparé;Œil et machine;;
 cpge;adresse de candidature;www.cpge.ac.ma;;2026;note-2026-cpge;1;1;Année précédente;www.cpge.ac.ma;46;Identique;Œil et machine;;
 cpge;adresse de candidature;massarservice.men.gov.ma/moutamadris;;2026;note-2026-cpge;2;1;Année précédente;massarservice.men,gov,ma/moutamadris;46;Erreur du guide;Œil et machine;;
@@ -597,6 +674,11 @@ cpge;nombre de choix;3;Trois filières au plus, à classer avec leurs centres;20
 cpge;règle;Les SVT ne comptent pas dans la note de sélection;;2026;note-2026-cpge-guide;23;1;Année précédente;;46;Absent du guide;Œil, deux fois;"Ajouté à l'étape 4 ; La ligne « sciences de la vie et de la Terre » est vide pour toutes les filières";Sélection
 cpge;règle;Les matières qui pèsent le plus, avec leur coefficient;MPSI : maths 4, physique-chimie 3. PCSI : physique-chimie 4, maths 3. TSI : maths 3, physique-chimie 2, sciences de l'ingénieur 2. ECS : maths 4, français 2, deuxième langue 2. ECT : maths 2,5, français 1,5;2026;note-2026-cpge-guide;23;1;Année précédente;;46;Absent du guide;Œil, deux fois;Ajouté à l'étape 4;Sélection
 cpge;règle;Dès les résultats du bac, vérifier ses notes dans son espace de candidature;Une réclamation avec justificatif est possible sur la même plateforme;2026;note-2026-cpge-guide;8, 9, 12;1;Année précédente;;46;Absent du guide;Œil, deux fois;Ajouté à l'étape 4;Après les résultats
+cpge;règle;Un choix obtenu annule tous les choix classés après lui;;2026;note-2026-cpge;2;1;Année précédente;;;Absent du guide;Œil, deux fois;;Après les résultats
+cpge;règle;Inscription manquée : elle peut se rattraper au dernier tour, s'il reste des places;En 2026 : du 12 au 14 septembre;2026;note-2026-cpge;3;1;Année précédente;;;Absent du guide;Œil, deux fois;;Après les résultats
+cpge;règle;Un inscrit absent du centre au jour fixé est rayé de la liste;En 2026 : 12 septembre à midi;2026;note-2026-cpge-annexes;25;1;Année précédente;;;Absent du guide;Œil, deux fois;;Après les résultats
+cpge;règle;Se retirer définitivement ferme toutes les classes préparatoires publiques;;2026;note-2026-cpge;4;1;Année précédente;;;Absent du guide;Œil, deux fois;;Après les résultats
+cpge;règle;Bac étranger préparé dans une mission au Maroc : dossier à envoyer sur www.cpge.ac.ma;;2026;note-2026-cpge;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
 bts;durée;2 ans;;2026;arrete-bts-2026;5;1;Année précédente;;;Absent du guide;Œil et machine;Quatre semestres;
 bts;âge maximum;23;À la fin de septembre 2026;2026;note-2026-bts;1;1;Année précédente;;;Non comparé;Œil et machine;;
 bts;ouverture;2026-06-19;;2026;note-2026-bts;1;1;Année précédente;;48;Absent du guide;Œil et machine;;
@@ -604,9 +686,11 @@ bts;clôture;2026-07-15;;2026;note-2026-bts;2;1;Année précédente;;48;Absent d
 bts;nombre de choix;6;La plateforme peut en ajouter 3;2026;note-2026-bts;1;1;Année précédente;;48;Absent du guide;Œil et machine;;
 bts;adresse de candidature;massarservice.men.gov.ma/moutamadris;;2026;note-2026-bts;1;1;Année précédente;massarservice.men,gov,ma/moutamadris et ebts.men.gov.ma;48;Erreur du guide;Œil et machine;;
 bts;règle;Un code secret est nécessaire, à demander avant la candidature à son lycée ou à la direction provinciale;;2026;note-2026-bts;2;1;Année précédente;;48;Absent du guide;Œil et machine;;Candidature
+bts;règle;Étranger avec un bac étranger : dossier à déposer à l'AMCI;;2026;note-2026-bts;3;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
 bts;règle;26 spécialités sur 31 réservent au moins la moitié des places aux bacs généraux;;2026;note-2026-bts;20;1;Année précédente;25 % seulement pour les bacs généraux;48;Erreur du guide;Œil et machine;"Détail dans bts-specialites.csv ; 27 sur 30 en 2025";Sélection
 bts;séries;TOUTES;Selon la spécialité : voir bts-specialites.csv;2026;note-2026-bts;20;1;Année précédente;TOUTES;48;Identique;Œil et machine;;
 bts;règle;En liste d'attente, se présenter au centre le jour fixé : un absent perd son droit;48 heures ensuite pour déposer l'original du bac;2026;note-2026-bts;3;1;Année précédente;;48;Absent du guide;Œil et machine;;Après les résultats
+bts;règle;Les listes d'attente ont chacune leur dernier jour d'inscription;En 2026 : 4 septembre, 11 septembre, 21 septembre, puis du 24 au 29 septembre;2026;note-2026-bts;4;1;Année précédente;;;Absent du guide;Œil, deux fois;;Après les résultats
 bts;résultats;2026-07-20;Liste principale;2026;note-2026-bts;4;1;Année précédente;;48;Absent du guide;Œil, deux fois;;
 bts;inscription fin;2026-07-27;Un absent perd son droit;2026;note-2026-bts;4;1;Année précédente;;48;Absent du guide;Œil, deux fois;;
 bts;liste d'attente fin;2026-09-29;Listes du 28 juillet, des 7 et 15 septembre, puis présence du 24 au 29 septembre;2026;note-2026-bts;4;1;Année précédente;;48;Absent du guide;Œil et machine;;
@@ -631,10 +715,13 @@ licence-education;note éliminatoire;5;Moins de 5/20 à l'oral;2026;note-2026-li
 licence-education;nombre de choix;3;Au plus par catégorie;2026;note-2026-licence-education;4;1;Année précédente;;56;Absent du guide;Œil et machine;;
 licence-education;adresse de candidature;www.cursussup.gov.ma;;2026;note-2026-licence-education;4;1;Année précédente;www.cursussup.gov.ma;56;Identique;Œil et machine;;
 licence-education;sélection;(75 % national + 25 % régional) × coefficient de la série pour 75 % de la note, oral pour 25 %;Présélection sur dossier, puis oral;2026;note-2026-licence-education;10;1;Année précédente;(75 % national + 25 % régional) × coefficient de la série pour 75 % de la note, oral pour 25 %;56;Identique;Œil, deux fois;;
+licence-education;règle;Admis : déposer l'original du bac dans le délai, sinon la place est donnée à un autre;;2026;note-2026-licence-education;6;1;Année précédente;;;Absent du guide;Œil, deux fois;;Après les résultats
 licence-education;règle;Un choix obtenu annule tous les choix classés après lui;;2026;note-2026-licence-education;6;1;Année précédente;;56;Absent du guide;Œil et machine;;Après les résultats
 licence-education;règle;Pour améliorer son choix : cliquer sur « تحسين الاختيار » et déposer son dossier dans l'établissement déjà obtenu;;2026;note-2026-licence-education;6;1;Année précédente;;56;Absent du guide;Œil et machine;;Après les résultats
+licence-education;règle;D'autres listes d'attente peuvent sortir : regarder souvent www.cursussup.gov.ma;;2026;note-2026-licence-education;6;1;Année précédente;;;Absent du guide;Œil, deux fois;;Après les résultats
 licence-education;qui peut déposer;Élève inscrit en terminale, ou bachelier de l'année précédente;;2026;note-2026-licence-education;3;1;Année précédente;;56;Absent du guide;Œil et machine;;
 licence-education;règle;Bac étranger : pièces à déposer avant la clôture générale;Au plus tard le 5 août 2026;2026;note-2026-licence-education;4;1;Année précédente;;56;Absent du guide;Œil, deux fois;Ajouté à l'étape 4;Candidature
+licence-education;règle;Après la clôture, les choix ne peuvent plus changer;;2026;note-2026-licence-education;4;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
 edhh;durée;4 ans;Huit semestres, dont deux préparatoires;2026;avis-2026-edhh;1;1;Année précédente;4 ans;58;Identique;Œil et machine;;
 edhh;moyenne minimale;12;12/20 en moyenne générale, en arabe, en français et en anglais ou espagnol;2026;avis-2026-edhh;1;1;Année précédente;12;58;Identique;Œil et machine;;
 edhh;clôture;2026-07-09;Avant 16 h 30;2026;avis-2026-edhh;1;1;Année précédente;;58;Absent du guide;Œil et machine;;
@@ -649,6 +736,7 @@ edhh;séries;TOUTES;Bac du secondaire ou bac de l'enseignement traditionnel (« 
 edhh;sélection;Présélection, récitation du Coran, puis écrit;Écrit : culture islamique, arabe, français, anglais ou espagnol (2 h chacun);2026;avis-2026-edhh;1;1;Année précédente;;58;Non comparé;Œil, deux fois;;
 edhh;âge libre;Pas de limite d'âge dans l'avis officiel;;2026;avis-2026-edhh;1;1;Année précédente;;;Absent du guide;Œil et machine;;
 edhh;règle;Dossier papier : à déposer à Rabat ou à envoyer par la poste;Il doit arriver avant la date limite;2026;avis-2026-edhh;1;1;Année précédente;;;Non comparé;;;Candidature
+edhh;règle;Pas de convocation : la liste publiée sur www.edhh.ma en tient lieu;En 2026 : listes du 11 et du 14 juillet;2026;avis-2026-edhh;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
 imslec;diplôme;Licence en lectures et études coraniques;;2017;decret-quaraouiyine-2017;4;1;Année précédente;;;Absent du guide;Œil et machine;;
 imslec;âge maximum;30;À la date du concours;2026;avis-2026-imslec;1;1;Année précédente;30;58;Identique;Œil et machine;;
 imslec;clôture;2026-07-15;Avant 16 h;2026;avis-2026-imslec;1;1;Année précédente;;58;Absent du guide;Œil et machine;;
@@ -659,6 +747,7 @@ imslec;règle;Bourse de 2 000 DH par mois pour les étudiants admis;;2026;avis-2
 imslec;séries;TOUTES;;2026;avis-2026-imslec;1;1;Année précédente;TOUTES;58;Identique;Œil et machine;Aucune série demandée;
 imslec;sélection;Récitation du Coran, puis écrit;Écrit : sciences du Coran et hadith (3 h), arabe (3 h), culture générale (2 h);2026;avis-2026-imslec;1;1;Année précédente;;58;Non comparé;Œil, deux fois;;
 imslec;règle;Dossier papier : à déposer à l'institut ou à envoyer par la poste;Il doit arriver avant la date limite;2026;avis-2026-imslec;1;1;Année précédente;;;Non comparé;;;Candidature
+imslec;règle;Il faut réussir la récitation du Coran pour passer l'écrit;En 2026 : 22 juillet, récitation à 9 h, écrit à 15 h;2026;avis-2026-imslec;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Sélection
 ifps;diplôme;Diplôme de technicien;;1987;decret-formation-pro-1987;5;1;Année précédente;;;Absent du guide;Œil et machine;;
 ifps;durée;2 ans;;2026;guide-2026;68;3;Incertaine;2 ans;68;Guide seul;Œil et machine;;
 ifps;âge maximum;30;À la date du concours;2025;note-2025-ifps;1;1;Année précédente;30;68;Identique;Œil et machine;;
@@ -670,10 +759,15 @@ ifps;note éliminatoire;5;Moins de 5/20 à l'écrit;2025;note-2025-ifps;3;1;Ann�
 ifps;adresse de candidature;ifps.sante.gov.ma;;2025;note-2025-ifps;2;1;Année précédente;ifps.sante.gov.ma;68;Identique;Œil et machine;;
 ifps;règle;Transport et assistance sanitaire : permis de conduire B ou C obligatoire;;2025;note-2025-ifps;1;1;Année précédente;;68;Absent du guide;Œil, deux fois;;Conditions
 ifps;règle;Un dossier auquel il manque un papier est annulé;;2025;note-2025-ifps;2;1;Année précédente;;68;Absent du guide;Œil, deux fois;;Candidature
-ifps;règle;Choisir plus d'un institut ou plus d'une spécialité, ou n'en choisir aucun, annule la candidature;;2025;note-2025-ifps;2;1;Année précédente;;68;Absent du guide;Œil, deux fois;;Candidature
+ifps;règle;Un seul institut, un seul niveau, une seule spécialité : en choisir plusieurs, ou oublier de choisir, annule la candidature;;2025;note-2025-ifps;2;1;Année précédente;;68;Absent du guide;Œil, deux fois;;Candidature
+ifps;règle;Après la confirmation en ligne, plus rien ne peut être changé;;2025;note-2025-ifps;2;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
+ifps;règle;Une information fausse annule la candidature;;2025;note-2025-ifps;2;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
+ifps;règle;Pas de convocation : la liste publiée sur www.sante.gov.ma en tient lieu;;2025;note-2025-ifps;3;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
 ifps;règle;Bac non exigé : niveau deuxième année du bac;;2025;note-2025-ifps;1;1;Année précédente;Bac non exigé : niveau deuxième année du bac;68;Identique;Œil et machine;;Conditions
+ifps;règle;Nationalité marocaine exigée;;2025;note-2025-ifps;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
 ifps;séries;TOUTES;;2025;note-2025-ifps;1;1;Année précédente;TOUTES;68;Identique;Œil et machine;Aucune série demandée : niveau deuxième année du bac;
 ifps;sélection;Présélection sur dossier, écrit, puis oral;"Écrit : culture générale et santé publique, 2 h, coefficient 2 ; oral : coefficient 1";2025;note-2025-ifps;3;1;Année précédente;;68;Absent du guide;Œil, deux fois;;
+ifps;règle;Admis : rejoindre l'institut dans les 5 jours après la rentrée, sinon la place va à la liste d'attente;;2025;note-2025-ifps;3;1;Année précédente;;;Absent du guide;Œil, deux fois;;Après les résultats
 imt;durée;2 ans;;2026;avis-2026-imt;1;1;Année précédente;2 ans;69;Identique;Œil et machine;;
 imt;séries;SM-A, SM-B, SP, SVT, STE, STM, PRO-ELEC, PRO-FABM, PRO-MAIN;;2026;avis-2026-imt;1;1;Année précédente;SM-A, SM-B, SP, SVT, STE, STM, PRO-ELEC, PRO-FABM, PRO-MAIN;69;Identique;Œil et machine;;
 imt;âge maximum;30;Au 30 septembre 2026;2026;avis-2026-imt;1;1;Année précédente;30;69;Identique;Œil et machine;;
@@ -681,6 +775,7 @@ imt;clôture;2026-07-14;L'avis écrit « avant le 15 juillet à minuit » : fini
 imt;places;66;Topographie 33, électromécanique et systèmes automatisés 33;2026;avis-2026-imt;1;1;Année précédente;;69;Absent du guide;Œil et machine;;
 imt;adresse de candidature;www.imt.ac.ma;;2026;avis-2026-imt;1;1;Année précédente;www.imt.ac.ma;69;Identique;Œil et machine;;
 imt;sélection;Sur dossier, sans épreuve pour les bacheliers;;2026;avis-2026-imt;1;1;Année précédente;Sur dossier, sans épreuve pour les bacheliers;69;Identique;Œil, deux fois;;
+imt;règle;Une information fausse ou manquante annule la candidature;;2026;avis-2026-imt;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
 ifmeree-ts;âge maximum;30;Au début de la formation;2026;avis-2026-ifmeree-ts;1;1;Année précédente;30;70;Identique;Œil et machine;;
 ifmeree-ts;frais de dossier;100;DH, non remboursables;2026;avis-2026-ifmeree-ts;1;1;Année précédente;;70;Absent du guide;Œil et machine;;
 ifmeree-ts;ouverture;2026-05-25;;2026;avis-2026-ifmeree-ts;1;1;Année précédente;;70;Absent du guide;Œil et machine;;
@@ -697,6 +792,8 @@ ifmeree-ts;inscription début;2026-09-14;;2026;avis-2026-ifmeree-ts;1;1;Année p
 ifmeree-ts;inscription fin;2026-09-18;;2026;avis-2026-ifmeree-ts;1;1;Année précédente;;70;Absent du guide;Œil, deux fois;Ajouté à l'étape 4;
 ifmeree-ts;liste d'attente fin;2026-09-25;Liste d'attente publiée le 19 septembre;2026;avis-2026-ifmeree-ts;1;1;Année précédente;;70;Absent du guide;Œil, deux fois;Ajouté à l'étape 4;
 ifmeree-ts;séries;PRO-AERO, PRO-FABM, PRO-MAIN, PRO-ELEC, PRO-MIR, PRO-SEN, PRO-AUTO, PRO-STRM, PRO-DESB, PRO-CHAN, PRO-ENR, PRO-FROID, PRO-MODE;;2026;avis-2026-ifmeree-ts;1;3;Incertaine;;;Non comparé;;L'avis écrit « professionnel industriel », sans liste;
+ifmeree-ts;règle;Une pièce manquante ou un faux numéro Massar fait supprimer la candidature;;2026;avis-2026-ifmeree-ts;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
+ifmeree-ts;règle;Jour de l'entretien : publié plus tard sur la plateforme, pour chaque institut;;2026;avis-2026-ifmeree-ts;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Sélection
 iftl;durée;2 ans;;2024;avis-2024-iftl;1;1;Année précédente;;;Absent du guide;Œil et machine;Bac+2 dans l’avis;
 iftl;séries;SM-A, SM-B, SP, SVT, SAGR, STE, STM, PRO;Technicien spécialisé. « Bac scientifique, technique ou professionnel »;2024;avis-2024-iftl;2;1;Année précédente;Toutes les séries;76;Erreur du guide;Œil et machine;;
 iftl;frais de dossier;150;DH;2024;avis-2024-iftl;2;1;Année précédente;;76;Absent du guide;Œil et machine;;
@@ -706,6 +803,7 @@ iftl;écrit;2024-07-10;Avis de 2024;2024;avis-2024-iftl;2;1;Année précédente;
 iftl;adresse de candidature;www.iftl.ma/candidature;;2026;guide-2026;76;3;Incertaine;www.iftl.ma/candidature;76;Guide seul;Œil et machine;;
 iftl;sélection;Présélection sur dossier, écrit, puis oral;;2024;avis-2024-iftl;2;1;Année précédente;Présélection, examen, puis entretien;76;Identique;Œil, deux fois;;
 iftl;site officiel;iftl.ma;;2024;avis-2024-iftl;2;1;Année précédente;;;Non comparé;;;
+iftl;règle;Dossier en ligne : une pièce manquante élimine le candidat;;2024;avis-2024-iftl;2;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
 ofppt;durée;2 ans;;2025;amci-2025;13;1;Année précédente;;;Absent du guide;Œil et machine;Technicien spécialisé. Pour le niveau technicien, le décret 2.86.325 dit : deux ans au moins;
 ofppt;ouverture;2026-05-06;5 ou 6 mai selon les sites;2026;site-ofppt;;2;Incertaine;;65;Absent du guide;Recherche web;;
 ofppt;clôture;2026-07-27;Technicien spécialisé : 27 ou 29 juillet selon les sites;2026;site-ofppt;;2;Incertaine;;65;Absent du guide;Recherche web;;
@@ -714,18 +812,23 @@ ofppt;âge maximum;30;Au 1er septembre de l'année;2026;site-myway-2026;;1;Anné
 ofppt;séries;;Selon la filière;2026;site-myway-2026;;1;Absente;;;Absent du guide;Œil et machine;;
 ofppt;règle;Technicien spécialisé : le bac est exigé. Technicien : il faut avoir terminé la deuxième année du bac;;2026;site-myway-2026;;1;Année précédente;;;Absent du guide;Œil et machine;;Conditions
 ofppt;règle;Pour chaque spécialité, le bac accepté est écrit sur le site de l’OFPPT;;2026;site-myway-2026;;1;Année précédente;;;Absent du guide;Œil et machine;;Conditions
+ofppt;règle;Ambulancier : permis de conduire depuis plus d'un an;;2026;site-myway-2026;;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
+ofppt;règle;Moniteur d'équitation : certificat médical d'aptitude;;2026;site-myway-2026;;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
 ofppt;sélection;Classement sur la moyenne du bac;Technicien spécialisé;2026;site-myway-2026;;1;Année précédente;;;Absent du guide;Œil et machine;;
 ofppt;règle;"Ordre du classement : 12/20 ou plus d'abord ; puis moins de 12 avec un bac sciences mathématiques, puis technique ou professionnel, puis les autres bacs";;2026;site-myway-2026;;1;Année précédente;;;Absent du guide;Œil et machine;;Sélection
 ofppt;règle;Inscription possible sans attendre le classement avec 12/20 ou plus, ou avec un bac technique ou professionnel qui correspond à la filière;;2026;site-myway-2026;;1;Année précédente;;;Absent du guide;Œil et machine;;Sélection
+ofppt;règle;Technicien, et préparateur en pharmacie : test psychotechnique, organisé en quatre sessions nationales;;2026;site-myway-2026;;1;Année précédente;;;Absent du guide;Œil, deux fois;;Sélection
 ofppt;adresse de candidature;inscription.myway.ac.ma;;2026;site-myway-2026;;1;Année précédente;www.inscription.ofppt.ma;65;Changé depuis;Œil et machine;;
 ismtl;durée;2 ans;;2026;site-myway-2026;;1;Année précédente;;;Absent du guide;Œil et machine;Quatre semestres sur les fiches. Le décret 2.86.325 dit : deux ans au moins;
 ismtl;âge maximum;30;Au 1er septembre de l'année;2026;site-myway-2026;;1;Année précédente;;;Absent du guide;Œil et machine;;
 ismtl;séries;;Selon la filière;2026;site-myway-2026;;1;Absente;;;Absent du guide;Œil et machine;;
 ismtl;règle;Technicien spécialisé : le bac est exigé. Technicien : il faut avoir terminé la deuxième année du bac;;2026;site-myway-2026;;1;Année précédente;;;Absent du guide;Œil et machine;;Conditions
 ismtl;règle;Pour chaque spécialité, le bac accepté est écrit sur le site de l’OFPPT;;2026;site-myway-2026;;1;Année précédente;;;Absent du guide;Œil et machine;;Conditions
+ismtl;règle;Moniteur d'auto-école : permis B depuis au moins 2 ans et casier judiciaire de moins de 3 mois;;2026;site-myway-2026;;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
 ismtl;sélection;Classement sur la moyenne du bac;Technicien spécialisé;2026;site-myway-2026;;1;Année précédente;;;Absent du guide;Œil et machine;;
 ismtl;règle;"Ordre du classement : 12/20 ou plus d'abord ; puis moins de 12 avec un bac sciences mathématiques, puis technique ou professionnel, puis les autres bacs";;2026;site-myway-2026;;1;Année précédente;;;Absent du guide;Œil et machine;;Sélection
 ismtl;règle;Inscription possible sans attendre le classement avec 12/20 ou plus, ou avec un bac technique ou professionnel qui correspond à la filière;;2026;site-myway-2026;;1;Année précédente;;;Absent du guide;Œil et machine;;Sélection
+ismtl;règle;Technicien : test psychotechnique, organisé en quatre sessions nationales;;2026;site-myway-2026;;1;Année précédente;;;Absent du guide;Œil, deux fois;;Sélection
 ismtl;adresse de candidature;inscription.myway.ac.ma;;2026;site-myway-2026;;1;Année précédente;;;Absent du guide;Œil et machine;;
 ifmbtp;âge minimum;17;;2026;site-ifmbtp-2026;;1;Année précédente;17;72;Identique;Lu sur le site;;
 ifmbtp;séries;SM-A, SM-B, SP, SVT, SAGR, STE, STM;Bâtiment et travaux publics. L'école écrit « bac scientifique ou technique »;2026;site-ifmbtp-2026;;1;Année précédente;SM-A, SM-B, SP, SVT, SAGR, STE, STM;72;Identique;Lu sur le site;;
@@ -744,6 +847,7 @@ ismc;règle;Pour chaque spécialité, le bac accepté est écrit sur le site de 
 ismc;sélection;Classement sur la moyenne du bac;Technicien spécialisé;2026;site-myway-2026;;1;Année précédente;;;Absent du guide;Œil et machine;;
 ismc;règle;"Ordre du classement : 12/20 ou plus d'abord ; puis moins de 12 avec un bac sciences mathématiques, puis technique ou professionnel, puis les autres bacs";;2026;site-myway-2026;;1;Année précédente;;;Absent du guide;Œil et machine;;Sélection
 ismc;règle;Inscription possible sans attendre le classement avec 12/20 ou plus, ou avec un bac technique ou professionnel qui correspond à la filière;;2026;site-myway-2026;;1;Année précédente;;;Absent du guide;Œil et machine;;Sélection
+ismc;règle;Technicien : test psychotechnique, organisé en quatre sessions nationales;;2026;site-myway-2026;;1;Année précédente;;;Absent du guide;Œil, deux fois;;Sélection
 ismc;adresse de candidature;inscription.myway.ac.ma;;2026;site-myway-2026;;1;Année précédente;;;Absent du guide;Œil et machine;;
 esith-ts;âge maximum;23;À la date du concours;2026;site-esith-ts-2026;;1;Année précédente;23;75;Identique;Lu sur le site;;
 esith-ts;frais de dossier;500;DH;2026;site-esith-ts-2026;;1;Année précédente;500;75;Identique;Lu sur le site;;
@@ -754,6 +858,9 @@ esith-ts;séries;SM-A, SM-B, SP, SVT, SAGR, STE, STM;;2026;site-esith-ts-2026;;1
 esith-ts;durée;2 ans;;2026;site-esith-ts-2026;;1;Année précédente;2 ans;75;Identique;Lu sur le site;;
 esith-ts;site officiel;www.esith.ac.ma;;2026;site-esith-ts-2026;;1;Année précédente;;;Absent du guide;Lu sur le site;;
 esith-ts;règle;Inscription et assurance : 900 DH. Internat possible pour ceux qui n'habitent pas Casablanca, selon les places;;2026;site-esith-ts-2026;;1;Année précédente;;;Absent du guide;Œil et machine;;Présentation
+esith-ts;règle;Payer les 500 DH à la banque, par versement ou virement ordinaire : ni espèces, ni application mobile;;2026;site-esith-2026;;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
+esith-ts;règle;Écrire le numéro de la carte nationale du candidat sur l'ordre de paiement;;2026;site-esith-2026;;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
+esith-ts;règle;Un seul paiement suffit pour se présenter en licence et en technicien spécialisé;;2026;site-esith-2026;;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
 iav;durée;5 ans;Ingénieur;2026;site-iav-2026;;1;Année précédente;;;Absent du guide;Œil et machine;;
 iav;durée;6 ans;Vétérinaire;2026;site-iav-2026;;1;Année précédente;;;Absent du guide;Œil et machine;;
 iav;séries;SM-A, SM-B, SP, SVT, SAGR;;2026;avis-2026-apesa;1;1;Année précédente;SM-A, SM-B, SP, SVT, SAGR;78;Identique;Œil et machine;;
@@ -764,6 +871,7 @@ iav;écrit;2026-07-19;Date prévisionnelle;2026;avis-2026-apesa;2;1;Année préc
 iav;frais de dossier;150;DH;2026;avis-2026-apesa;2;1;Année précédente;150;78;Identique;Œil et machine;;
 iav;adresse de candidature;apesa.iav.ac.ma;;2026;avis-2026-apesa;2;1;Année précédente;www.iav.ac.ma;78;Erreur du guide;Œil et machine;;
 iav;sélection;Présélection sur les notes du bac, puis écrit;;2026;avis-2026-apesa;2;1;Année précédente;Présélection sur dossier, puis écrit;78;Non comparé;Œil, deux fois;;
+iav;règle;Bac d'une mission étrangère : envoyer ses notes à l'adresse écrite dans l'avis, dès les résultats;;2026;avis-2026-apesa;2;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
 enam;durée;5 ans;;2025;amci-2025;5;1;Année précédente;;;Absent du guide;Œil et machine;;
 enam;âge maximum;23;Au 31 décembre;2026;site-enam-2026;;1;Année précédente;23;79;Identique;Lu sur le site;;
 enam;année du bac;Année du concours;;2026;site-enam-2026;;1;Année précédente;Année du concours;79;Identique;Lu sur le site;;
@@ -774,6 +882,7 @@ enam;clôture;2026-07-15;Même date sur deux sites privés;2026;croise-enam;;2;I
 enam;écrit;2026-07-23;Même date sur deux sites privés;2026;croise-enam;;2;Incertaine;;;Absent du guide;Extraits de recherche web;Second site : https://www.tawjihnet.net/inscription-enam-ena-meknes-2026-2027/;
 enam;sélection;Présélection sur les notes du bac, puis écrit;La note de l’examen national compte. Écrit : mathématiques, physique-chimie, SVT;2026;site-enam-2026;;1;Année précédente;Présélection sur les notes du bac, puis écrit;79;Identique;Lu sur le site;;
 enam;site officiel;www.enameknes.ac.ma;;2026;site-enam-2026;;1;Année précédente;;;Absent du guide;Lu sur le site;;
+enam;règle;Convocation à télécharger sur la plateforme : un courriel prévient quand elle est prête;;2026;site-enam-2026;;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
 itsa-zraib;âge maximum;30;Au jour du concours;2026;avis-2026-itsa-zraib;1;1;Année précédente;30;80;Identique;Œil, deux fois;L'affiche écrit 30 ans au plus à la date du concours. La page du ministère écrit « moins de 30 ans à la rentrée »;
 itsa-zraib;adresse de candidature;concours.agriculture-fpa.ma;;2026;avis-2026-itsa-zraib;1;1;Année précédente;concours.fpa-agriculture.ma;80;Différent;Œil, deux fois;"Adresse imprimée dans les avis 2026-2027 des instituts agricoles ; elle s'ouvre le 29/12/2026. La page du ministère écrit une autre adresse, fpa-concours.agriculture.gov.ma";
 itsa-zraib;séries;SM-A, SM-B, SP, SVT, SAGR, ECO;Gestion des entreprises agricoles;2026;site-agriculture-2026;;1;Année précédente;SP, SVT, SAGR, SM-A, SM-B, ECO;80;Identique;Texte de la page;"Texte complet de la page transmis par le commanditaire le 29/12/2026 ; il concorde avec l'extrait du moteur de recherche";
@@ -796,9 +905,11 @@ cha;clôture;2026-07-20;Avant midi;2026;avis-2026-cha;2;1;Année précédente;;;
 cha;sélection;Présélection, écrit, puis oral;"Notes qui comptent : français au régional ; mathématiques, physique-chimie, SVT et anglais au national";2026;avis-2026-cha;2;1;Année précédente;Présélection, puis oral;81;Différent;Œil, deux fois;Le guide n'écrit pas d'épreuve écrite;
 cha;site officiel;cha-agadir.ma;;2026;avis-2026-cha;2;1;Année précédente;;;Absent du guide;Œil, deux fois;Écrit dans les avis de concours du complexe;
 cha;règle;Production horticole, conditionnement et espaces verts : avec un bac technique, demander au complexe avant de s'inscrire;;2026;avis-2026-cha;2;1;Année précédente;;;Absent du guide;Œil, deux fois;L’avis accepte « un bac technique » sans dire lequel;Conditions
+cha;règle;Nationalité marocaine exigée;;2026;avis-2026-cha;2;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
 cha;écrit;2026-07-27;Écrit et oral, à 8 h 30;2026;avis-2026-cha;2;1;Année précédente;;;Absent du guide;Œil, deux fois;;
 cha;résultats;2026-07-29;;2026;avis-2026-cha;2;1;Année précédente;;;Absent du guide;Œil, deux fois;;
 cha;diplôme;Diplôme de technicien spécialisé;;2026;avis-2026-cha;1;1;Année précédente;;;Identique;Œil, deux fois;Niveau écrit dans l'avis. L'avis ne donne pas la durée des études;
+cha;règle;Technicien vétérinaire spécialisé : les cours sont en espagnol, avec des leçons de langue;;2026;avis-2026-cha;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Présentation
 irtsef;durée;2 ans;;2025;amci-2025;13;1;Année précédente;;;Absent du guide;Œil et machine;;
 irtsef;âge maximum;30;Au jour du concours;2026;avis-2026-irtsef;1;1;Année précédente;30;82;Identique;Œil, deux fois;;
 irtsef;taille hommes;1,70;;2026;avis-2026-irtsef;1;1;Année précédente;1,70;82;Identique;Œil, deux fois;;
@@ -814,6 +925,7 @@ irtsef;concours début;2026-09-15;Début des épreuves;2026;avis-2026-irtsef;1;1
 irtsef;épreuves;Épreuve physique : 30 sauts à la corde, grimper 3 m à la corde, porter 35 kg sur 25 m, équitation et 1 500 m. Écrit de 3 h. Entretien et test psychotechnique;;2026;avis-2026-irtsef;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;
 irtsef;règle;Vue d'au moins 7/10 sans correction;;2026;avis-2026-irtsef;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
 irtsef;règle;Entendre un chuchotement à 50 cm et une voix forte à 5 m;;2026;avis-2026-irtsef;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
+irtsef;règle;Nationalité marocaine exigée;;2026;avis-2026-irtsef;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
 irtsef;règle;Coefficients de la présélection : mathématiques 3, physique-chimie 2, SVT 3 (sciences de l’ingénieur pour SM-B), français du régional 2;;2026;avis-2026-irtsef;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Sélection
 irtsef;diplôme;Diplôme de technicien spécialisé;;2026;avis-2026-irtsef;1;1;Année précédente;;;Identique;Œil, deux fois;Niveau écrit dans l'avis. L'avis ne donne pas la durée des études;
 itshm;âge maximum;30;À la date de la rentrée scolaire;2026;avis-2026-itshm;1;1;Année précédente;30;83;Identique;Œil, deux fois;L'avis du concours écrit 30 ans au plus. La page du ministère écrit « moins de 30 ans »;
@@ -825,6 +937,7 @@ itshm;site officiel;www.agriculture.gov.ma/fr/faq/comment-acceder-aux-etablissem
 itshm;durée;2 ans;;2026;avis-2026-itshm;2;1;Année précédente;;;Identique;Œil, deux fois;;
 itshm;concours début;2026-07-23;À 7 h 30, à la faculté des sciences de Meknès;2026;avis-2026-itshm;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;
 itshm;règle;Internat. Formation en alternance : à l'institut et en entreprise;;2026;avis-2026-itshm;2;1;Année précédente;;;Absent du guide;Œil, deux fois;;Présentation
+itshm;règle;Nationalité marocaine exigée;;2026;avis-2026-itshm;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
 itsgrt;âge maximum;30;À la date de la rentrée scolaire;2026;avis-2026-itsgrt;1;1;Année précédente;26;84;Différent;Œil, deux fois;"Le guide écrit 26 ans page 84 et 30 ans page 74 ; la page du ministère écrit « moins de 30 ans ». L'avis du concours tranche : 30 ans au plus au 7 septembre 2026";
 itsgrt;adresse de candidature;concours.agriculture-fpa.ma;;2026;avis-2026-itsgrt;2;1;Année précédente;fpa-concours.agriculture.gov.ma;84;Différent;Œil, deux fois;"Adresse imprimée dans les avis 2026-2027 des instituts agricoles ; elle s'ouvre le 29/12/2026. La page du ministère écrit une autre adresse, fpa-concours.agriculture.gov.ma";
 itsgrt;séries;SM-A, SM-B, SP, SVT, SAGR, STE, STM;;2026;avis-2026-itsgrt;1;1;Année précédente;SP, SVT, SAGR, SM-A, SM-B, PRO-AGRI, STE, STM;84;Différent;Œil, deux fois;L'avis cite aussi l'ancien bac génie civil. Il ne cite pas le bac professionnel agricole, que le ministère et le guide acceptent;
@@ -833,6 +946,7 @@ itsgrt;sélection;Présélection, puis test de sélection;Notes de l'examen nati
 itsgrt;site officiel;www.agriculture.gov.ma/fr/faq/comment-acceder-aux-etablissements-de-formation-professionnelle-agricole;Page du ministère de l'Agriculture sur l'accès aux instituts agricoles;2026;site-agriculture-2026;;1;Année précédente;;;Absent du guide;Texte de la page;"Texte complet de la page transmis par le commanditaire le 29/12/2026 ; il concorde avec l'extrait du moteur de recherche. Le site du ministère refuse la connexion d'ici";
 itsgrt;durée;2 ans;;2026;avis-2026-itsgrt;2;1;Année précédente;;;Identique;Œil, deux fois;;
 itsgrt;règle;Bac professionnel agricole : demander à l'institut avant de s'inscrire;;2026;avis-2026-itsgrt;1;1;Année précédente;;;Absent du guide;Œil, deux fois;L’avis du concours ne le cite pas, le ministère l’accepte;Conditions
+itsgrt;règle;Nationalité marocaine exigée;;2026;avis-2026-itsgrt;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
 itsgrt;concours début;2026-07-22;À 8 h, à la faculté des sciences de Meknès;2026;avis-2026-itsgrt;1, 2;1;Année précédente;;;Absent du guide;Œil, deux fois;;
 itsgrt;règle;Internat. Formation en alternance : à l'institut et en entreprise;;2026;avis-2026-itsgrt;2;1;Année précédente;;;Absent du guide;Œil, deux fois;;Présentation
 itsmaer;durée;2 ans;;2025;amci-2025;14;1;Année précédente;;;Absent du guide;Œil et machine;;
@@ -844,6 +958,7 @@ itsmaer;clôture;2026-09-07;Deuxième session, sans la filière de l’eau. Avan
 itsmaer;sélection;Présélection, puis écrit, oral ou les deux;Notes du bac qui comptent : mathématiques, physique-chimie, SVT ou sciences de l’ingénieur, français;2026;avis-2026-itsmaer;1;1;Année précédente;Présélection, puis écrit;85;Différent;Œil, deux fois;;
 itsmaer;site officiel;www.agriculture.gov.ma/fr/faq/comment-acceder-aux-etablissements-de-formation-professionnelle-agricole;Page du ministère de l'Agriculture sur l'accès aux instituts agricoles;2026;site-agriculture-2026;;1;Année précédente;;;Absent du guide;Texte de la page;"Texte complet de la page transmis par le commanditaire le 29/12/2026 ; il concorde avec l'extrait du moteur de recherche. Le site du ministère refuse la connexion d'ici";
 itsmaer;règle;Bac professionnel agricole : demander à l'institut avant de s'inscrire;;2026;avis-2026-itsmaer;1;1;Année précédente;;;Absent du guide;Œil, deux fois;L’avis du concours ne le cite pas, le ministère l’accepte;Conditions
+itsmaer;règle;Nationalité marocaine exigée;;2026;avis-2026-itsmaer;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
 itsmaer;concours début;2026-07-23;Première session : trois jours, à 9 h;2026;avis-2026-itsmaer;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;
 itsmaer;concours début;2026-09-10;Deuxième session, à 8 h 30;2026;avis-2026-itsmaer-2;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;
 itsmaer;diplôme;Diplôme de technicien spécialisé;;2026;avis-2026-itsmaer;1;1;Année précédente;;;Identique;Œil, deux fois;Niveau écrit dans l'avis. L'avis ne donne pas la durée des études;
@@ -859,6 +974,7 @@ itsat;note éliminatoire;5;Moins de 5/20;2026;avis-2026-itsat;1;1;Année précé
 itsat;règle;Coefficients, plantes aromatiques : mathématiques 2, physique-chimie 2, SVT 4, français 2;;2026;avis-2026-itsat;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Sélection
 itsat;règle;Coefficients, techniques de laboratoire : mathématiques 2, physique-chimie 3, SVT 3, français 2;;2026;avis-2026-itsat;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Sélection
 itsat;règle;Internat. Formation en alternance : à l'institut et en entreprise;;2026;avis-2026-itsat;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Présentation
+itsat;règle;Nationalité marocaine exigée;;2026;avis-2026-itsat;1, 2;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
 irfcjs;durée;3 ans;;2025;amci-2025;10;1;Année précédente;;;Absent du guide;Œil et machine;;
 irfcjs;places;50;Entraînement sportif;2024;avis-2024-irfcjs;1;1;Année précédente;;;Non comparé;Œil et machine;;
 irfcjs;note éliminatoire;7;Moins de 7/20;2024;avis-2024-irfcjs;1;1;Année précédente;7;88;Identique;Œil et machine;;
@@ -867,7 +983,10 @@ irfcjs;site officiel;www.irfc.ma;;2024;avis-2024-irfcjs;1;1;Année précédente;
 irfcjs;séries;SM-A, SM-B, SP, SVT, SAGR;Entraînement sportif. L'avis écrit « bac scientifique ». Toutes les séries pour les sportifs de haut niveau;2024;avis-2024-irfcjs;1;1;Année précédente;SM-A, SM-B, SP, SVT, SAGR;88;Identique;Œil et machine;;
 irfcjs;séries;TOUTES;Protection de l'enfance et éducation de la petite enfance;2026;guide-2026;88;3;Incertaine;TOUTES;88;Guide seul;Œil et machine;;
 irfcjs;règle;Dossier papier à déposer à Salé : un dossier envoyé par la poste est rejeté;Avis de 2024. Le guide, plus récent, dit le contraire : à vérifier auprès de l'institut;2024;avis-2024-irfcjs;1;1;Incertaine;Candidature en ligne seulement;88;À confirmer;Œil et machine;;Candidature
+irfcjs;règle;Pas de convocation : la liste publiée sur www.irfc.ma en tient lieu;;2024;avis-2024-irfcjs;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
+irfcjs;règle;Demander à l'institut comment déposer le dossier avant de l'envoyer;;2024;avis-2024-irfcjs;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
 irfcjs;sélection;Présélection sur dossier, épreuves sportives, écrit, puis oral;Entraînement sportif;2024;avis-2024-irfcjs;1;1;Année précédente;Présélection sur dossier, écrit, puis oral;88;Identique;Œil, deux fois;Pour les deux autres licences, le guide écrit : présélection, écrit, puis oral. Aucun avis trouvé;
+irfcjs;règle;Pratique sportive à prouver;;2024;avis-2024-irfcjs;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
 iss-settat;durée;3 ans;;2025;cnpn-licence-2025;8;1;Année précédente;;;Absent du guide;Œil et machine;Six semestres;
 iss-settat;séries;SM-A, SAGR, SVT, SP;Entraînement sportif;2026;avis-2026-iss-settat-es;2;1;Année précédente;;;Non comparé;Œil et machine;;
 iss-settat;séries;PRO-LOG, PRO-COM, PRO-COMPTA, SGC, ECO, SP, SM-A, SVT;Management du sport;2026;avis-2026-iss-settat-ms;2;1;Année précédente;Sciences économiques non citées;89;À confirmer;Œil et machine;;
@@ -880,11 +999,13 @@ iss-settat;écrit;2026-09-16;;2026;avis-2026-iss-settat-ts;4;1;Année précéden
 iss-settat;oral fin;2026-09-17;;2026;avis-2026-iss-settat-ts;4;1;Année précédente;;89;Absent du guide;Œil et machine;;
 iss-settat;résultats;2026-09-18;;2026;avis-2026-iss-settat-ts;4;1;Année précédente;;89;Absent du guide;Œil et machine;;
 iss-settat;adresse de candidature;preinscription.uh1.ac.ma/preinscription/ISS.html;;2026;avis-2026-iss-settat-ts;3;1;Année précédente;Même adresse, écrite avec des accents;89;Erreur du guide;Œil et machine;;
-iss-settat;règle;Le dossier papier doit arriver avant la clôture, sinon la candidature est rejetée;;2026;avis-2026-iss-settat-es;3;1;Année précédente;;;Non comparé;Œil et machine;;Candidature
+iss-settat;règle;Le dossier papier doit être complet et arriver avant la clôture, sinon la candidature est rejetée;;2026;avis-2026-iss-settat-es;3;1;Année précédente;;;Non comparé;Œil et machine;;Candidature
+iss-settat;règle;Pas de convocation : la liste publiée sur www.i2s.uh1.ac.ma en tient lieu;;2026;avis-2026-iss-settat-es;3;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
 iss-settat;oral début;2026-09-16;;2026;avis-2026-iss-settat-es;3;1;Année précédente;;89;Absent du guide;Œil, deux fois;Ajouté à l'étape 4;
 iss-settat;inscription début;2026-09-21;;2026;avis-2026-iss-settat-es;3;1;Année précédente;;89;Absent du guide;Œil, deux fois;Ajouté à l'étape 4;
 iss-settat;inscription fin;2026-09-22;;2026;avis-2026-iss-settat-es;3;1;Année précédente;;89;Absent du guide;Œil, deux fois;Ajouté à l'étape 4;
-iss-settat;liste d'attente fin;2026-09-25;;2026;avis-2026-iss-settat-es;3;1;Année précédente;;89;Absent du guide;Œil, deux fois;Ajouté à l'étape 4;
+iss-settat;liste d'attente début;2026-09-24;;2026;avis-2026-iss-settat-es;3;1;Année précédente;;89;Absent du guide;Œil, deux fois;Ajouté à l'étape 4;
+iss-settat;liste d'attente fin;2026-09-26;Entraînement sportif : 24 et 25. Management et technologie du sport : 24 et 26;2026;avis-2026-iss-settat-ms;4;1;Année précédente;;89;Absent du guide;Œil, deux fois;Ajouté à l'étape 4;
 iss-settat;sélection;Présélection sur dossier, écrit, puis oral;Épreuve physique en plus pour l’entraînement sportif et la technologie du sport;2026;avis-2026-iss-settat-es;2;1;Année précédente;;89;Non comparé;Œil, deux fois;Trois avis 2026 lus : es p. 2, ms p. 2, ts p. 2;
 iss-settat;âge libre;Pas de limite d'âge dans l'avis officiel;;2026;avis-2026-iss-settat-es;2;1;Année précédente;;;Absent du guide;Œil et machine;;
 iss-fes;durée;3 ans;;2025;cnpn-licence-2025;8;1;Année précédente;;;Absent du guide;Œil et machine;Six semestres;
@@ -905,6 +1026,7 @@ iss-fes;liste d'attente fin;2026-09-28;;2026;avis-2026-iss-fes;1;1;Année préc�
 iss-fes;sélection;Présélection sur dossier, écrit, test physique, puis oral;Écrit : culture générale et sportive, connaissances scientifiques, langues;2026;avis-2026-iss-fes;1;1;Année précédente;;90;Non comparé;Œil, deux fois;;
 iss-fes;site officiel;iss.usmba.ac.ma;;2026;avis-2026-iss-fes;1;1;Année précédente;;;Absent du guide;Œil et machine;Écrit dans l'avis officiel;
 iss-fes;âge libre;Pas de limite d'âge dans l'avis officiel;;2026;avis-2026-iss-fes;1;1;Année précédente;;;Absent du guide;Œil et machine;;
+iss-fes;règle;Mettre toutes les pièces dans un seul PDF, dans l'ordre demandé : s'il en manque une, le dossier est rejeté;;2026;avis-2026-iss-fes;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Candidature
 ims-kenitra;durée;3 ans;;2026;reglement-ims-2026;3;1;Année précédente;;;Absent du guide;Œil et machine;Six semestres;
 ims-kenitra;année du bac;Année du concours ou année précédente;;2025;site-ims-2025;;1;Année précédente;Année du concours ou année précédente;91;Identique;Lu sur le site;;
 ims-kenitra;adresse de candidature;ims.uit.ac.ma/pre-inscrip;;2026;guide-2026;91;3;Incertaine;ims.uit.ac.ma/pre-inscrip;91;Guide seul;Œil et machine;imsk.uit.ac.ma/2026-2027 en 2026 selon l'institut;
@@ -935,18 +1057,24 @@ fsjes;sélection;Accès ouvert, sans concours;;2026;note-2026-universites;1;1;An
 fsjes;séries;TOUTES;;2026;note-2026-universites;1;1;Année précédente;TOUTES;51;Identique;Œil et machine;Accès ouvert à tous les bacheliers;
 fsjes;règle;L'université dépend de la province où le bac a été obtenu;;2026;note-2026-universites;1;1;Année précédente;La faculté dépend de la province où le bac a été obtenu;51;Identique;Œil et machine;;Conditions
 fsjes;règle;Certaines filières regardent la série du bac et les notes dans leurs matières principales;;2025;cnpn-licence-2025;8;1;Année précédente;;;Absent du guide;Œil et machine;;Conditions
+fsjes;règle;Lycée militaire (Kénitra, Ifrane) : c'est la province de la famille qui compte;;2026;note-2026-universites;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Où étudier
+fsjes;règle;Filières « sans tronc commun » : ouvertes à tous, quelle que soit la province du bac;;2026;note-2026-universites;4, 6, 8;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
 fsjes;règle;L'inscription se fait sur le site de chaque université;Les adresses sont dans « Où étudier »;2026;note-2026-universites;2;1;Année précédente;;;Absent du guide;Œil et machine;;Candidature
 flsh;durée;3 ans;;2025;cnpn-licence-2025;8;1;Année précédente;;;Absent du guide;Œil et machine;Six semestres;
 flsh;sélection;Accès ouvert, sans concours;;2026;note-2026-universites;1;1;Année précédente;;;Absent du guide;Œil et machine;;
 flsh;séries;TOUTES;;2026;note-2026-universites;1;1;Année précédente;TOUTES;52;Identique;Œil et machine;Accès ouvert à tous les bacheliers;
 flsh;règle;L'université dépend de la province où le bac a été obtenu;;2026;note-2026-universites;1;1;Année précédente;La faculté dépend de la province où le bac a été obtenu;52;Identique;Œil et machine;;Conditions
 flsh;règle;Certaines filières regardent la série du bac et les notes dans leurs matières principales;;2025;cnpn-licence-2025;8;1;Année précédente;;;Absent du guide;Œil et machine;;Conditions
+flsh;règle;Lycée militaire (Kénitra, Ifrane) : c'est la province de la famille qui compte;;2026;note-2026-universites;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Où étudier
+flsh;règle;Filières « sans tronc commun » : ouvertes à tous, quelle que soit la province du bac;;2026;note-2026-universites;4, 6, 8;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
 flsh;règle;L'inscription se fait sur le site de chaque université;Les adresses sont dans « Où étudier »;2026;note-2026-universites;2;1;Année précédente;;;Absent du guide;Œil et machine;;Candidature
 fs;durée;3 ans;;2025;cnpn-licence-2025;8;1;Année précédente;;;Absent du guide;Œil et machine;Six semestres;
 fs;sélection;Accès ouvert, sans concours;;2026;note-2026-universites;1;1;Année précédente;;;Absent du guide;Œil et machine;;
 fs;séries;SM-A, SM-B, SP, SVT, SAGR, STE, STM;Bac scientifique ou technique. Autres bacs : chaque faculté décide;2026;site-uiz-2026;;1;Année précédente;TOUTES;53;Différent;Œil et machine;Bac scientifique ou technique : page de l'université Ibn Zohr. La note nationale ouvre l'accès à tous les bacheliers sans citer de série;
 fs;règle;L'université dépend de la province où le bac a été obtenu;;2026;note-2026-universites;1;1;Année précédente;La faculté dépend de la province où le bac a été obtenu;53;Identique;Œil et machine;;Conditions
 fs;règle;Certaines filières regardent la série du bac et les notes dans leurs matières principales;;2025;cnpn-licence-2025;8;1;Année précédente;;;Absent du guide;Œil et machine;;Conditions
+fs;règle;Lycée militaire (Kénitra, Ifrane) : c'est la province de la famille qui compte;;2026;note-2026-universites;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Où étudier
+fs;règle;Filières « sans tronc commun » : ouvertes à tous, quelle que soit la province du bac;;2026;note-2026-universites;4, 6, 8;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
 fs;règle;L'inscription se fait sur le site de chaque université;Les adresses sont dans « Où étudier »;2026;note-2026-universites;2;1;Année précédente;;;Absent du guide;Œil et machine;;Candidature
 fs;séries;;;2026;site-uiz-2026;;1;Absente;;;Non comparé;Œil et machine;Autres séries : chaque faculté décide;
 fp;durée;3 ans;;2025;cnpn-licence-2025;8;1;Année précédente;;;Absent du guide;Œil et machine;Six semestres;
@@ -956,3 +1084,5 @@ fp;règle;L'université dépend de la province où le bac a été obtenu;;2026;n
 fp;règle;Certaines filières regardent la série du bac et les notes dans leurs matières principales;;2025;cnpn-licence-2025;8;1;Année précédente;;;Absent du guide;Œil et machine;;Conditions
 fp;règle;L'inscription se fait sur le site de chaque université;Les adresses sont dans « Où étudier »;2026;note-2026-universites;2;1;Année précédente;;;Absent du guide;Œil et machine;;Candidature
 fp;règle;Les filières de sciences demandent un bac scientifique ou technique;D'après la fiche de physique de la faculté d'Ouarzazate;2026;site-uiz-2026;;1;Incertaine;;;Absent du guide;Œil et machine;;Conditions
+fp;règle;Lycée militaire (Kénitra, Ifrane) : c'est la province de la famille qui compte;;2026;note-2026-universites;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Où étudier
+fp;règle;Filières « sans tronc commun » : ouvertes à tous, quelle que soit la province du bac;;2026;note-2026-universites;4, 6, 8;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions

@@ -8,6 +8,10 @@ const ech = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, 
 const lire = ([i, ar]) => {
   LG = ar; BAC = ''; ICI = ''; location.hash = '#/ecole/' + i; rendre();
   const m = document.querySelector('main').cloneNode(true);
+  /* la fenêtre « toutes les dates et les papiers » s'ouvre par un programme : ici, son contenu est écrit après les étapes */
+  const w = document.createElement('div'); w.innerHTML = FEN.ins[1](i);
+  const suite = [...w.querySelectorAll('.ruban, .ruban + .pts, details')].map(e => e.outerHTML).join('') + (F[i].un ? '' : ul(regles(F[i], 'Où étudier')));
+  if (suite) m.querySelector('.route').insertAdjacentHTML('afterend', `<section><h2>${t('fIns')}</h2>${suite}</section>`);
   m.querySelectorAll('button, .c3, .champ, .vh, .actes').forEach(e => e.remove());
   m.querySelectorAll('[tabindex]').forEach(e => e.removeAttribute('tabindex'));
   m.querySelectorAll('img').forEach(e => e.setAttribute('src', '../' + (e.dataset.src || e.getAttribute('src'))));

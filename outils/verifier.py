@@ -297,7 +297,7 @@ for i, l in lire('pieces.csv'):
     s = sources.get(l['Source'])
     if l['Formation'] not in formations | AIDES or l['Moment'] not in MOMENTS or not l['Pièce'] or not re.search('[\u0600-\u06ff]', l['Pièce en arabe']):
         erreurs.append(f'pieces.csv, ligne {i} : formation, moment, pièce ou version arabe à corriger')
-    elif not s or s['Année'] != l['Année'] or not re.fullmatch(r'\d+(, \d+)*', l['Page de la source']):
+    elif not s or s['Année'] != l['Année'] or s['Nature'] != 'Plateforme officielle' and not re.fullmatch(r'\d+(, \d+)*', l['Page de la source']):
         erreurs.append(f'pieces.csv, ligne {i} : source, année ou page à corriger')
 
 # Licence d'éducation : les places par filière redonnent le total de chaque ville

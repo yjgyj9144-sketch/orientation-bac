@@ -81,7 +81,7 @@ const FEN = {
       const l = F[i].v,
         pl = d.v.some(v => v[1]),
         z = zonee(i) && !d.un;
-      return `${z ? `<p class="note">${t(CE[i].r)}</p>` : ''}<div class="duo"><div class="fond">${relief(l)}</div><div>${pl ? `<p class="gris">${t('places', (f(d, 'places')[0] || [0, 0, AN])[2])}</p>` : ''}${listeV(i, l, 1)}${d.ad ? dl(ligne('adresse', esc(bi(d.ad)))) : ''}</div></div>${provinces(i)}`;
+      return `${z ? `<p class="note">${t(CE[i].r)}</p>` : ''}<div class="duo"><div class="fond">${relief(l)}</div><div>${pl ? `<p class="gris">${t('places', (f(d, 'places')[0] || [0, 0, AN])[2])}</p>` : ''}${listeV(i, l, 1)}${d.ad ? dl(ligne('adresse', esc(bi(d.ad)))) : ''}</div></div>${ul(regles(d, 'Où étudier'))}${provinces(i)}`;
     }
   ],
   etudes: [
