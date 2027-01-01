@@ -39,9 +39,13 @@ const ruban = d => {
   pr('concours début', 'concours fin', 'dCon');
   pr('oral début', 'oral fin', 'dOral');
   un('résultats', 'dRes');
-  pr('inscription début', 'inscription fin', 'dInsD');
+  const att = f(d, "liste d'attente fin").length,
+    mieux = f(d, 'amélioration des choix').length;
+  pr('inscription début', 'inscription fin', att ? 'dInsP' : 'dInsD');
   un('amélioration des choix', 'dAme');
-  un("liste d'attente fin", 'dAtt');
+  /* ceux qui obtiennent un meilleur choix s'inscrivent les mêmes jours que la liste d'attente */
+  if (f(d, "liste d'attente début").length) pr("liste d'attente début", "liste d'attente fin", mieux ? 'dAmI' : 'dAtI');
+  else un("liste d'attente fin", 'dAtt');
   /* l'année n'est pas affichée : une date d'un avis plus ancien est rangée à sa place dans la session */
   const der = Math.max(...L.map(z => +z[3][2])),
     rang = z => +z[0].slice(0, 4) + der - z[3][2] + z[0].slice(4);
@@ -304,6 +308,7 @@ const entree = i => {
     e = f(d, 'épreuves').some(z => !/^Aucune/.test(z[0]));
   if (!s) return e ? t('enE') : '';
   if (/^Accès ouvert/.test(s[0])) return t('enO');
+  if (/^Sur dossier\. Épreuve .*possible/.test(s[1])) return t('enP');
   return e || /écrit|oral|test|concours|récitation|entretien/i.test(s[0] + s[1]) ? t('enE') : t('enD');
 };
 const essentiel = i => {

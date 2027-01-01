@@ -83,15 +83,21 @@ const motsDe = i => {
       .flat()
       .flatMap(z => [z[0], D.X[z[0]][1]]),
     ...D.DOM[d.dom],
+    ...(d.di || []),
     ...metDe(i).flatMap(z => M[z].n)
   ];
 };
+/* « sport » ne doit pas trouver « transport » : un mot français se compare depuis son début.
+   Un mot arabe peut porter « ال » ou « و » : il se cherche partout. « avocat » cherche aussi « droit » (mots-recherche.csv). */
+const separe = s => ' ' + plat(s).replace(/[^\p{L}\p{N}]+/gu, ' ').trim(),
+  PROCHES = new Map(D.MR.map(m => [separe(m[0]).trim(), separe(m[1]).trim().split(' ')]));
+const trouve = q => {
+  const m = separe(q).trim().split(' ').filter(Boolean),
+    a = (z, y) => z.includes(/[a-z0-9]/.test(y) ? ' ' + y : y);
+  return [m.length, l => (z => m.every(y => a(z, y) || (PROCHES.has(y) && PROCHES.get(y).every(x => a(z, x)))))(separe(l.join(' ')))];
+};
 const tous = q => {
-  const m = plat(q).split(/\s+/).filter(Boolean),
-    ok = i => {
-      const z = plat(motsDe(i).join(' '));
-      return m.every(y => z.includes(y));
-    };
+  const ok = i => trouve(q)[1](motsDe(i));
   const h = DOMS.slice(0, 10)
     .map(d => [d, d.l.filter(ok)])
     .filter(z => z[1].length)
@@ -228,7 +234,7 @@ const pages = {
   ],
   domaine: d => [
     bi(d.nom),
-    `<div data-c="${d.c}">${fil()}<div class="tetiere bande"><div><h1 tabindex="-1">${esc(bi(d.nom))}</h1>${d.n < 10 ? `<p>${t('cliquez')}</p>${choixBac()}` : ''}</div>${photo(d.c, 1)}</div>${d.n < 10 ? `${ecoles(d.l)}${metDom(d.n).length ? `<h2>${t('mDom')}</h2>${metiers(metDom(d.n))}` : ''}` : aides()}</div>`
+    `<div data-c="${d.c}">${fil()}<div class="tetiere bande"><div><h1 tabindex="-1">${esc(bi(d.nom))}</h1>${d.n < 10 ? `<p>${t('cliquez')}</p>${choixBac()}` : ''}</div>${photo(d.c, 1)}</div>${d.n < 10 ? ecoles(d.l) : aides()}</div>`
   ],
   tous: () => [
     t('nTous'),
@@ -323,10 +329,10 @@ const vues = () =>
         d.c,
         bi(d.nom),
         esc(
-          metDom(d.n)
-            .slice(0, 4)
-            .map(m => bi(M[m].n))
-            .join(vg())
+          court(
+            d.l.map(i => tit(i)),
+            4
+          )
         ),
         '#/' + d.r,
         t('voirEc')

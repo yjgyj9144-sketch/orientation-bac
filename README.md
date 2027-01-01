@@ -19,6 +19,6 @@ Travail en cours pour aider les bacheliers marocains à choisir leur voie. **Ce 
 python3 outils/mettre-a-jour.py
 ```
 
-Le site utilise les polices de l'appareil. Auteurs et licences des photos : `donnees/photos.csv` et la page « À propos ».
+Le site utilise les polices de l'appareil. Mots proches pour la recherche (« avocat » trouve « droit ») : `donnees/mots-recherche.csv`. Auteurs et licences des photos : `donnees/photos.csv` et la page « À propos ».
 
 Les dates et les règles viennent de saisons passées : elles aident à prévoir, jamais à candidater.

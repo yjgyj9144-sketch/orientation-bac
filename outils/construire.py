@@ -231,7 +231,7 @@ def donnees():
     nb = len(faits) + sum(len(lire(f)) for f in ('pieces.csv', 'places.csv', 'coefficients.csv', 'centres.csv', 'licence-education-places.csv', 'ofppt-filieres.csv', 'ofppt-villes.csv'))
     return {'F': D, 'aide': aide, 'S': {k: [s['Nom français'], s['Nom arabe'], s['Famille']] for k, s in series.items() if k in tous},
             'DOM': familles, 'jour': str(date.today()), 'vu': recherche, 'relu': relecture(), 'ht': sites_https(), 'AN': an, 'nf': nb, 'B': bac[an], 'B7': bac[proch],
-            'V': villes, 'carte': carte, 'M': metiers, 'PH': photos, 'PE': propres, 'ZP': zp, 'ZZ': zz, 'CE': ce, 'LE': lic, 'OF': of, 'src': src, 'X': textes}
+            'V': villes, 'carte': carte, 'M': metiers, 'MR': [[m['Mot tapé'], m['Mot cherché aussi']] for m in lire('mots-recherche.csv')], 'PH': photos, 'PE': propres, 'ZP': zp, 'ZZ': zz, 'CE': ce, 'LE': lic, 'OF': of, 'src': src, 'X': textes}
 
 def principal():
     j = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')

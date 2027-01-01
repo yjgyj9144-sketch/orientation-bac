@@ -31,7 +31,7 @@ function fenetre(i, w) {
     history.replaceState(history.state, '', '#/ecole/' + i);
     return;
   } /* rien de sûr à montrer */
-  ouvrir(t(FEN[w][0]), tit(i), h);
+  ouvrir(t(w === 'seuils' && !F[i].se ? 'calcH' : FEN[w][0]), tit(i), h);
 }
 const fenA = i => {
   ouvrir(bi(FA[i].n), t('dAide'), FEN.bac[1](i) + FEN.ins[1](i) + `<h3>${t('fSrc')}</h3>` + FEN.src[1](i));
@@ -75,6 +75,7 @@ function rendre(foc) {
                             : pages.accueil(),
       meme = ICI && ICI.split('|')[0] === (page || '');
     ICI = cle;
+    document.documentElement.classList.remove('cherche');
     const moins = new Date(Date.now() - 45 * 864e5).toISOString().slice(0, 10),
       vieux = moins > D.vu;
     const act =
@@ -157,24 +158,29 @@ const quitter = () => {
   }
 };
 function chercher(q) {
-  const m = plat(q).split(/\s+/).filter(Boolean);
-  if (!m.length) {
+  const [n, ok] = trouve(q);
+  if (!n) {
     $('liste').innerHTML = accueilBas();
     monter($('liste'));
     photos($('liste'));
     return;
   }
-  const ok = l => {
-    const z = plat(l.join(' '));
-    return m.every(y => z.includes(y));
-  };
   const l = TOUTES.filter(i => ok(motsDe(i))),
     ms = Object.keys(M).filter(z => ok(M[z].n));
   $('liste').innerHTML =
     `<div class="in"><h2 role="status">${t('resultats')}${k() ? ': ' : '\u00a0: '}${compte('ecoles', l.length)}</h2>${ms.length ? `<h3>${t('nMet')}</h3>${metiers(ms)}` : ''}${l.length ? ecoles(l) : `<p>${t('rien')}</p>`}</div>`;
 }
 const filtrer = n => {
-  if (n.id === 'q') chercher(n.value);
+  if (n.id === 'q') {
+    chercher(n.value);
+    /* l'élève voit les résultats sous le champ : l'alerte se retire et la page descend jusqu'à la recherche */
+    const r = document.documentElement.classList,
+      q = !!n.value.trim();
+    if (q !== r.contains('cherche')) {
+      r.toggle('cherche', q);
+      if (q) n.closest('.rech').scrollIntoView({ block: 'start' });
+    }
+  }
   else $('tous').innerHTML = tous(n.value);
 };
 /* avant de quitter une liste, on note l'endroit : le bouton retour y ramène l'élève */

@@ -60,7 +60,7 @@ const plat = s =>
   String(s)
     .toLowerCase()
     .normalize('NFD')
-    .replace(/[\u0300-\u036f\u064b-\u0652]/g, '')
+    .replace(/[\u0300-\u036f\u064b-\u065f]/g, '')
     .replace(/[أإآ]/g, 'ا')
     .replace(/ة/g, 'ه')
     .replace(/ى/g, 'ي')
@@ -159,7 +159,9 @@ const parSp = (i, bac) => {
 /* « accepté » ne se dit sans réserve que si toutes les spécialités acceptent ce bac */
 const verdict = (i, b) => {
   const a = accepte(i);
-  if (a === null) return '';
+  /* la série est choisie, mais l'avis ne permet pas de répondre : on le dit, sauf si la ligne renvoie déjà au site officiel */
+  if (a === null)
+    return BAC && (F[i].series || (b === 'em' && !F[i].sf)) ? `<${b} class="nsp">${t('nsp')}</${b}>` : '';
   const part = a && parSp(i, 1);
   return `<${b} class="${a ? 'oui' : 'pas'}">${t(part ? 'okSp' : a ? 'ok' : 'non')}</${b}>`;
 };

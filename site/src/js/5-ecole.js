@@ -75,15 +75,17 @@ const seuilT = i => {
   const y = d.sy,
     l = d.se.flatMap(s => s[1].filter(q => q[0] === y).map(q => [bi(s[0]), q[1]])),
     v = l.map(q => q[1]).sort((p, q) => parseFloat(p.replace(',', '.')) - parseFloat(q.replace(',', '.'))),
-    z = n => `<bdi dir="ltr">${n}</bdi>`;
+    z = n => `<bdi dir="ltr">${n}</bdi>`,
+    /* le seuil d'une seule ville ne doit pas se lire comme un seuil national */
+    une = l.length === 1 && d.v.length > 1 && d.se.some(s => D.V[s[0][0]]);
   return [
-    v[0] === v[v.length - 1] ? z(v[0]) + (l.length === 1 ? ` (${esc(l[0][0])})` : '') : t('a', z(v[0]), z(v[v.length - 1])),
+    v[0] === v[v.length - 1] ? z(v[0]) + (l.length === 1 ? ` (${esc(une ? t('seuilV', l[0][0]) : l[0][0])})` : '') : t('a', z(v[0]), z(v[v.length - 1])),
     y,
     l.length > 1 ? `<ul class="villes n">${l.map(([n, q]) => `<li><span>${esc(n)}</span><b>${z(q)}</b></li>`).join('')}</ul>` : ''
   ];
 };
 
-/* ---------- la page d'une école : le parcours de l'élève, en cinq étapes datées ---------- */
+/* ---------- la page d'une école : le parcours de l'élève, en quatre étapes datées ---------- */
 const lienF = (w, c) => `<button type="button" class="lien" data-f="${w}" aria-haspopup="dialog">${t(c)}</button>`;
 /* à gauche de l'étape : la date, une seule fois, avec sa remarque. Une date passée est toujours celle de la dernière session. */
 const maj = s => s.replace(/^\p{Ll}/u, c => c.toUpperCase()),
@@ -216,6 +218,12 @@ const ETAPES = [
                   .join('')
           ),
           dx.length > 3 ? ligne('dates', lesD()) : '',
+          ligne(
+            'nbPl',
+            f(d, 'places')
+              .map(e => `<b class="imp">${nb(e[0])}</b>${marque(e)}${prec(e)}`)
+              .join('<br>')
+          ),
           ligne(
             'epreuves',
             f(d, 'épreuves')

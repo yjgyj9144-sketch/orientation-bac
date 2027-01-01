@@ -40,12 +40,13 @@ AIDES = {'logement-universitaire', 'minhaty'}
 
 DATES = ['ouverture', 'clôture', 'présélection', 'convocation', 'concours début', 'concours fin', 'écrit', 'oral début', 'oral fin',
          'résultats', 'confirmation début', 'confirmation fin', 'inscription début', 'inscription fin',
-         'amélioration des choix', "liste d'attente fin", 'dossier papier limite']
+         'amélioration des choix', "liste d'attente début", "liste d'attente fin", 'dossier papier limite']
 # (avant, après) : l'ordre qui doit toujours être respecté
 ORDRE = [('ouverture', 'clôture'), ('clôture', 'présélection'), ('clôture', 'écrit'), ('clôture', 'résultats'),
          ('présélection', 'écrit'), ('clôture', 'concours début'), ('concours début', 'concours fin'), ('concours début', 'résultats'), ('écrit', 'résultats'), ('oral début', 'oral fin'), ('oral fin', 'résultats'),
          ('confirmation début', 'confirmation fin'), ('inscription début', 'inscription fin'),
-         ('inscription début', "liste d'attente fin")]
+         ('inscription début', "liste d'attente fin"), ("liste d'attente début", "liste d'attente fin"), ('inscription fin', "liste d'attente début"),
+         ('amélioration des choix', "liste d'attente début")]
 STATUTS = {'1': {'Confirmée', 'Année précédente', 'Incertaine', 'Absente'}, '2': {'Incertaine', 'Absente'}, '3': {'Incertaine', 'Absente'}}
 
 faits = lire('faits.csv')

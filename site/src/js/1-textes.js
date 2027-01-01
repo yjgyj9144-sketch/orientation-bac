@@ -24,14 +24,17 @@ const T = {
   entree: ['Entrée', 'الولوج'],
   enO: ['Accès ouvert, sans concours', 'ولوج مفتوح بدون مباراة'],
   enD: ['Sur dossier, sans épreuve', 'انتقاء بالملف بدون اختبار'],
+  enP: ['Sur dossier, avec une épreuve dans certaines spécialités', 'انتقاء بالملف، مع اختبار في بعض التخصصات'],
   enE: ['Sélection avec épreuves', 'انتقاء مع اختبارات'],
   hDom: ['Choisir un domaine', 'اختر مجالا'],
   hMet: ['Découvrir un métier', 'اكتشف مهنة'],
-  hMetS: ['Cliquez sur un métier pour voir les écoles qui y mènent.', 'انقر على مهنة لترى المدارس التي تؤدي إليها.'],
+  hMetS: [
+    'Ce sont des exemples : un diplôme peut mener à beaucoup d’autres métiers. Cliquez sur un métier pour voir des écoles qui y mènent.',
+    'هذه أمثلة فقط: يمكن أن يؤدي الدبلوم إلى مهن أخرى كثيرة. انقر على مهنة لترى مدارس تؤدي إليها.'
+  ],
   tousM: ['Voir les {0} métiers', 'عرض {0} مهنة'],
   mEc: ['Les écoles pour ce métier', 'مدارس هذه المهنة'],
   mAu: ['Métiers proches', 'مهن قريبة'],
-  mDom: ['Exemples de métiers', 'أمثلة على المهن'],
   lesE: ['Les écoles', 'المدارس'],
   garder: ['Ajouter à ma liste', 'إضافة إلى لائحتي'],
   garde: ['Dans ma liste', 'في لائحتي'],
@@ -87,6 +90,7 @@ const T = {
   ok: ['Bac accepté', 'الشعبة مقبولة'],
   okSp: ['Bac accepté dans certaines spécialités', 'الشعبة مقبولة في بعض التخصصات'],
   non: ['Bac non cité', 'الشعبة غير مذكورة'],
+  nsp: ['Non précisé : voir le site officiel', 'غير محدد: انظر الموقع الرسمي'],
   sansB: ['Possible sans le bac', 'ممكن بدون بكالوريا'],
   fCarte: ['Lieu', 'المكان'],
   fEtudes: ['Les études', 'الدراسة'],
@@ -104,6 +108,7 @@ const T = {
   imprimer: ['Imprimer la fiche', 'طباعة البطاقة'],
   places: ['Places en première année, en {0}', 'مقاعد السنة الأولى في {0}'],
   place: ['{0} places', '{0} مقعد'],
+  nbPl: ['Places', 'عدد المقاعد'],
   adresse: ['Adresse', 'العنوان'],
   duree: ['Durée', 'المدة'],
   diplome: ['Diplôme', 'الدبلوم'],
@@ -136,6 +141,7 @@ const T = {
     'عتبات تقريبية لاجتياز المباراة وليس للنجاح فيها: قد تتغير من سنة إلى أخرى.'
   ],
   seuilAn: ['en {0}', 'في {0}'],
+  seuilV: ['{0} seulement', '{0} فقط'],
   a: ['{0} à {1}', 'من {0} إلى {1}'],
   calcH: ['Ma moyenne de sélection', 'معدل الانتقاء الخاص بي'],
   nat: ['Examen national', 'الامتحان الوطني'],
@@ -174,8 +180,14 @@ const T = {
   concLe: ['Concours : {0}', 'المباراة: {0}'],
   dOral: ['Oral', 'الاختبار الشفوي'],
   dRes: ['Résultats', 'النتائج'],
-  dInsD: ['Dépôt du dossier à l’école', 'إيداع الملف بالمدرسة'],
-  dAme: ['Annonce des choix améliorés', 'الإعلان عن الاختيارات المحسنة'],
+  dInsD: ['Inscription des admis à l’école', 'تسجيل المقبولين بالمدرسة'],
+  dInsP: ['Inscription des admis de la liste principale', 'تسجيل المقبولين في اللائحة الأساسية'],
+  dAme: ['Annonce des choix améliorés et de la liste d’attente', 'الإعلان عن تحسين الاختيارات ولوائح الانتظار'],
+  dAmI: [
+    'Inscription de ceux qui ont obtenu un meilleur choix et des admis de la liste d’attente',
+    'تسجيل الحاصلين على تحسين الاختيار والمقبولين في لوائح الانتظار'
+  ],
+  dAtI: ['Inscription des admis de la liste d’attente', 'تسجيل المقبولين في لائحة الانتظار'],
   dAtt: ['Dernier jour d’inscription des admis de la liste d’attente', 'آخر أجل لتسجيل المقبولين من لائحة الانتظار'],
   dPap: ['Dernier jour du dossier papier', 'آخر أجل للملف الورقي'],
   dOuv: ['Ouverture des inscriptions', 'انطلاق التسجيل'],
@@ -284,7 +296,10 @@ const T = {
       'نصوص المهن من تحرير هذا الموقع.'
     ]
   ],
-  reluN: ['Une personne n’a pas encore relu toutes les données.', 'لم يراجع شخص بعد كل المعطيات.'],
+  reluN: [
+    'Les données ont été contrôlées par un programme informatique, à partir des documents officiels. Une relecture complète par une personne reste à faire.',
+    'تمت مراقبة المعطيات ببرنامج معلوماتي اعتمادا على الوثائق الرسمية. وتبقى مراجعة كاملة من طرف شخص.'
+  ],
   relu: ['Données relues par une personne le {0}.', 'راجع شخص المعطيات يوم {0}.'],
   rBac: ['La ville dépend de la province où le bac a été obtenu.', 'تتحدد المدينة حسب إقليم الحصول على البكالوريا.'],
   rRes: ['La ville dépend de la province de résidence.', 'تتحدد المدينة حسب إقليم السكن.'],

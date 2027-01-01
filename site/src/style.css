@@ -111,8 +111,12 @@ small {
 .oui {
   color: #17692c;
 }
-.pas {
+.pas,
+.nsp {
   color: #9a3412;
+}
+.cherche .alerte {
+  display: none;
 }
 
 html {
@@ -1123,7 +1127,8 @@ p.gris {
   margin-bottom: 6px;
 }
 .quoi strong.oui,
-.quoi strong.pas {
+.quoi strong.pas,
+.quoi strong.nsp {
   display: inline-block;
   margin-top: 8px;
   padding: 7px 14px;
@@ -1133,6 +1138,9 @@ p.gris {
 }
 .quoi strong.pas {
   background: #9a3412;
+}
+.quoi strong.nsp {
+  background: #7a4a00;
 }
 .quoi .lien {
   display: inline-block;
