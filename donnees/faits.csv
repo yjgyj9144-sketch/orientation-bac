@@ -393,7 +393,7 @@ arm;adresse de candidature;recrutement.far.ma;;2026;avis-2026-arm;1;1;Année pr�
 arm;règle;Mention assez bien à la session normale;;2026;avis-2026-arm;1;1;Année précédente;Mention assez bien à la première session, célibataire, code Massar demandé;25;Identique;Œil et machine;;Conditions
 arm;règle;Être célibataire, de nationalité marocaine et sans condamnation judiciaire;;2026;avis-2026-arm;1;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
 arm;séries;TOUTES;;2026;avis-2026-arm;1;1;Année précédente;TOUTES;25;Identique;Œil et machine;Aucune série demandée;
-arm;sélection;Présélection, visite médicale, tests physiques et psychotechniques, puis oral;La moyenne du bac compte pour la présélection, puis pour le classement;2026;avis-2026-arm;1;1;Année précédente;;25;Non comparé;Œil, deux fois;;
+arm;sélection;Présélection, visite médicale, tests physiques, psychotechniques et psychologiques, puis oral;La moyenne du bac compte pour la présélection, puis pour le classement;2026;avis-2026-arm;1;1;Année précédente;;25;Non comparé;Œil, deux fois;;
 ern;durée;5 ans;Cycle ingénieur;2014;decret-ern-2014;8, 10;1;Année précédente;;;Absent du guide;Œil et machine;Deux ans de préparation (guide), puis trois ans;
 ern;durée;4 ans;Cycle licence;2014;decret-ern-2014;12;1;Année précédente;;;Absent du guide;Œil et machine;;
 ern;séries;SM-A, SM-B;;2026;avis-2026-ern;1;1;Année précédente;SM-A, SM-B;26;Identique;Œil et machine;;
@@ -433,7 +433,7 @@ fa-officiers;taille femmes;1,65;;2026;avis-2026-fa-officiers;1;1;Année précéd
 fa-officiers;clôture;2026-05-29;Avant les résultats du bac. L'avis en arabe écrit « avant le 29 mai » : finir plus tôt;2026;avis-2026-fa-officiers;1;1;Année précédente;;31;Absent du guide;Œil et machine;;
 fa-officiers;adresse de candidature;recrutement.fa.gov.ma;S'inscrire aussi sur recrutement.far.ma;2026;avis-2026-fa-officiers;1;1;Année précédente;recrutement.fa.gov.ma;31;Identique;Œil et machine;;
 fa-officiers;règle;Mention assez bien à la session normale;;2026;avis-2026-fa-officiers;1;1;Année précédente;Mention assez bien à la première session;31;Identique;Œil et machine;;Conditions
-fa-officiers;sélection;Présélection, visite médicale, tests physiques et psychotechniques, puis oral;La moyenne du bac compte pour la présélection, puis pour le classement;2026;avis-2026-fa-officiers;2;1;Année précédente;;31;Non comparé;Œil, deux fois;;
+fa-officiers;sélection;Présélection, visite médicale, tests physiques, psychotechniques et psychologiques, puis oral;La moyenne du bac compte pour la présélection, puis pour le classement;2026;avis-2026-fa-officiers;2;1;Année précédente;;31;Non comparé;Œil, deux fois;;
 fa-officiers;règle;Être célibataire, de nationalité marocaine et sans condamnation judiciaire;;2026;avis-2026-fa-officiers;2;1;Année précédente;;;Absent du guide;Œil, deux fois;;Conditions
 sof-terre;séries;TOUTES;Bac scientifique exigé pour l'artillerie, le génie, les transmissions, le matériel et les infirmiers militaires;2026;avis-2026-sof-terre;1;1;Année précédente;Le guide ajoute le transport aux spécialités réservées aux bacs scientifiques;27;Différent;Œil, deux fois;Le guide ajoute le transport aux spécialités réservées aux bacs scientifiques;
 sof-terre;âge minimum;18;;2026;avis-2026-sof-terre;1;1;Année précédente;18;27;Identique;Œil, deux fois;;
