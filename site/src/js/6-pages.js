@@ -389,7 +389,7 @@ const alerte = () => {
       .map(e => [e[0].slice(5), i, e])
   ).sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
   return l.length
-    ? `<section class="alerte"><div class="in"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M12 2a2 2 0 0 0-2 2v.6A6.5 6.5 0 0 0 5.5 11v5L3 18.5V20h18v-1.500L18.500 16v-5A6.500 6.500 0 0 0 14 4.600V4a2 2 0 0 0-2-2zM9.500 21a2.500 2.500 0 0 0 5 0z"/></svg><div><h2>${t('alerte')}</h2><ul>${l.map(([, i, e]) => `<li><a href="#/ecole/${i}">${sig(i) ? enTete(i) : esc(nom(i))}</a> <b class="date">${jour(e[0])}</b></li>`).join('')}</ul></div><a class="bt" href="#/dates">${t('datesV')}</a></div></section>`
+    ? `<section class="alerte"><div class="in"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M12 2a2 2 0 0 0-2 2v.6A6.5 6.5 0 0 0 5.5 11v5L3 18.5V20h18v-1.500L18.500 16v-5A6.500 6.500 0 0 0 14 4.600V4a2 2 0 0 0-2-2zM9.500 21a2.500 2.500 0 0 0 5 0z"/></svg><div><h2>${t('alerte')}</h2><ul>${l.map(([, i, e]) => `<li><a href="#/ecole/${i}">${esc(nom(i))}</a> <b class="date">${jour(e[0])}</b></li>`).join('')}</ul></div><a class="bt" href="#/dates">${t('datesV')}</a></div></section>`
     : '';
 };
 const chiffres = () =>

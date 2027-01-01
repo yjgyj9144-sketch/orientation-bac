@@ -7,7 +7,7 @@
 <meta name="description" content="Toutes les écoles après le bac au Maroc : lieux, durée, diplôme, conditions, seuils, inscription. Site non officiel. · كل المدارس بعد البكالوريا بالمغرب: الأماكن والمدة والدبلوم والشروط والعتبات والتسجيل. موقع غير رسمي.">
 <meta name="theme-color" content="#ffffff">
 <meta name="robots" content="noindex">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-5zhyQDhK8lLYwufXXlzy3QdYyGdbjg2xJyI01TVEPB0='; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ohNho05icUIbcf+1IjLZst9PfkO4Q0DIdvaaQ5/UI9c='; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%230a4f8f' d='M0 0h32v32H0z'/%3E%3Cpath fill='none' stroke='%23fff' stroke-width='3' d='M5 25h8v-6h7v-6h7V7'/%3E%3C/svg%3E">
 <style>
 * {
@@ -2401,9 +2401,13 @@ summary .pas {
   .doms a {
     min-width: 0;
   }
+  /* un mot entier passe à la ligne : jamais « com-merce » */
   .doms b {
-    overflow-wrap: anywhere;
-    hyphens: auto;
+    overflow-wrap: break-word;
+    font-size: clamp(0.84rem, 4.5vw, 1rem);
+  }
+  .alerte .date {
+    white-space: nowrap;
   }
   .noms.longs {
     columns: 1;
@@ -4564,7 +4568,7 @@ const alerte = () => {
       .map(e => [e[0].slice(5), i, e])
   ).sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
   return l.length
-    ? `<section class="alerte"><div class="in"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M12 2a2 2 0 0 0-2 2v.6A6.5 6.5 0 0 0 5.5 11v5L3 18.5V20h18v-1.500L18.500 16v-5A6.500 6.500 0 0 0 14 4.600V4a2 2 0 0 0-2-2zM9.500 21a2.500 2.500 0 0 0 5 0z"/></svg><div><h2>${t('alerte')}</h2><ul>${l.map(([, i, e]) => `<li><a href="#/ecole/${i}">${sig(i) ? enTete(i) : esc(nom(i))}</a> <b class="date">${jour(e[0])}</b></li>`).join('')}</ul></div><a class="bt" href="#/dates">${t('datesV')}</a></div></section>`
+    ? `<section class="alerte"><div class="in"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M12 2a2 2 0 0 0-2 2v.6A6.5 6.5 0 0 0 5.5 11v5L3 18.5V20h18v-1.500L18.500 16v-5A6.500 6.500 0 0 0 14 4.600V4a2 2 0 0 0-2-2zM9.500 21a2.500 2.500 0 0 0 5 0z"/></svg><div><h2>${t('alerte')}</h2><ul>${l.map(([, i, e]) => `<li><a href="#/ecole/${i}">${esc(nom(i))}</a> <b class="date">${jour(e[0])}</b></li>`).join('')}</ul></div><a class="bt" href="#/dates">${t('datesV')}</a></div></section>`
     : '';
 };
 const chiffres = () =>

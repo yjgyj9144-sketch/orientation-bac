@@ -47,6 +47,7 @@ ORDRE = [('ouverture', 'clôture'), ('clôture', 'présélection'), ('clôture',
          ('confirmation début', 'confirmation fin'), ('inscription début', 'inscription fin'),
          ('inscription début', "liste d'attente fin"), ("liste d'attente début", "liste d'attente fin"), ('inscription fin', "liste d'attente début"),
          ('amélioration des choix', "liste d'attente début")]
+RUBRIQUES = {'Conditions', 'Candidature', 'Sélection', 'Dates', 'Après les résultats', 'Présentation', 'Où étudier'}
 STATUTS = {'1': {'Confirmée', 'Année précédente', 'Incertaine', 'Absente'}, '2': {'Incertaine', 'Absente'}, '3': {'Incertaine', 'Absente'}}
 
 faits = lire('faits.csv')
@@ -65,6 +66,8 @@ for i, l in faits:
         erreurs.append(f"{ou} : statut « {l['Statut']} » interdit avec la preuve {l['Preuve']}")
     if (not v) != (l['Statut'] == 'Absente'):
         erreurs.append(f'{ou} : une valeur vide doit être « Absente », et inversement')
+    if l['Champ'] == 'règle' and l['Rubrique'] not in RUBRIQUES:
+        erreurs.append(f"{ou} : rubrique « {l['Rubrique']} » inconnue : la règle ne serait pas affichée")
     # une plateforme officielle en ligne n'a pas de page numérotée : son adresse, dans sources.csv, en tient lieu
     if l['Preuve'] in '13' and sources.get(l['Source'], {}).get('Nature') != 'Plateforme officielle' and not re.fullmatch(r'\d+(, \d+)*', l['Page de la source']):
         erreurs.append(f'{ou} : page de la source manquante')

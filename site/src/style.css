@@ -2389,9 +2389,13 @@ summary .pas {
   .doms a {
     min-width: 0;
   }
+  /* un mot entier passe à la ligne : jamais « com-merce » */
   .doms b {
-    overflow-wrap: anywhere;
-    hyphens: auto;
+    overflow-wrap: break-word;
+    font-size: clamp(0.84rem, 4.5vw, 1rem);
+  }
+  .alerte .date {
+    white-space: nowrap;
   }
   .noms.longs {
     columns: 1;

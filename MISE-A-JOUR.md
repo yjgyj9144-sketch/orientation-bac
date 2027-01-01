@@ -51,6 +51,20 @@ Quand l'avis donne une date de concours sans dire si l'épreuve est écrite ou o
 
 Deux champs donnent une adresse. « adresse de candidature » : la page où l'élève s'inscrit. « site officiel » : le site de l'école, ou de l'administration qui la gère ; il faut alors le dire dans « Précision ». Quand cette adresse est remplie, la phrase « À voir sur le site officiel de l'école » devient un lien. Sans cette adresse, la phrase ouvre la liste des sites, ville par ville (`adresses.csv`), ou le site d'inscription.
 
+**Règles : ce qui fait perdre une candidature ou une place.** Lire toute la note, pas seulement les dates. Chaque règle est une ligne « règle », avec une phrase courte, dite une seule fois. La colonne « Rubrique » choisit sa place :
+
+| Rubrique | Ce qu'on y met |
+|---|---|
+| Conditions | Qui peut se présenter : nationalité, mention, vue, permis |
+| Candidature | Ce qui annule ou fige la candidature : choix, paiement, fausse information, convocation |
+| Sélection | Ce qu'il faut savoir des épreuves |
+| Dates | Une précision sur les dates |
+| Après les résultats | Ce que l'admis doit faire, et sous quel délai |
+| Présentation | Internat, langue des cours, bourse |
+| Où étudier | Un cas rare lié à la province, comme le lycée militaire |
+
+**Liste d'attente.** « liste d'attente début » et « liste d'attente fin » donnent les jours d'inscription de ceux qui montent de la liste. « inscription début » et « inscription fin » sont réservées à la liste principale.
+
 **4. Dans `reglages.csv`, écrire la date du jour** à « dernière recherche ». La changer aussi quand la recherche n'a rien donné : après 45 jours sans changement, une phrase en haut de chaque page demande à l'élève de tout vérifier sur le site officiel.
 
 Si l'adresse nouvelle commence par `https`, l'ajouter à « sites en https » dans `reglages.csv`. Essayer le lien sur un téléphone.
@@ -107,6 +121,7 @@ Ajouter les quatre lignes de 2028 dans `calendrier-bac.csv`. Si elles ne sont pa
 | `ofppt-filieres.csv`, `ofppt-villes.csv` | Filières de l'OFPPT et villes où elles existent, d'après www.myway.ac.ma |
 | `prive-*.csv` | Enseignement supérieur privé, d'après le guide seulement. Gardé ici, mais pas affiché sur le site : il faut d'abord la liste officielle du ministère |
 | `traductions.csv` | Chaque texte français et sa version arabe |
+| `mots-recherche.csv` | Les mots que l'élève tape (« avocat ») et le mot du site à chercher aussi (« droit »), en français et en arabe |
 | `formations.csv`, `series.csv`, `domaines.csv` | Les listes de base : y toucher rarement |
 
 ## Remplir la colonne « Élèves de » de `centres.csv`
